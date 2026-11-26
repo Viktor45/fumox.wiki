@@ -2,25 +2,25 @@
 
 <cite>
 **Referenced Files in This Document**
-- [Cargo.toml](file://Cargo.toml)
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [rustfmt.toml](file://rustfmt.toml)
-- [.cargo/audit.toml](file://.cargo/audit.toml)
-- [cliff.toml](file://cliff.toml)
-- [crates/fumox-core/Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [crates/fumox-probe/Cargo.toml](file://crates/fumox-probe/Cargo.toml)
-- [crates/fumox-core/src/lib.rs](file://crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/parsers/mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
-- [crates/fumox-core/src/formats/mod.rs](file://crates/fumox-core/src/formats/mod.rs)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/bootstrap.rs](file://crates/fumox-core/src/bootstrap.rs)
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [docker-compose.yml](file://docker-compose.yml)
-- [scripts/smoke-up.sh](file://scripts/smoke-up.sh)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [rustfmt.toml](https://github.com/viktor45/fumox/blob/main/rustfmt.toml)
+- [.cargo/audit.toml](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml)
+- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
+- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [crates/fumox-probe/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
+- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [crates/fumox-core/src/parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [crates/fumox-core/src/formats/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-core/src/bootstrap.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
 </cite>
 
 ## Table of Contents
@@ -52,8 +52,8 @@ The workspace ships three Rust crates:
 An external helper process, meow-rs (a mihomo-compatible proxy kernel), is invoked by the probe but is not installed or managed by Fumox itself; its REST controller endpoint receives generated configurations produced during probe batches.
 
 **Section sources**
-- [README.md:1-45](file://README.md#L1-L45)
-- [USERGUIDE.md:180-225](file://USERGUIDE.md#L180-L225)
+- [README.md:1-45](https://github.com/viktor45/fumox/blob/main/README.md#L1-L45)
+- [USERGUIDE.md:180-225](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L180-L225)
 
 ## Project Structure
 The repository root declares a Cargo workspace with resolver `2`, edition `2024`, and Rust version floor `1.98`. The workspace package metadata such as version, license, and shared dependency versions are defined once and inherited by every member crate.
@@ -73,10 +73,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-14](file://Cargo.toml#L1-L14)
-- [crates/fumox-core/Cargo.toml:1-8](file://crates/fumox-core/Cargo.toml#L1-L8)
-- [crates/fumox-server/Cargo.toml:1-9](file://crates/fumox-server/Cargo.toml#L1-L9)
-- [crates/fumox-probe/Cargo.toml:1-9](file://crates/fumox-probe/Cargo.toml#L1-L9)
+- [Cargo.toml:1-14](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L14)
+- [crates/fumox-core/Cargo.toml:1-8](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L8)
+- [crates/fumox-server/Cargo.toml:1-9](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L9)
+- [crates/fumox-probe/Cargo.toml:1-9](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L9)
 
 ### Library surface
 `fumox-core` deliberately exposes only cohesive modules: bootstrap, configuration, configuration writer, database helpers, errors, fingerprinting, output formats, geo lookup, ingestion, logging, models, parameter utilities, probe backlog, persistent repositories, a SQLite authorizer guard, SSRF defense, TLS provider installation, and token handling. It also re-exports `AppConfig`, a temporary-directory helper, the common error/result types, and `ProxyEntry`/`Scheme` so binaries do not need to depend directly on internal paths when they can use stable public symbols.
@@ -103,7 +103,7 @@ classDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
 
 ### Entry points
 `fumox-server` and `fumox-probe` share an initial boot sequence implemented in `fumox_core::bootstrap`: install the process-wide `rustls` crypto provider, load configuration, optionally print the resolved TOML, initialize tracing, and log the effective file path and database location. After that, each binary takes responsibility for its own subsystems.
@@ -131,14 +131,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/bootstrap.rs:1-60](file://crates/fumox-core/src/bootstrap.rs#L1-L60)
-- [crates/fumox-server/src/main.rs:1-75](file://crates/fumox-server/src/main.rs#L1-L75)
-- [crates/fumox-probe/src/main.rs:1-40](file://crates/fumox-probe/src/main.rs#L1-L40)
+- [crates/fumox-core/src/bootstrap.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L1-L60)
+- [crates/fumox-server/src/main.rs:1-75](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L75)
+- [crates/fumox-probe/src/main.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L40)
 
 **Section sources**
-- [Cargo.toml:1-20](file://Cargo.toml#L1-L20)
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [crates/fumox-core/src/bootstrap.rs:1-60](file://crates/fumox-core/src/bootstrap.rs#L1-L60)
+- [Cargo.toml:1-20](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L20)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [crates/fumox-core/src/bootstrap.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L1-L60)
 
 ## Build, Test, and Quality Tooling
 
@@ -166,13 +166,13 @@ Important details:
 - `cliff.toml` maps conventional commits into Keep-a-Changelog-style categories, drops ordinary dependency bumps and merge noise, and sorts contributions oldest-first for the draft document consumed by changelog scripts.
 
 **Section sources**
-- [Cargo.toml:1-141](file://Cargo.toml#L1-L141)
-- [crates/fumox-core/Cargo.toml:1-22](file://crates/fumox-core/Cargo.toml#L1-L22)
-- [crates/fumox-server/Cargo.toml:32-45](file://crates/fumox-server/Cargo.toml#L32-L45)
-- [crates/fumox-probe/Cargo.toml:22-33](file://crates/fumox-probe/Cargo.toml#L22-L33)
-- [rustfmt.toml:1-2](file://rustfmt.toml#L1-L2)
-- [.cargo/audit.toml:1-23](file://.cargo/audit.toml#L1-L23)
-- [cliff.toml:1-62](file://cliff.toml#L1-L62)
+- [Cargo.toml:1-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L141)
+- [crates/fumox-core/Cargo.toml:1-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L22)
+- [crates/fumox-server/Cargo.toml:32-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L32-L45)
+- [crates/fumox-probe/Cargo.toml:22-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L22-L33)
+- [rustfmt.toml:1-2](https://github.com/viktor45/fumox/blob/main/rustfmt.toml#L1-L2)
+- [.cargo/audit.toml:1-23](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml#L1-L23)
+- [cliff.toml:1-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L1-L62)
 
 ## Local Development Workflow
 
@@ -222,8 +222,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker-compose.yml:1-110](file://docker-compose.yml#L1-L110)
-- [USERGUIDE.md:180-225](file://USERGUIDE.md#L180-L225)
+- [docker-compose.yml:1-110](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L110)
+- [USERGUIDE.md:180-225](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L180-L225)
 
 ### Use the disposable smoke stand
 For an isolated development test, the smoke script creates separate host ports, generates secrets, mounts `./config` read-only from the server's perspective, and brings up local builds rather than pinned published images.
@@ -240,9 +240,9 @@ Options include:
 The script refuses project names other than `fumox-smoke` or `fumox-smoke-*` and requires `curl` for readiness checks.
 
 **Section sources**
-- [README.md:14-44](file://README.md#L14-L44)
-- [docker-compose.yml:1-150](file://docker-compose.yml#L1-L150)
-- [scripts/smoke-up.sh:1-90](file://scripts/smoke-up.sh#L1-L90)
+- [README.md:14-44](https://github.com/viktor45/fumox/blob/main/README.md#L14-L44)
+- [docker-compose.yml:1-150](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L150)
+- [scripts/smoke-up.sh:1-90](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L90)
 
 ### Seeding or importing sources
 Two developer-friendly paths exist:
@@ -275,9 +275,9 @@ sqlite3 fumox.db "SELECT * FROM proxies LIMIT 10;"
 The SQLite authorizer limits what the probe process can write: even if the probe has access to the file, it may change proxy health status, but it cannot rewrite subscription sources, credentials, or other server-owned tables.
 
 **Section sources**
-- [config/app.toml:90-170](file://config/app.toml#L90-L170)
-- [crates/fumox-core/src/db.rs:1-40](file://crates/fumox-core/src/db.rs#L1-L40)
-- [crates/fumox-core/src/db.rs:41-80](file://crates/fumox-core/src/db.rs#L41-L80)
+- [config/app.toml:90-170](https://github.com/viktor45/fumox/blob/main/config/app.toml#L90-L170)
+- [crates/fumox-core/src/db.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L40)
+- [crates/fumox-core/src/db.rs:41-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L41-L80)
 
 ### Exercising the admin panel
 Common administrative tasks:
@@ -295,9 +295,9 @@ Common administrative tasks:
 Behind a reverse proxy, configure trust proxy IPs, forwarded header names, and allowed hosts so per-IP rate limiting, Host-header checks, and rendered admin URLs remain correct.
 
 **Section sources**
-- [README.md:45-122](file://README.md#L45-L122)
-- [USERGUIDE.md:120-180](file://USERGUIDE.md#L120-L180)
-- [docker-compose.yml:120-200](file://docker-compose.yml#L120-L200)
+- [README.md:45-122](https://github.com/viktor45/fumox/blob/main/README.md#L45-L122)
+- [USERGUIDE.md:120-180](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L120-L180)
+- [docker-compose.yml:120-200](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L120-L200)
 
 ## Core Components
 
@@ -316,8 +316,8 @@ Key configuration characteristics:
 - The loader reports which config file it used and how many `FUMOX_*` environment overrides were seen.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:1-70](file://crates/fumox-core/src/config.rs#L1-L70)
-- [crates/fumox-core/Cargo.toml:1-57](file://crates/fumox-core/Cargo.toml#L1-L57)
+- [crates/fumox-core/src/config.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L70)
+- [crates/fumox-core/Cargo.toml:1-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
 
 ### fumox-server
 Responsibilities:
@@ -331,8 +331,8 @@ Responsibilities:
 Health check mode is deliberately lightweight: it connects to the database, runs migrations, and returns success only when the healthz listener will answer 200. It does not initialize tracing, so a failing migration is reported correctly without being hidden by a subscriber startup side effect.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:1-100](file://crates/fumox-server/src/main.rs#L1-L100)
-- [crates/fumox-server/Cargo.toml:1-45](file://crates/fumox-server/Cargo.toml#L1-L45)
+- [crates/fumox-server/src/main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L100)
+- [crates/fumox-server/Cargo.toml:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
 
 ### fumox-probe
 Responsibilities:
@@ -345,8 +345,8 @@ Responsibilities:
 The main module introduces constants controlling unavailable-engine escalation, blip collection, abort journal text, and structured per-batch verdict collection. Its architecture assumes the meow-rs controller may become temporarily unavailable mid-batch, so each lane uses a budget-aware check and shared atomic counters before the batch settles.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-110](file://crates/fumox-probe/src/main.rs#L1-L110)
-- [crates/fumox-probe/Cargo.toml:1-33](file://crates/fumox-probe/Cargo.toml#L1-L33)
+- [crates/fumox-probe/src/main.rs:1-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L110)
+- [crates/fumox-probe/Cargo.toml:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
 
 ## Architecture Overview
 
@@ -397,9 +397,9 @@ graph LR
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:180-225](file://USERGUIDE.md#L180-L225)
-- [crates/fumox-server/src/main.rs:1-140](file://crates/fumox-server/src/main.rs#L1-L140)
-- [crates/fumox-probe/src/main.rs:1-80](file://crates/fumox-probe/src/main.rs#L1-L80)
+- [USERGUIDE.md:180-225](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L180-L225)
+- [crates/fumox-server/src/main.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L140)
+- [crates/fumox-probe/src/main.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L80)
 
 At runtime:
 - The server owns sources, profiles, pipeline definitions, ingested proxies, fetch logs, retention, and exported content.
@@ -408,8 +408,8 @@ At runtime:
 - The probe contacts meow-rs only through its REST API; Fumox never installs or controls the meow-rs process itself.
 
 **Section sources**
-- [USERGUIDE.md:180-225](file://USERGUIDE.md#L180-L225)
-- [docker-compose.yml:1-60](file://docker-compose.yml#L1-L60)
+- [USERGUIDE.md:180-225](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L180-L225)
+- [docker-compose.yml:1-60](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L60)
 
 ## Extending the Codebase
 
@@ -435,8 +435,8 @@ Complexity notes:
 - Log messages must bound feed-controlled strings: use the provided truncation helper for unsafe lengths.
 
 **Section sources**
-- [crates/fumox-core/src/parsers/mod.rs:1-80](file://crates/fumox-core/src/parsers/mod.rs#L1-L80)
-- [crates/fumox-core/src/parsers/mod.rs:120-200](file://crates/fumox-core/src/parsers/mod.rs#L120-L200)
+- [crates/fumox-core/src/parsers/mod.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L80)
+- [crates/fumox-core/src/parsers/mod.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L120-L200)
 
 ### Extending output formats
 Output encoders live under `crates/fumox-core/src/formats`. Encoders map parsed entries into a format-specific representation and report how many entries could not be represented. Supported structured outputs shown here are Clash and sing-box.
@@ -451,8 +451,8 @@ Performance note:
 The deduplicate implementation is documented specifically for its cost model because names originate from untrusted feeds; naive repeated scanning would degrade badly when many entries share one name.
 
 **Section sources**
-- [crates/fumox-core/src/formats/mod.rs:1-80](file://crates/fumox-core/src/formats/mod.rs#L1-L80)
-- [crates/fumox-core/src/formats/mod.rs:60-120](file://crates/fumox-core/src/formats/mod.rs#L60-L120)
+- [crates/fumox-core/src/formats/mod.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L80)
+- [crates/fumox-core/src/formats/mod.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L60-L120)
 
 ### Writing unit or integration tests
 Testing conventions visible in the repository:
@@ -468,9 +468,9 @@ Recommendations:
 - When testing parser behavior, assert on `LineOutcome` variants and parse error kinds rather than unstable display messages.
 
 **Section sources**
-- [crates/fumox-core/Cargo.toml:24-38](file://crates/fumox-core/Cargo.toml#L24-L38)
-- [crates/fumox-server/Cargo.toml:37-45](file://crates/fumox-server/Cargo.toml#L37-L45)
-- [crates/fumox-probe/Cargo.toml:25-33](file://crates/fumox-probe/Cargo.toml#L25-L33)
+- [crates/fumox-core/Cargo.toml:24-38](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L24-L38)
+- [crates/fumox-server/Cargo.toml:37-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L37-L45)
+- [crates/fumox-probe/Cargo.toml:25-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L25-L33)
 
 ### Commit and release conventions
 Conventional commits control the structure of automated changelog drafts. Categories accepted by `cliff.toml`:
@@ -495,8 +495,8 @@ Recommended commit subject patterns:
 The changelog generator produces dated rows for rolling image snapshots. Published releases match image sha tags; operators should compare their pulled image tag with the hash section or diff against dates.
 
 **Section sources**
-- [cliff.toml:1-62](file://cliff.toml#L1-L62)
-- [USERGUIDE.md:220-280](file://USERGUIDE.md#L220-L280)
+- [cliff.toml:1-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L1-L62)
+- [USERGUIDE.md:220-280](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L220-L280)
 
 ## Database Migration Workflow
 
@@ -509,7 +509,7 @@ The changelog generator produces dated rows for rolling image snapshots. Publish
 Migration filenames imply the schema evolution order, and `fumox_server` invokes `migrate_with` immediately after connecting to the pool.
 
 ### Repair migration checksums
-If a migration file changed after the migration had already been recorded—common when comments or formatting drift differs from sqlx’s checksum—the server can refuse to continue rather than silently applying unexpected DDL. The repository includes:
+If a migration file changed after the migration had already been recorded (common when comments or formatting drift differs from sqlx’s checksum), the server can refuse to continue rather than silently applying unexpected DDL. The repository includes:
 - A `Repair` variant used by the migration runner based on `allow_checksum_repair`.
 - The example binary `repair_migration_checksums`, built as a cargo binary target, not an example.
 - Tests exercising repair behavior under `crates/fumox-core/tests/migration_repair.rs`.
@@ -537,14 +537,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/db.rs:1-80](file://crates/fumox-core/src/db.rs#L1-L80)
-- [config/app.toml:120-165](file://config/app.toml#L120-L165)
-- [crates/fumox-core/Cargo.toml:9-22](file://crates/fumox-core/Cargo.toml#L9-L22)
+- [crates/fumox-core/src/db.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L80)
+- [config/app.toml:120-165](https://github.com/viktor45/fumox/blob/main/config/app.toml#L120-L165)
+- [crates/fumox-core/Cargo.toml:9-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L9-L22)
 
 **Section sources**
-- [crates/fumox-core/src/db.rs:1-80](file://crates/fumox-core/src/db.rs#L1-L80)
-- [config/app.toml:120-165](file://config/app.toml#L120-L165)
-- [crates/fumox-core/Cargo.toml:9-22](file://crates/fumox-core/Cargo.toml#L9-L22)
+- [crates/fumox-core/src/db.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L80)
+- [config/app.toml:120-165](https://github.com/viktor45/fumox/blob/main/config/app.toml#L120-L165)
+- [crates/fumox-core/Cargo.toml:9-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L9-L22)
 
 ## Debugging Async Tokio Tasks
 
@@ -571,9 +571,9 @@ Tests that validate timeouts, backoff, and cycle budgets rely on tokio’s pause
 - Respect cycle budgets in the probe so health checking remains predictable even under heavy workloads.
 
 **Section sources**
-- [crates/fumox-core/src/bootstrap.rs:1-60](file://crates/fumox-core/src/bootstrap.rs#L1-L60)
-- [crates/fumox-core/src/parsers/mod.rs:150-200](file://crates/fumox-core/src/parsers/mod.rs#L150-L200)
-- [crates/fumox-probe/src/main.rs:80-160](file://crates/fumox-probe/src/main.rs#L80-L160)
+- [crates/fumox-core/src/bootstrap.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L1-L60)
+- [crates/fumox-core/src/parsers/mod.rs:150-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L150-L200)
+- [crates/fumox-probe/src/main.rs:80-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L80-L160)
 
 ## Performance Considerations
 
@@ -623,9 +623,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/parsers/mod.rs:60-120](file://crates/fumox-core/src/parsers/mod.rs#L60-L120)
-- [crates/fumox-core/src/formats/mod.rs:1-60](file://crates/fumox-core/src/formats/mod.rs#L1-L60)
-- [crates/fumox-core/src/formats/mod.rs:60-120](file://crates/fumox-core/src/formats/mod.rs#L60-L120)
+- [crates/fumox-core/src/parsers/mod.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L60-L120)
+- [crates/fumox-core/src/formats/mod.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L60)
+- [crates/fumox-core/src/formats/mod.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L60-L120)
 
 ### Best practices
 - Bound every attacker-controlled string length before logging or storing it.
@@ -636,9 +636,9 @@ flowchart TD
 - Treat backend healthiness (meow-rs, upstream sources) as noisy: collapse transient failures into backoff rather than penalizing individual proxies.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-160](file://crates/fumox-probe/src/main.rs#L1-L160)
-- [crates/fumox-core/src/parsers/mod.rs:60-120](file://crates/fumox-core/src/parsers/mod.rs#L60-L120)
-- [crates/fumox-core/src/formats/mod.rs:1-120](file://crates/fumox-core/src/formats/mod.rs#L1-L120)
+- [crates/fumox-probe/src/main.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L160)
+- [crates/fumox-core/src/parsers/mod.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L60-L120)
+- [crates/fumox-core/src/formats/mod.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L120)
 
 ## Dependency Auditing
 Dependencies are audited through `cargo-audit`, reading the workspace lockfile rather than one crate at a time. The audit configuration has no active ignores. Because cargo-audit treats warnings as non-fatal by default, the configuration escalates advisory severity by denying warnings.
@@ -654,8 +654,8 @@ Notes:
 - Do not add blanket ignores for crates actually compiled into the graph.
 
 **Section sources**
-- [.cargo/audit.toml:1-23](file://.cargo/audit.toml#L1-L23)
-- [Cargo.toml:21-76](file://Cargo.toml#L21-L76)
+- [.cargo/audit.toml:1-23](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml#L1-L23)
+- [Cargo.toml:21-76](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L21-L76)
 
 ## Troubleshooting Guide
 
@@ -672,11 +672,11 @@ Notes:
 | Formatting fails in CI | Edition/style mismatch | Use a Rust toolchain supporting edition and style `2024`, matching `rustfmt.toml`. |
 
 **Section sources**
-- [README.md:45-122](file://README.md#L45-L122)
-- [docker-compose.yml:80-150](file://docker-compose.yml#L80-L150)
-- [config/app.toml:90-170](file://config/app.toml#L90-L170)
-- [crates/fumox-core/src/db.rs:41-80](file://crates/fumox-core/src/db.rs#L41-L80)
-- [crates/fumox-core/src/bootstrap.rs:40-96](file://crates/fumox-core/src/bootstrap.rs#L40-L96)
+- [README.md:45-122](https://github.com/viktor45/fumox/blob/main/README.md#L45-L122)
+- [docker-compose.yml:80-150](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L80-L150)
+- [config/app.toml:90-170](https://github.com/viktor45/fumox/blob/main/config/app.toml#L90-L170)
+- [crates/fumox-core/src/db.rs:41-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L41-L80)
+- [crates/fumox-core/src/bootstrap.rs:40-96](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L40-L96)
 
 ## Conclusion
 Fumox is a small but complete Rust service: the server aggregates, normalizes, pipelines, caches, and publishes subscriptions; the probe continuously validates and repairs proxy health state; the shared core holds everything from models and parsers to persistence and configuration.

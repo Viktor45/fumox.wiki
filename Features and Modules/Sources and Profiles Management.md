@@ -2,15 +2,15 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [crates/fumox-core/src/models.rs](file://crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/sources.rs](file://crates/fumox-core/src/repo/sources.rs)
-- [crates/fumox-core/src/repo/profiles.rs](file://crates/fumox-core/src/repo/profiles.rs)
-- [crates/fumox-server/src/admin/handlers/sources.rs](file://crates/fumox-server/src/admin/handlers/sources.rs)
-- [crates/fumox-server/src/admin/handlers/profiles.rs](file://crates/fumox-server/src/admin/handlers/profiles.rs)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [locales/en.toml](file://locales/en.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [crates/fumox-core/src/repo/sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
+- [crates/fumox-core/src/repo/profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs)
+- [crates/fumox-server/src/admin/handlers/sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs)
+- [crates/fumox-server/src/admin/handlers/profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [locales/en.toml](https://github.com/viktor45/fumox/blob/main/locales/en.toml)
 </cite>
 
 ## Table of Contents
@@ -33,8 +33,8 @@ At a high level:
 - The server periodically refreshes enabled sources, parses and normalizes proxies, applies pipelines, performs health checks, and serves stable subscription URLs for clients.
 
 **Section sources**
-- [USERGUIDE.md:41-100](file://USERGUIDE.md#L41-L100)
-- [USERGUIDE.md:280-365](file://USERGUIDE.md#L280-L365)
+- [USERGUIDE.md:41-100](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L41-L100)
+- [USERGUIDE.md:280-365](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L280-L365)
 
 ## Project Structure
 The relevant implementation spans two crates:
@@ -67,14 +67,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:180-260](file://crates/fumox-server/src/admin/handlers/sources.rs#L180-L260)
-- [crates/fumox-server/src/admin/handlers/profiles.rs:1-120](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
-- [crates/fumox-core/src/models.rs:500-780](file://crates/fumox-core/src/models.rs#L500-L780)
-- [crates/fumox-core/src/repo/sources.rs:1-200](file://crates/fumox-core/src/repo/sources.rs#L1-L200)
-- [crates/fumox-core/src/repo/profiles.rs:1-180](file://crates/fumox-core/src/repo/profiles.rs#L1-L180)
+- [crates/fumox-server/src/admin/handlers/sources.rs:180-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L180-L260)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
+- [crates/fumox-core/src/models.rs:500-780](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L500-L780)
+- [crates/fumox-core/src/repo/sources.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L200)
+- [crates/fumox-core/src/repo/profiles.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L1-L180)
 
 **Section sources**
-- [USERGUIDE.md:41-100](file://USERGUIDE.md#L41-L100)
+- [USERGUIDE.md:41-100](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L41-L100)
 
 ## Core Components
 ### Source Model
@@ -95,8 +95,8 @@ A source carries its identity (`id`, optional `slug`, optional `/src` access tok
 - Status fields: last fetched time, last error, error class.
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:500-575](file://crates/fumox-core/src/models.rs#L500-L575)
-- [USERGUIDE.md:540-576](file://USERGUIDE.md#L540-L576)
+- [crates/fumox-core/src/models.rs:500-575](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L500-L575)
+- [USERGUIDE.md:540-576](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L540-L576)
 
 ### Profile Model
 A profile is a named combination of sources and output rules:
@@ -108,8 +108,8 @@ A profile is a named combination of sources and output rules:
 - Enabled flag and timestamps.
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:710-760](file://crates/fumox-core/src/models.rs#L710-L760)
-- [crates/fumox-core/src/repo/profiles.rs:10-70](file://crates/fumox-core/src/repo/profiles.rs#L10-L70)
+- [crates/fumox-core/src/models.rs:710-760](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L710-L760)
+- [crates/fumox-core/src/repo/profiles.rs:10-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L10-L70)
 
 ## Architecture Overview
 The user workflow begins at the admin panel and flows through handlers into repository methods backed by SQLite. The server also runs a scheduler to periodically fetch enabled sources, which affects both profile output and public endpoints.
@@ -149,13 +149,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:230-340](file://crates/fumox-server/src/admin/handlers/sources.rs#L230-L340)
-- [crates/fumox-server/src/admin/handlers/profiles.rs:300-420](file://crates/fumox-server/src/admin/handlers/profiles.rs#L300-L420)
-- [crates/fumox-core/src/repo/profiles.rs:140-178](file://crates/fumox-core/src/repo/profiles.rs#L140-L178)
+- [crates/fumox-server/src/admin/handlers/sources.rs:230-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L230-L340)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:300-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L300-L420)
+- [crates/fumox-core/src/repo/profiles.rs:140-178](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L140-L178)
 
 **Section sources**
-- [USERGUIDE.md:56-100](file://USERGUIDE.md#L56-L100)
-- [USERGUIDE.md:495-576](file://USERGUIDE.md#L495-L576)
+- [USERGUIDE.md:56-100](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L56-L100)
+- [USERGUIDE.md:495-576](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L495-L576)
 
 ## Detailed Component Analysis
 
@@ -187,10 +187,10 @@ sequenceDiagram
 There is no separate dry-run endpoint exposed by the analyzed handlers. URL and header safety are checked on save; successful submission queues an immediate refresh rather than returning a dedicated test result. Errors during that refresh appear in the source’s polling status and its fetch log.
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:180-340](file://crates/fumox-server/src/admin/handlers/sources.rs#L180-L340)
-- [crates/fumox-server/src/admin/handlers/sources.rs:575-814](file://crates/fumox-server/src/admin/handlers/sources.rs#L575-L814)
-- [crates/fumox-server/src/admin/handlers/sources.rs:710-790](file://crates/fumox-server/src/admin/handlers/sources.rs#L710-L790)
-- [crates/fumox-server/src/admin/handlers/sources.rs:820-1137](file://crates/fumox-server/src/admin/handlers/sources.rs#L820-L1137)
+- [crates/fumox-server/src/admin/handlers/sources.rs:180-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L180-L340)
+- [crates/fumox-server/src/admin/handlers/sources.rs:575-814](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L575-L814)
+- [crates/fumox-server/src/admin/handlers/sources.rs:710-790](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L710-L790)
+- [crates/fumox-server/src/admin/handlers/sources.rs:820-1137](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L820-L1137)
 
 ### Editing a Source
 Editing differs from creating in two important ways:
@@ -215,12 +215,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/repo/sources.rs:210-320](file://crates/fumox-core/src/repo/sources.rs#L210-L320)
-- [crates/fumox-server/src/admin/handlers/sources.rs:620-814](file://crates/fumox-server/src/admin/handlers/sources.rs#L620-L814)
+- [crates/fumox-core/src/repo/sources.rs:210-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L210-L320)
+- [crates/fumox-server/src/admin/handlers/sources.rs:620-814](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L620-L814)
 
 **Section sources**
-- [crates/fumox-core/src/repo/sources.rs:200-380](file://crates/fumox-core/src/repo/sources.rs#L200-L380)
-- [crates/fumox-server/src/admin/handlers/sources.rs:595-814](file://crates/fumox-server/src/admin/handlers/sources.rs#L595-L814)
+- [crates/fumox-core/src/repo/sources.rs:200-380](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L200-L380)
+- [crates/fumox-server/src/admin/handlers/sources.rs:595-814](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L595-L814)
 
 ### Toggling and Refreshing a Source
 #### Toggle Enable/Disable
@@ -260,12 +260,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:1650-1750](file://crates/fumox-server/src/admin/handlers/sources.rs#L1650-L1750)
-- [crates/fumox-server/src/admin/handlers/sources.rs:1824-1950](file://crates/fumox-server/src/admin/handlers/sources.rs#L1824-L1950)
+- [crates/fumox-server/src/admin/handlers/sources.rs:1650-1750](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1650-L1750)
+- [crates/fumox-server/src/admin/handlers/sources.rs:1824-1950](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1824-L1950)
 
 **Section sources**
-- [crates/fumox-core/src/repo/sources.rs:320-380](file://crates/fumox-core/src/repo/sources.rs#L320-L380)
-- [crates/fumox-server/src/admin/handlers/sources.rs:1650-1950](file://crates/fumox-server/src/admin/handlers/sources.rs#L1650-L1950)
+- [crates/fumox-core/src/repo/sources.rs:320-380](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L320-L380)
+- [crates/fumox-server/src/admin/handlers/sources.rs:1650-1950](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1650-L1950)
 
 ### Removing a Source
 Deleting a source removes the source row and disconnects linked proxies. A cleanup sweep then decides what to do with disconnected proxies depending on configuration (`drop_gate`, `removed_as_unknown`). It does not immediately purge everything unless configured to do so.
@@ -273,8 +273,8 @@ Deleting a source removes the source row and disconnects linked proxies. A clean
 After deletion, proxies that were still fed by other sources keep their links and state; only the unlinked proxy feed is affected.
 
 **Section sources**
-- [USERGUIDE.md:740-795](file://USERGUIDE.md#L740-L795)
-- [crates/fumox-core/src/repo/sources.rs:560-580](file://crates/fumox-core/src/repo/sources.rs#L560-L580)
+- [USERGUIDE.md:740-795](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L740-L795)
+- [crates/fumox-core/src/repo/sources.rs:560-580](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L560-L580)
 
 ### Status Inspection and Logs
 #### Source Detail Page
@@ -298,9 +298,9 @@ For `/sub` and `/src`, the last-fetch error class determines response behavior:
 - Output-format incompatibility: output subset with skipped-count warnings.
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:1400-1530](file://crates/fumox-server/src/admin/handlers/sources.rs#L1400-L1530)
-- [crates/fumox-server/src/admin/handlers/sources.rs:1530-1650](file://crates/fumox-server/src/admin/handlers/sources.rs#L1530-L1650)
-- [USERGUIDE.md:650-740](file://USERGUIDE.md#L650-L740)
+- [crates/fumox-server/src/admin/handlers/sources.rs:1400-1530](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1400-L1530)
+- [crates/fumox-server/src/admin/handlers/sources.rs:1530-1650](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1530-L1650)
+- [USERGUIDE.md:650-740](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L650-L740)
 
 ### Creating a Profile
 #### User Workflow
@@ -325,9 +325,9 @@ Available output formats:
 Each format is localized and described by its machine name and a short content description in tooltips. If none apply, the service falls back appropriately when generating the generated response.
 
 **Section sources**
-- [USERGUIDE.md:500-540](file://USERGUIDE.md#L500-L540)
-- [crates/fumox-server/src/admin/handlers/profiles.rs:180-300](file://crates/fumox-server/src/admin/handlers/profiles.rs#L180-L300)
-- [crates/fumox-core/src/models.rs:740-780](file://crates/fumox-core/src/models.rs#L740-L780)
+- [USERGUIDE.md:500-540](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L500-L540)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:180-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L180-L300)
+- [crates/fumox-core/src/models.rs:740-780](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L740-L780)
 
 ### Editing a Profile
 Editing preserves sensitive token semantics:
@@ -356,24 +356,24 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/handlers/profiles.rs:380-560](file://crates/fumox-server/src/admin/handlers/profiles.rs#L380-L560)
-- [crates/fumox-core/src/repo/profiles.rs:140-240](file://crates/fumox-core/src/repo/profiles.rs#L140-L240)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:380-560](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L380-L560)
+- [crates/fumox-core/src/repo/profiles.rs:140-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L140-L240)
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/profiles.rs:380-950](file://crates/fumox-server/src/admin/handlers/profiles.rs#L380-L950)
-- [crates/fumox-core/src/repo/profiles.rs:140-240](file://crates/fumox-core/src/repo/profiles.rs#L140-L240)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:380-950](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L380-L950)
+- [crates/fumox-core/src/repo/profiles.rs:140-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L140-L240)
 
 ### Toggling a Profile
 Profile enable/disable uses a targeted update that flips only the enabled column and records the update timestamp. It returns the new boolean and updated timestamp. The list view reflects the enabled state immediately.
 
 **Section sources**
-- [crates/fumox-core/src/repo/profiles.rs:230-270](file://crates/fumox-core/src/repo/profiles.rs#L230-L270)
+- [crates/fumox-core/src/repo/profiles.rs:230-270](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L230-L270)
 
 ### Removing a Profile
 Deleting a profile removes its row and the associated composition entries. Its subscription endpoint stops working; underlying sources and proxies remain untouched.
 
 **Section sources**
-- [crates/fumox-core/src/repo/profiles.rs:220-240](file://crates/fumox-core/src/repo/profiles.rs#L220-L240)
+- [crates/fumox-core/src/repo/profiles.rs:220-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L220-L240)
 
 ### Generating Subscription URLs
 - `/sub/{id or slug}` serves the assembled and encoded profile output.
@@ -384,8 +384,8 @@ Deleting a profile removes its row and the associated composition entries. Its s
 Response behavior depends on source fetch outcomes and output compatibility, including stale snapshots, parse warnings, quarantine warnings, skipped incompatible entries, and upstream status passthrough.
 
 **Section sources**
-- [USERGUIDE.md:495-540](file://USERGUIDE.md#L495-L540)
-- [USERGUIDE.md:650-740](file://USERGUIDE.md#L650-L740)
+- [USERGUIDE.md:495-540](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L495-L540)
+- [USERGUIDE.md:650-740](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L650-L740)
 
 ## Dependency Analysis
 Source and profile repository layers depend on common domain models and the SQLite connection pool. Handlers depend on repositories, i18n, CSRF, pipeline-editor helpers, and caching.
@@ -405,10 +405,10 @@ graph LR
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:1-120](file://crates/fumox-server/src/admin/handlers/sources.rs#L1-L120)
-- [crates/fumox-server/src/admin/handlers/profiles.rs:1-120](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
-- [crates/fumox-core/src/repo/sources.rs:1-40](file://crates/fumox-core/src/repo/sources.rs#L1-L40)
-- [crates/fumox-core/src/repo/profiles.rs:1-40](file://crates/fumox-core/src/repo/profiles.rs#L1-L40)
+- [crates/fumox-server/src/admin/handlers/sources.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1-L120)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
+- [crates/fumox-core/src/repo/sources.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L40)
+- [crates/fumox-core/src/repo/profiles.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L1-L40)
 
 Coupling and cohesion characteristics:
 - Repositories encapsulate schema-specific SQL and model mapping; domain models are database-agnostic.
@@ -426,9 +426,9 @@ External integration points:
 - Subscription responses honor cache stale-while-revalidate semantics behind the public listener.
 
 **Section sources**
-- [crates/fumox-core/src/repo/sources.rs:200-420](file://crates/fumox-core/src/repo/sources.rs#L200-L420)
-- [crates/fumox-core/src/repo/profiles.rs:140-270](file://crates/fumox-core/src/repo/profiles.rs#L140-L270)
-- [crates/fumox-core/src/config.rs:180-220](file://crates/fumox-core/src/config.rs#L180-L220)
+- [crates/fumox-core/src/repo/sources.rs:200-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L200-L420)
+- [crates/fumox-core/src/repo/profiles.rs:140-270](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L140-L270)
+- [crates/fumox-core/src/config.rs:180-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L180-L220)
 
 ## Performance Considerations
 - **TTL-based scheduling**: the scheduler does not poll on a fixed clock for a source; it waits at least the cache TTL since the last successful fetch. A failed attempt does not make the stored payload appear fresh.
@@ -443,9 +443,9 @@ Operational recommendations:
 - Avoid setting a very strict IP family unless you know the source resolves under exactly that stack; misconfiguration triggers a source error on every fetch.
 
 **Section sources**
-- [crates/fumox-core/src/repo/sources.rs:210-320](file://crates/fumox-core/src/repo/sources.rs#L210-L320)
-- [crates/fumox-core/src/repo/sources.rs:520-600](file://crates/fumox-core/src/repo/sources.rs#L520-L600)
-- [USERGUIDE.md:610-740](file://USERGUIDE.md#L610-L740)
+- [crates/fumox-core/src/repo/sources.rs:210-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L210-L320)
+- [crates/fumox-core/src/repo/sources.rs:520-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L520-L600)
+- [USERGUIDE.md:610-740](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L610-L740)
 
 ## Troubleshooting Guide
 ### Invalid or Restricted URL
@@ -455,7 +455,7 @@ Operational recommendations:
 - **DNS/TLS resolution or unsafe target**: handled through the fetcher’s policy; the same error path is surfaced as a URL validation error when saving.
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:740-814](file://crates/fumox-server/src/admin/handlers/sources.rs#L740-L814)
+- [crates/fumox-server/src/admin/handlers/sources.rs:740-814](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L740-L814)
 
 ### SSL Issues
 SSL handshake errors during actual fetching become fetch outcomes and are recorded on the source row. They surface:
@@ -466,8 +466,8 @@ SSL handshake errors during actual fetching become fetch outcomes and are record
 On public requests, this may manifest as a stale snapshot, parse error, or upstream-pass-through behavior depending on the exact failure class.
 
 **Section sources**
-- [crates/fumox-core/src/repo/sources.rs:520-600](file://crates/fumox-core/src/repo/sources.rs#L520-L600)
-- [USERGUIDE.md:650-740](file://USERGUIDE.md#L650-L740)
+- [crates/fumox-core/src/repo/sources.rs:520-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L520-L600)
+- [USERGUIDE.md:650-740](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L650-L740)
 
 ### Malformed Payload
 If an upstream returns HTTP 200 but content cannot be parsed:
@@ -477,7 +477,7 @@ If an upstream returns HTTP 200 but content cannot be parsed:
 - Operators should inspect the fetch log and either adjust input format pins or the parsing pipeline.
 
 **Section sources**
-- [USERGUIDE.md:650-710](file://USERGUIDE.md#L650-L710)
+- [USERGUIDE.md:650-710](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L650-L710)
 
 ### Header and Authentication Problems
 - Missing colon in a header line: field error listing the offending line.
@@ -487,7 +487,7 @@ If an upstream returns HTTP 200 but content cannot be parsed:
 - Invalid header map: shared validation reports a localized message.
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:820-1060](file://crates/fumox-server/src/admin/handlers/sources.rs#L820-L1060)
+- [crates/fumox-server/src/admin/handlers/sources.rs:820-1060](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L820-L1060)
 
 ### Invalid Source or Profile Compositions
 - Unknown protocol names in a source’s protocol allowlist produce errors.
@@ -496,15 +496,15 @@ If an upstream returns HTTP 200 but content cannot be parsed:
 - A malformed pipeline section produces a pipeline error, replayed alongside other per-field messages.
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/sources.rs:950-1000](file://crates/fumox-server/src/admin/handlers/sources.rs#L950-L1000)
-- [crates/fumox-server/src/admin/handlers/profiles.rs:420-560](file://crates/fumox-server/src/admin/handlers/profiles.rs#L420-L560)
+- [crates/fumox-server/src/admin/handlers/sources.rs:950-1000](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L950-L1000)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:420-560](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L420-L560)
 
 ### Rate Limiting and Backoff
 - Too many requests from one IP return `429 Too Many Requests` on subscription endpoints.
 - Failed sources receive growing backoff; the scheduler picks them up again once the window expires.
 
 **Section sources**
-- [USERGUIDE.md:680-710](file://USERGUIDE.md#L680-L710)
+- [USERGUIDE.md:680-710](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L680-L710)
 
 ### Migration and Format Change Notes
 When changing formats or input/parsing behavior after data exists:
@@ -517,9 +517,9 @@ When changing formats or input/parsing behavior after data exists:
 - **Legacy profile tokens**: earlier rows may still hold plain-text tokens; a repository helper rewrote legacy tokens into hashes. The verification layer continues to work with either form during transition, but the recommended operation is to ensure tokens have been migrated.
 
 **Section sources**
-- [crates/fumox-core/src/repo/sources.rs:210-320](file://crates/fumox-core/src/repo/sources.rs#L210-L320)
-- [crates/fumox-core/src/repo/profiles.rs:200-270](file://crates/fumox-core/src/repo/profiles.rs#L200-L270)
-- [crates/fumox-server/src/admin/handlers/profiles.rs:880-950](file://crates/fumox-server/src/admin/handlers/profiles.rs#L880-L950)
+- [crates/fumox-core/src/repo/sources.rs:210-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L210-L320)
+- [crates/fumox-core/src/repo/profiles.rs:200-270](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L200-L270)
+- [crates/fumox-server/src/admin/handlers/profiles.rs:880-950](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L880-L950)
 
 ### Where to Inspect Results
 - **Dashboard**: source/proxy totals, recent fetch success rate, probe heartbeat, top failure reasons.
@@ -528,7 +528,7 @@ When changing formats or input/parsing behavior after data exists:
 - **Proxies**: global browser to inspect lifecycle status, geo, probe history, and per-proxy diagnostics.
 
 **Section sources**
-- [USERGUIDE.md:720-820](file://USERGUIDE.md#L720-L820)
+- [USERGUIDE.md:720-820](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L720-L820)
 
 ## Conclusion
 Sources and profiles are complementary configuration objects. Sources describe where and how proxy lists arrive; profiles decide which of those sources compose a stable subscription and how it is rendered.

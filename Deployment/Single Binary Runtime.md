@@ -2,16 +2,16 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [Cargo.toml](file://Cargo.toml)
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/bootstrap.rs](file://crates/fumox-core/src/bootstrap.rs)
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/src/logging.rs](file://crates/fumox-core/src/logging.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-core/src/bootstrap.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/src/logging.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
 </cite>
 
 ## Table of Contents
@@ -51,13 +51,13 @@ flowchart LR
 ```
 
 **Diagram sources**  
-- [crates/fumox-server/src/main.rs:24-76](file://crates/fumox-server/src/main.rs#L24-L76)
-- [crates/fumox-probe/src/main.rs:1-44](file://crates/fumox-probe/src/main.rs#L1-L44)
-- [crates/fumox-core/src/db.rs:24-43](file://crates/fumox-core/src/db.rs#L24-L43)
+- [crates/fumox-server/src/main.rs:24-76](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L24-L76)
+- [crates/fumox-probe/src/main.rs:1-44](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L44)
+- [crates/fumox-core/src/db.rs:24-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L24-L43)
 
 **Section sources**  
-- [README.md:1-42](file://README.md#L1-L42)
-- [USERGUIDE.md:118-197](file://USERGUIDE.md#L118-L197)
+- [README.md:1-42](https://github.com/viktor45/fumox/blob/main/README.md#L1-L42)
+- [USERGUIDE.md:118-197](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L118-L197)
 
 ## Build Requirements
 
@@ -79,7 +79,7 @@ cargo build --release -p fumox-server
 cargo build --release -p fumox-probe
 ```
 
-Both binaries are single executables. Do not look for shared `.so` files inside a target directory — the goal of a static Linux runtime is to carry every dependency into the binary itself.
+Both binaries are single executables. Do not look for shared `.so` files inside a target directory. The goal of a static Linux runtime is to carry every dependency into the binary itself.
 
 ### Cross-compilation on Linux
 
@@ -106,10 +106,10 @@ If you see a native SQLite header or library error during compilation, add or up
 For reference, the key dependency declarations live in the workspace manifest.
 
 **Section sources**  
-- [Cargo.toml:1-17](file://Cargo.toml#L1-L17)
-- [Cargo.toml:61-91](file://Cargo.toml#L61-L91)
-- [Cargo.toml:131-141](file://Cargo.toml#L131-L141)
-- [README.md:20-42](file://README.md#L20-L42)
+- [Cargo.toml:1-17](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L17)
+- [Cargo.toml:61-91](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L61-L91)
+- [Cargo.toml:131-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L131-L141)
+- [README.md:20-42](https://github.com/viktor45/fumox/blob/main/README.md#L20-L42)
 
 ## Project Layout for a Static Linux Binary
 
@@ -119,8 +119,8 @@ After a successful `cargo build --release`, copy only the needed artifacts to th
 |---|---|---|---|
 | `/opt/fumox/bin/fumox-server` | Server executable | No | Not directly; rebuild and replace atomically |
 | `/opt/fumox/bin/fumox-probe` | Probe executable | No | Not directly; rebuild and replace atomically |
-| `/etc/fumox/config/app.toml` | TOML configuration | No | Yes — changes to service behavior |
-| `/var/lib/fumox/data/fumox.db` | SQLite primary database | Yes | Yes — every `.db` file plus sidecars |
+| `/etc/fumox/config/app.toml` | TOML configuration | No | Yes: changes to service behavior |
+| `/var/lib/fumox/data/fumox.db` | SQLite primary database | Yes | Yes: every `.db` file plus sidecars |
 | `/var/lib/fumox/data/fumox.db-wal` | Write-ahead log file | Yes | Must be backed up together with the `.db` file |
 | `/var/lib/fumox/data/fumox.db-shm` | Shared memory file | Yes | Must be backed up together with the `.db` file |
 | `/var/lib/fumox/mmdb/GeoLite2-City.mmdb` | Country/city enrichment | Read-mostly | Yes if provided manually; auto-downloaded otherwise |
@@ -150,8 +150,8 @@ graph TB
 ```
 
 **Diagram sources**  
-- [crates/fumox-core/src/config.rs:23-41](file://crates/fumox-core/src/config.rs#L23-L41)
-- [crates/fumox-core/src/db.rs:45-82](file://crates/fumox-core/src/db.rs#L45-L82)
+- [crates/fumox-core/src/config.rs:23-41](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L23-L41)
+- [crates/fumox-core/src/db.rs:45-82](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L45-L82)
 
 Ownership recommendations:
 
@@ -166,9 +166,9 @@ Ownership recommendations:
 This separation keeps secrets out of unprivileged backups and limits damage if the web-facing listener is compromised.
 
 **Section sources**  
-- [crates/fumox-core/src/config.rs:23-41](file://crates/fumox-core/src/config.rs#L23-L41)
-- [crates/fumox-core/src/db.rs:63-114](file://crates/fumox-core/src/db.rs#L63-L114)
-- [README.md:43-65](file://README.md#L43-L65)
+- [crates/fumox-core/src/config.rs:23-41](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L23-L41)
+- [crates/fumox-core/src/db.rs:63-114](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L63-L114)
+- [README.md:43-65](https://github.com/viktor45/fumox/blob/main/README.md#L43-L65)
 
 ## Invocation and Configuration Precedence
 
@@ -202,7 +202,7 @@ FUMOX_DATABASE__PATH=/var/lib/fumox/data/fumox.db
 FUMOX_GEO__DB_DIR=/var/lib/fumox/mmdb
 ```
 
-All `FUMOX_*` names are validated. Any name that does not map to a known configuration key aborts startup with a message that lists unknown names and suggests similar keys. Values that parse into multiple leaves — such as list-valued fields — are passed through as JSON strings rather than comma-separated tokens.
+All `FUMOX_*` names are validated. Any name that does not map to a known configuration key aborts startup with a message that lists unknown names and suggests similar keys. Values that parse into multiple leaves, such as list-valued fields, are passed through as JSON strings rather than comma-separated tokens.
 
 Configuration precedence is one-directional:
 
@@ -232,16 +232,16 @@ flowchart TD
 ```
 
 **Diagram sources**  
-- [crates/fumox-core/src/config.rs:580-669](file://crates/fumox-core/src/config.rs#L580-L669)
-- [crates/fumox-core/src/config.rs:689-726](file://crates/fumox-core/src/config.rs#L689-L726)
-- [crates/fumox-core/src/bootstrap.rs:27-66](file://crates/fumox-core/src/bootstrap.rs#L27-L66)
+- [crates/fumox-core/src/config.rs:580-669](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L580-L669)
+- [crates/fumox-core/src/config.rs:689-726](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L689-L726)
+- [crates/fumox-core/src/bootstrap.rs:27-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L27-L66)
 
 **Section sources**  
-- [crates/fumox-server/src/main.rs:47-75](file://crates/fumox-server/src/main.rs#L47-L75)
-- [crates/fumox-core/src/config.rs:23-41](file://crates/fumox-core/src/config.rs#L23-L41)
-- [crates/fumox-core/src/config.rs:689-762](file://crates/fumox-core/src/config.rs#L689-L762)
-- [crates/fumox-core/src/config.rs:580-669](file://crates/fumox-core/src/config.rs#L580-L669)
-- [crates/fumox-core/src/bootstrap.rs:27-66](file://crates/fumox-core/src/bootstrap.rs#L27-L66)
+- [crates/fumox-server/src/main.rs:47-75](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L47-L75)
+- [crates/fumox-core/src/config.rs:23-41](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L23-L41)
+- [crates/fumox-core/src/config.rs:689-762](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L689-L762)
+- [crates/fumox-core/src/config.rs:580-669](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L580-L669)
+- [crates/fumox-core/src/bootstrap.rs:27-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L27-L66)
 
 ## Startup Sequence
 
@@ -273,9 +273,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**  
-- [crates/fumox-server/src/main.rs:76-146](file://crates/fumox-server/src/main.rs#L76-L146)
-- [crates/fumox-core/src/bootstrap.rs:27-66](file://crates/fumox-core/src/bootstrap.rs#L27-L66)
-- [crates/fumox-core/src/db.rs:63-114](file://crates/fumox-core/src/db.rs#L63-L114)
+- [crates/fumox-server/src/main.rs:76-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L76-L146)
+- [crates/fumox-core/src/bootstrap.rs:27-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L27-L66)
+- [crates/fumox-core/src/db.rs:63-114](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L63-L114)
 
 Key behaviors:
 
@@ -291,11 +291,11 @@ Key behaviors:
 The health-check flag does not start tracing, open the full database, or run migrations solely to answer the check: it validates networking readiness after the minimal required setup.
 
 **Section sources**  
-- [crates/fumox-server/src/main.rs:76-146](file://crates/fumox-server/src/main.rs#L76-L146)
-- [crates/fumox-server/src/main.rs:201-227](file://crates/fumox-server/src/main.rs#L201-L227)
-- [crates/fumox-server/src/main.rs:574-641](file://crates/fumox-server/src/main.rs#L574-L641)
-- [crates/fumox-core/src/bootstrap.rs:1-24](file://crates/fumox-core/src/bootstrap.rs#L1-L24)
-- [crates/fumox-core/src/bootstrap.rs:27-66](file://crates/fumox-core/src/bootstrap.rs#L27-L66)
+- [crates/fumox-server/src/main.rs:76-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L76-L146)
+- [crates/fumox-server/src/main.rs:201-227](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L201-L227)
+- [crates/fumox-server/src/main.rs:574-641](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L574-L641)
+- [crates/fumox-core/src/bootstrap.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L1-L24)
+- [crates/fumox-core/src/bootstrap.rs:27-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L27-L66)
 
 ## Database, WAL, and Crash Recovery
 
@@ -333,7 +333,7 @@ Every connection enables:
 - Journal mode `wal`.
 - `busy_timeout`, derived from `[database.busy_timeout_ms]`.
 
-If `busy_timeout` is missing, concurrent writers fail immediately instead of waiting for each other, producing `SQLITE_BUSY` errors. For a robust single-host deployment, set a positive timeout large enough to absorb brief contention between server and probe.
+If `busy_timeout` is missing, concurrent writers fail immediately instead of waiting for each other, producing `SQLITE_BUSY` errors. For a single-host deployment, set a positive timeout large enough to absorb brief contention between server and probe.
 
 ### Migration collision protection
 
@@ -352,10 +352,10 @@ On Unix:
 These rules protect the credentials and row data even if another process races for the same filename.
 
 **Section sources**  
-- [crates/fumox-core/src/db.rs:24-43](file://crates/fumox-core/src/db.rs#L24-L43)
-- [crates/fumox-core/src/db.rs:63-114](file://crates/fumox-core/src/db.rs#L63-L114)
-- [crates/fumox-core/src/db.rs:131-155](file://crates/fumox-core/src/db.rs#L131-L155)
-- [crates/fumox-core/src/config.rs:915-941](file://crates/fumox-core/src/config.rs#L915-L941)
+- [crates/fumox-core/src/db.rs:24-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L24-L43)
+- [crates/fumox-core/src/db.rs:63-114](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L63-L114)
+- [crates/fumox-core/src/db.rs:131-155](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L131-L155)
+- [crates/fumox-core/src/config.rs:915-941](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L915-L941)
 
 ## Background Scheduler
 
@@ -385,9 +385,9 @@ flowchart TD
 ```
 
 **Diagram sources**  
-- [crates/fumox-server/src/scheduler.rs:1-32](file://crates/fumox-server/src/scheduler.rs#L1-L32)
-- [crates/fumox-server/src/scheduler.rs:38-44](file://crates/fumox-server/src/scheduler.rs#L38-L44)
-- [crates/fumox-server/src/scheduler.rs:47-145](file://crates/fumox-server/src/scheduler.rs#L47-L145)
+- [crates/fumox-server/src/scheduler.rs:1-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L32)
+- [crates/fumox-server/src/scheduler.rs:38-44](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L38-L44)
+- [crates/fumox-server/src/scheduler.rs:47-145](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L47-L145)
 
 ### Shutdown semantics
 
@@ -402,10 +402,10 @@ During shutdown:
 An orchestrator should use SIGINT or SIGTERM, wait for termination, and set its own hard deadline shorter than infinity. The default drain is bounded, but very slow operations still produce warnings once the deadline elapses.
 
 **Section sources**  
-- [crates/fumox-server/src/main.rs:201-227](file://crates/fumox-server/src/main.rs#L201-L227)
-- [crates/fumox-server/src/main.rs:366-466](file://crates/fumox-server/src/main.rs#L366-L466)
-- [crates/fumox-server/src/main.rs:773-812](file://crates/fumox-server/src/main.rs#L773-L812)
-- [crates/fumox-server/src/scheduler.rs:1-32](file://crates/fumox-server/src/scheduler.rs#L1-L32)
+- [crates/fumox-server/src/main.rs:201-227](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L201-L227)
+- [crates/fumox-server/src/main.rs:366-466](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L366-L466)
+- [crates/fumox-server/src/main.rs:773-812](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L773-L812)
+- [crates/fumox-server/src/scheduler.rs:1-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L32)
 
 ## Logging
 
@@ -441,10 +441,10 @@ Expect lines covering:
 - Shutdown signals, draining, and completion.
 
 **Section sources**  
-- [crates/fumox-core/src/logging.rs:1-29](file://crates/fumox-core/src/logging.rs#L1-L29)
-- [crates/fumox-core/src/logging.rs:31-75](file://crates/fumox-core/src/logging.rs#L31-L75)
-- [crates/fumox-core/src/db.rs:131-155](file://crates/fumox-core/src/db.rs#L131-L155)
-- [crates/fumox-server/src/main.rs:105-116](file://crates/fumox-server/src/main.rs#L105-L116)
+- [crates/fumox-core/src/logging.rs:1-29](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs#L1-L29)
+- [crates/fumox-core/src/logging.rs:31-75](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs#L31-L75)
+- [crates/fumox-core/src/db.rs:131-155](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L131-L155)
+- [crates/fumox-server/src/main.rs:105-116](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L105-L116)
 
 ## Production Hardening
 
@@ -595,9 +595,9 @@ Timezone and locale requirements
 Global time is UTC everywhere in the database, exports, and logs. Administrative UI dates displayed by the browser use the client timezone, while server-side timestamps remain UTC. However, if the platform’s libc timezone or locale cannot be determined, date rendering and scheduling assumptions may become inconsistent. Install the usual time zone archive and locale packs before deploying outside containers.
 
 **Section sources**  
-- [USERGUIDE.md:750-757](file://USERGUIDE.md#L750-L757)
-- [crates/fumox-server/src/main.rs:773-812](file://crates/fumox-server/src/main.rs#L773-L812)
-- [crates/fumox-probe/src/main.rs:3330-3358](file://crates/fumox-probe/src/main.rs#L3330-L3358)
+- [USERGUIDE.md:750-757](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L750-L757)
+- [crates/fumox-server/src/main.rs:773-812](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L773-L812)
+- [crates/fumox-probe/src/main.rs:3330-3358](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L3330-L3358)
 
 ## Operational Procedures
 
@@ -686,12 +686,12 @@ Or route journal entries through a log shipper that preserves fields such as `co
 
 ### Timezone, locale, and scheduling assumptions
 
-Scheduling, timeouts, TTL checks, and retention are based on monotonic and wall-clock timing derived from system time and UTC epoch values. They are not affected by a user’s browser timezone. Still, install correct time zone data on the host if the system relies on libc time conversions for logging formatting or scheduled jobs. Misconfigured timezone data should not be confused with incorrect UTC values — UTC is preserved globally.
+Scheduling, timeouts, TTL checks, and retention are based on monotonic and wall-clock timing derived from system time and UTC epoch values. They are not affected by a user’s browser timezone. Still, install correct time zone data on the host if the system relies on libc time conversions for logging formatting or scheduled jobs. Misconfigured timezone data should not be confused with incorrect UTC values, since UTC is preserved globally.
 
 **Section sources**  
-- [USERGUIDE.md:1727-1740](file://USERGUIDE.md#L1727-L1740)
-- [crates/fumox-server/src/main.rs:366-466](file://crates/fumox-server/src/main.rs#L366-L466)
-- [crates/fumox-server/src/main.rs:773-812](file://crates/fumox-server/src/main.rs#L773-L812)
+- [USERGUIDE.md:1727-1740](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1727-L1740)
+- [crates/fumox-server/src/main.rs:366-466](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L366-L466)
+- [crates/fumox-server/src/main.rs:773-812](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L773-L812)
 
 ## Troubleshooting
 
@@ -709,8 +709,8 @@ Scheduling, timeouts, TTL checks, and retention are based on monotonic and wall-
 4. Redeploy the rebuilt artifact instead of relying on system `libsqlite3`.
 
 **Section sources**  
-- [README.md:198-206](file://README.md#L198-L206)
-- [Cargo.toml:61-91](file://Cargo.toml#L61-L91)
+- [README.md:198-206](https://github.com/viktor45/fumox/blob/main/README.md#L198-L206)
+- [Cargo.toml:61-91](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L61-L91)
 
 ### Problem: Insufficient permissions on the data directory
 
@@ -729,8 +729,8 @@ chmod 0600 /var/lib/fumox/data/fumox.db
 Existing directories are not automatically hardened by Fumox, but a too-permissive directory logs a warning. Fix ownership and modes owned by the filesystem or service manager.
 
 **Section sources**  
-- [crates/fumox-core/src/db.rs:82-114](file://crates/fumox-core/src/db.rs#L82-L114)
-- [crates/fumox-core/src/db.rs:157-210](file://crates/fumox-core/src/db.rs#L157-L210)
+- [crates/fumox-core/src/db.rs:82-114](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L82-L114)
+- [crates/fumox-core/src/db.rs:157-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L157-L210)
 
 ### Problem: “Config file not found” or wrong config path
 
@@ -745,9 +745,9 @@ Existing directories are not automatically hardened by Fumox, but a too-permissi
 - Avoid relying on `config/app.toml` relative to a process working directory unless the caller explicitly sets `WorkingDirectory`.
 
 **Section sources**  
-- [crates/fumox-core/src/config.rs:31-41](file://crates/fumox-core/src/config.rs#L31-L41)
-- [crates/fumox-core/src/config.rs:119-167](file://crates/fumox-core/src/config.rs#L119-L167)
-- [crates/fumox-core/src/bootstrap.rs:38-66](file://crates/fumox-core/src/bootstrap.rs#L38-L66)
+- [crates/fumox-core/src/config.rs:31-41](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L31-L41)
+- [crates/fumox-core/src/config.rs:119-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L119-L167)
+- [crates/fumox-core/src/bootstrap.rs:38-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L38-L66)
 
 ### Problem: Environment variable does not take effect
 
@@ -768,8 +768,8 @@ Existing directories are not automatically hardened by Fumox, but a too-permissi
 Compare the printed TOML with the environment and file. Correct typos using `FUMOX_SECTION__KEY`. Remove variables from the process environment when testing TOML-only edits.
 
 **Section sources**  
-- [crates/fumox-core/src/config.rs:689-762](file://crates/fumox-core/src/config.rs#L689-L762)
-- [crates/fumox-core/src/config.rs:580-669](file://crates/fumox-core/src/config.rs#L580-L669)
+- [crates/fumox-core/src/config.rs:689-762](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L689-L762)
+- [crates/fumox-core/src/config.rs:580-669](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L580-L669)
 
 ### Problem: Database locks or `SQLITE_BUSY`
 
@@ -785,9 +785,9 @@ Compare the printed TOML with the environment and file. Correct typos using `FUM
 - Allow retries on transient lock contention until WAL is settled.
 
 **Section sources**  
-- [crates/fumox-core/src/db.rs:24-43](file://crates/fumox-core/src/db.rs#L24-L43)
-- [crates/fumox-core/src/db.rs:108-114](file://crates/fumox-core/src/db.rs#L108-L114)
-- [crates/fumox-core/src/config.rs:921-941](file://crates/fumox-core/src/config.rs#L921-L941)
+- [crates/fumox-core/src/db.rs:24-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L24-L43)
+- [crates/fumox-core/src/db.rs:108-114](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L108-L114)
+- [crates/fumox-core/src/config.rs:921-941](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L921-L941)
 
 ### Problem: Geo enrichment disabled or empty country filters
 
@@ -804,9 +804,9 @@ Compare the printed TOML with the environment and file. Correct typos using `FUM
 5. Consider mounting predownloaded files from a read-only path and disabling automatic downloads.
 
 **Section sources**  
-- [README.md:43-65](file://README.md#L43-L65)
-- [crates/fumox-server/src/main.rs:574-641](file://crates/fumox-server/src/main.rs#L574-L641)
-- [USERGUIDE.md:1622-1628](file://USERGUIDE.md#L1622-L1628)
+- [README.md:43-65](https://github.com/viktor45/fumox/blob/main/README.md#L43-L65)
+- [crates/fumox-server/src/main.rs:574-641](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L574-L641)
+- [USERGUIDE.md:1622-1628](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1622-L1628)
 
 ### Problem: Health endpoint unreachable behind systemd or systemd socket activation
 
@@ -821,8 +821,8 @@ Compare the printed TOML with the environment and file. Correct typos using `FUM
 - Ensure port exposure is not blocked by firewall, SELinux, or AppArmor before debugging service-level problems.
 
 **Section sources**  
-- [crates/fumox-server/src/main.rs:47-67](file://crates/fumox-server/src/main.rs#L47-L67)
-- [crates/fumox-server/src/main.rs:201-227](file://crates/fumox-server/src/main.rs#L201-L227)
+- [crates/fumox-server/src/main.rs:47-67](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L47-L67)
+- [crates/fumox-server/src/main.rs:201-227](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L201-L227)
 
 ### Problem: Timezone or scheduling anomalies
 
@@ -838,8 +838,8 @@ Compare the printed TOML with the environment and file. Correct typos using `FUM
 4. Adjust frontend display expectations rather than changing backend UTC behavior.
 
 **Section sources**  
-- [USERGUIDE.md:750-757](file://USERGUIDE.md#L750-L757)
-- [USERGUIDE.md:1739-1740](file://USERGUIDE.md#L1739-L1740)
+- [USERGUIDE.md:750-757](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L750-L757)
+- [USERGUIDE.md:1739-1740](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1739-L1740)
 
 ## Conclusion
 
@@ -855,8 +855,8 @@ Running Fumox outside containers means treating the compiled workspace as two co
 Following the layout, precedence rules, backup procedures, and troubleshooting sections above reduces common operational risks such as broken deployments caused by symlinked data paths, accidental TOML edits shadowed by environment variables, partial SQLite backups, or foreign shared-library dependencies introduced by a dynamic build.
 
 **Section sources**  
-- [Cargo.toml:1-17](file://Cargo.toml#L1-L17)
-- [crates/fumox-core/src/config.rs:23-41](file://crates/fumox-core/src/config.rs#L23-L41)
-- [crates/fumox-core/src/db.rs:24-114](file://crates/fumox-core/src/db.rs#L24-L114)
-- [crates/fumox-server/src/main.rs:76-146](file://crates/fumox-server/src/main.rs#L76-L146)
-- [USERGUIDE.md:118-197](file://USERGUIDE.md#L118-L197)
+- [Cargo.toml:1-17](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L17)
+- [crates/fumox-core/src/config.rs:23-41](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L23-L41)
+- [crates/fumox-core/src/db.rs:24-114](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L24-L114)
+- [crates/fumox-server/src/main.rs:76-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L76-L146)
+- [USERGUIDE.md:118-197](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L118-L197)

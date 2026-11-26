@@ -2,21 +2,21 @@
 
 <cite>
 **Referenced Files in This Document **
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
-- [uri.rs](file://crates/fumox-core/src/parsers/uri.rs)
-- [clash.rs](file://crates/fumox-core/src/formats/clash.rs)
-- [singbox.rs](file://crates/fumox-core/src/formats/singbox.rs)
-- [formats_mod.rs](file://crates/fumox-core/src/formats/mod.rs)
-- [ingest.rs](file://crates/fumox-core/src/ingest.rs)
-- [pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [admin_mod.rs](file://crates/fumox-server/src/admin/mod.rs)
-- [sources.rs](file://crates/fumox-server/src/admin/handlers/sources.rs)
-- [profiles.rs](file://crates/fumox-server/src/admin/handlers/profiles.rs)
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [params.rs](file://crates/fumox-core/src/params.rs)
-- [lib.rs](file://crates/fumox-core/src/lib.rs)
-- [en.toml](file://locales/en.toml)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [uri.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs)
+- [clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs)
+- [singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs)
+- [formats_mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [admin_mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
+- [sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs)
+- [profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [params.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs)
+- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [en.toml](https://github.com/viktor45/fumox/blob/main/locales/en.toml)
 </cite>
 
 ## Table of Contents
@@ -79,14 +79,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [main.rs:1-100](file://crates/fumox-server/src/main.rs#L1-L100)
-- [models.rs:1-50](file://crates/fumox-core/src/models.rs#L1-L50)
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [pipeline.rs:1-40](file://crates/fumox-server/src/pipeline.rs#L1-L40)
+- [main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L100)
+- [models.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L50)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [pipeline.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L40)
 
 **Section sources**
-- [main.rs:1-120](file://crates/fumox-server/src/main.rs#L1-L120)
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
+- [main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L120)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
 
 ## Core Components
 Several data structures recur across extensions:
@@ -101,7 +101,7 @@ Several data structures recur across extensions:
 | Repository layer | `crates/fumox-core/src/repo/*` | Database accessors and persistence mapping behind schema-agnostic domain types. |
 
 **Section sources**
-- [models.rs:1-200](file://crates/fumox-core/src/models.rs#L1-L200)
+- [models.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L200)
 
 ## Architecture Overview
 Ingestion and serving follow a layered flow:
@@ -132,9 +132,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [parsers/mod.rs:120-150](file://crates/fumox-core/src/parsers/mod.rs#L120-L150)
-- [pipeline.rs:1-30](file://crates/fumox-server/src/pipeline.rs#L1-L30)
-- [formats/mod.rs:1-30](file://crates/fumox-core/src/formats/mod.rs#L1-L30)
+- [parsers/mod.rs:120-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L120-L150)
+- [pipeline.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L30)
+- [formats/mod.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L30)
 
 ## Detailed Component Analysis
 
@@ -218,18 +218,18 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [parsers/mod.rs:120-165](file://crates/fumox-core/src/parsers/mod.rs#L120-L165)
-- [uri.rs:220-260](file://crates/fumox-core/src/parsers/uri.rs#L220-L260)
-- [models.rs:320-420](file://crates/fumox-core/src/models.rs#L320-L420)
+- [parsers/mod.rs:120-165](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L120-L165)
+- [uri.rs:220-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L220-L260)
+- [models.rs:320-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L320-L420)
 
 **Section sources**
-- [models.rs:1-50](file://crates/fumox-core/src/models.rs#L1-L50)
-- [models.rs:270-420](file://crates/fumox-core/src/models.rs#L270-L420)
-- [parsers/mod.rs:20-165](file://crates/fumox-core/src/parsers/mod.rs#L20-L165)
-- [uri.rs:1-40](file://crates/fumox-core/src/parsers/uri.rs#L1-L40)
-- [uri.rs:200-270](file://crates/fumox-core/src/parsers/uri.rs#L200-L270)
-- [uri.rs:400-450](file://crates/fumox-core/src/parsers/uri.rs#L400-L450)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [models.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L50)
+- [models.rs:270-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L270-L420)
+- [parsers/mod.rs:20-165](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L20-L165)
+- [uri.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L1-L40)
+- [uri.rs:200-270](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L200-L270)
+- [uri.rs:400-450](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L400-L450)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 ### Supporting a New Output Format
 Fumox supports plain subscription lists and two structured formats. To add another:
@@ -272,10 +272,10 @@ Assert that:
 - Duplicate names are suffixed deterministically.
 
 **Section sources**
-- [clash.rs:1-80](file://crates/fumox-core/src/formats/clash.rs#L1-L80)
-- [singbox.rs:1-60](file://crates/fumox-core/src/formats/singbox.rs#L1-L60)
-- [formats_mod.rs:1-70](file://crates/fumox-core/src/formats/mod.rs#L1-L70)
-- [params.rs:1-80](file://crates/fumox-core/src/params.rs#L1-L80)
+- [clash.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L1-L80)
+- [singbox.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L1-L60)
+- [formats_mod.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L70)
+- [params.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs#L1-L80)
 
 ### Pipeline Enhancements: Registration, Evaluation Order, and Attachment
 The processing pipeline is intentionally strict: unknown keys fail validation and regular expressions are compiled at save time, not per request.
@@ -322,11 +322,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:1-40](file://crates/fumox-server/src/pipeline.rs#L1-L40)
-- [pipeline.rs:40-150](file://crates/fumox-server/src/pipeline.rs#L40-L150)
+- [pipeline.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L40)
+- [pipeline.rs:40-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L40-L150)
 
 **Section sources**
-- [pipeline.rs:1-150](file://crates/fumox-server/src/pipeline.rs#L1-L150)
+- [pipeline.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L150)
 
 ### Implementing an Admin Route
 The admin router lives under `fumox-server/src/admin`. Each major entity has its own handlers module: `sources.rs`, `profiles.rs`, `settings.rs`, etc.
@@ -414,16 +414,16 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [admin_mod.rs:1-120](file://crates/fumox-server/src/admin/mod.rs#L1-L120)
-- [sources.rs:1-120](file://crates/fumox-server/src/admin/handlers/sources.rs#L1-L120)
-- [profiles.rs:1-120](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
-- [en.toml:1-120](file://locales/en.toml#L1-L120)
+- [admin_mod.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L120)
+- [sources.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1-L120)
+- [profiles.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
+- [en.toml:1-120](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L1-L120)
 
 **Section sources**
-- [admin_mod.rs:1-120](file://crates/fumox-server/src/admin/mod.rs#L1-L120)
-- [sources.rs:1-120](file://crates/fumox-server/src/admin/handlers/sources.rs#L1-L120)
-- [profiles.rs:1-180](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L180)
-- [en.toml:1-120](file://locales/en.toml#L1-L120)
+- [admin_mod.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L120)
+- [sources.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1-L120)
+- [profiles.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L180)
+- [en.toml:1-120](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L1-L120)
 
 ### Concrete Extension Examples
 
@@ -437,10 +437,10 @@ sequenceDiagram
 7. Add tests iterating over `Scheme::all()` to ensure no new enum variant bypasses serialization or dispatch.
 
 **Section sources**
-- [models.rs:1-50](file://crates/fumox-core/src/models.rs#L1-L50)
-- [parsers/mod.rs:120-150](file://crates/fumox-core/src/parsers/mod.rs#L120-L150)
-- [uri.rs:60-120](file://crates/fumox-core/src/parsers/uri.rs#L60-L120)
-- [uri.rs:400-450](file://crates/fumox-core/src/parsers/uri.rs#L400-L450)
+- [models.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L50)
+- [parsers/mod.rs:120-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L120-L150)
+- [uri.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L60-L120)
+- [uri.rs:400-450](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L400-L450)
 
 #### Example B: New Structured Output Format
 1. Add the format label to the model or enum used by profiles.
@@ -451,10 +451,10 @@ sequenceDiagram
 6. Write unit tests asserting supported schemes map successfully and unsupported schemes are omitted and counted.
 
 **Section sources**
-- [formats/mod.rs:1-70](file://crates/fumox-core/src/formats/mod.rs#L1-L70)
-- [clash.rs:1-80](file://crates/fumox-core/src/formats/clash.rs#L1-L80)
-- [singbox.rs:1-60](file://crates/fumox-core/src/formats/singbox.rs#L1-L60)
-- [profiles.rs:120-180](file://crates/fumox-server/src/admin/handlers/profiles.rs#L120-L180)
+- [formats/mod.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L70)
+- [clash.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L1-L80)
+- [singbox.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L1-L60)
+- [profiles.rs:120-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L120-L180)
 
 #### Example C: New Admin Action for Profiles
 1. Add an Axum route under `admin/handlers/profiles.rs` for a new profile mutation or inspection task.
@@ -467,8 +467,8 @@ sequenceDiagram
 8. Add localization keys in `locales/en.toml`.
 
 **Section sources**
-- [profiles.rs:1-120](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
-- [en.toml:1-120](file://locales/en.toml#L1-L120)
+- [profiles.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
+- [en.toml:1-120](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L1-L120)
 
 ### Testing Strategy
 
@@ -520,14 +520,14 @@ graph LR
 ```
 
 **Diagram sources**
-- [main.rs:1-120](file://crates/fumox-server/src/main.rs#L1-L120)
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [pipeline.rs:1-40](file://crates/fumox-server/src/pipeline.rs#L1-L40)
-- [formats_mod.rs:1-30](file://crates/fumox-core/src/formats/mod.rs#L1-L30)
+- [main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L120)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [pipeline.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L40)
+- [formats_mod.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L30)
 
 **Section sources**
-- [main.rs:1-120](file://crates/fumox-server/src/main.rs#L1-L120)
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
+- [main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L120)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
 
 ## Performance Considerations
 Key performance behaviors visible in the codebase include:
@@ -562,9 +562,9 @@ Key performance behaviors visible in the codebase include:
 | Subscription rendering is slow | Large feeds, complex pipelines, frequent geo lookups | Apply pipeline limits, avoid excessive per-request allocations, and rely on cached Geo resolvers. |
 
 **Section sources**
-- [parsers/mod.rs:120-165](file://crates/fumox-core/src/parsers/mod.rs#L120-L165)
-- [formats/mod.rs:30-70](file://crates/fumox-core/src/formats/mod.rs#L30-L70)
-- [pipeline.rs:1-40](file://crates/fumox-server/src/pipeline.rs#L1-L40)
+- [parsers/mod.rs:120-165](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L120-L165)
+- [formats/mod.rs:30-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L30-L70)
+- [pipeline.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L40)
 
 ## Conclusion
 Extending Fumox means updating a small set of well-scanned extension points:

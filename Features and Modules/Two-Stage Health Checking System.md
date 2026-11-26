@@ -2,21 +2,21 @@
 
 <cite>
 **Referenced Files in This Document**
-- [main.rs](file://crates/fumox-probe/src/main.rs)
-- [meow.rs](file://crates/fumox-probe/src/meow.rs)
-- [t1.rs](file://crates/fumox-probe/src/t1.rs)
-- [clash.rs](file://crates/fumox-probe/src/clash.rs)
-- [speed.rs](file://crates/fumox-probe/src/speed.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [probe.rs](file://crates/fumox-core/src/repo/probe.rs)
-- [proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [app.toml](file://config/app.toml)
-- [docker-compose.yml](file://docker-compose.yml)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [meow-controller-smoke.sh](file://scripts/meow-controller-smoke.sh)
-- [probe handler](file://crates/fumox-server/src/admin/handlers/probe.rs)
-- [probe.html](file://crates/fumox-server/templates/probe.html)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
+- [t1.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs)
+- [clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs)
+- [speed.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs)
+- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [meow-controller-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh)
+- [probe handler](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/probe.rs)
+- [probe.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/probe.html)
 </cite>
 
 ## Table of Contents
@@ -72,12 +72,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [models.rs:1173-1280](file://crates/fumox-core/src/models.rs#L1173-L1280)
-- [proxy row fields](file://crates/fumox-core/src/repo/proxies.rs#L1-L200)
+- [models.rs:1173-1280](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1173-L1280)
+- [proxy row fields](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L200)
 
 **Section sources**
-- [user guide section 2](file://USERGUIDE.md#L1-L200)
-- [models: `ProxyStatus`](file://crates/fumox-core/src/models.rs#L1173-L1280)
+- [user guide section 2](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1-L200)
+- [models: `ProxyStatus`](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1173-L1280)
 
 ## System Architecture
 
@@ -111,12 +111,12 @@ graph TB
 ```
 
 **Diagram sources**
-- [user guide architecture overview](file://USERGUIDE.md#L1-L200)
-- [meow client documentation](file://crates/fumox-probe/src/meow.rs#L1-L60)
+- [user guide architecture overview](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1-L200)
+- [meow client documentation](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L60)
 
 **Section sources**
-- [user guide section 2](file://USERGUIDE.md#L1-L200)
-- [meow client module](file://crates/fumox-probe/src/meow.rs#L1-L60)
+- [user guide section 2](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1-L200)
+- [meow client module](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L60)
 
 ## Setup and Configuration
 
@@ -143,9 +143,9 @@ In Docker Compose, the defaults wire:
 | `FUMOX_PROBE__ALLOW_PRIVATE_TARGETS` | Controls whether probes may dial non-public targets |
 
 **Section sources**
-- [compose probe service](file://docker-compose.yml#L1-L200)
-- [config schema default values](file://config/app.toml#L1-L200)
-- [user guide sections 8 and 10](file://USERGUIDE.md#L1-L200)
+- [compose probe service](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L200)
+- [config schema default values](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L200)
+- [user guide sections 8 and 10](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1-L200)
 
 ### Local Meow Service vs Remote Controller
 
@@ -156,8 +156,8 @@ A **remote controller** is possible if the address resolves to a private network
 The meow-controller smoke script demonstrates the security requirement: the kernel refuses to start without a controller secret and rejects requests without a valid `Authorization: Bearer ...` header.
 
 **Section sources**
-- [controller scope validation](file://crates/fumox-probe/src/meow.rs#L1-L200)
-- [controller smoke test](file://scripts/meow-controller-smoke.sh#L1-L120)
+- [controller scope validation](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L200)
+- [controller smoke test](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L120)
 
 ## Two-Stage Check Pipeline
 
@@ -181,12 +181,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [cycle ordering in main probe driver](file://crates/fumox-probe/src/main.rs#L1-L200)
-- [queue depth read for coverage stats](file://crates/fumox-probe/src/main.rs#L200-L611)
+- [cycle ordering in main probe driver](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
+- [queue depth read for coverage stats](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L200-L611)
 
 **Section sources**
-- [main module top-level documentation](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [run cycle function](file://crates/fumox-probe/src/main.rs#L611-L900)
+- [main module top-level documentation](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [run cycle function](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L611-L900)
 
 ## Probe Selection Strategy
 
@@ -216,7 +216,7 @@ After draining queued rows, the remaining capacity is filled by randomly selecte
 
 The T2 batch prioritizes rows that have been absent from a successful tunnel check longest. This keeps “old” verified tunnels visible rather than letting recent successes starve stale ones forever.
 
-Rows skipped entirely by meow-rs — for example, unsupported schemes — do not advance their recency timestamp, so they continue receiving T2 attention later.
+Rows skipped entirely by meow-rs (for example, unsupported schemes) do not advance their recency timestamp, so they continue receiving T2 attention later.
 
 ```mermaid
 flowchart TD
@@ -233,13 +233,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [cycle budget and quotas](file://crates/fumox-probe/src/main.rs#L200-L350)
-- [lane runner and hand-off](file://crates/fumox-probe/src/main.rs#L611-L900)
-- [queue depth and probe selection logic](file://crates/fumox-core/src/repo/probe.rs#L1-L200)
+- [cycle budget and quotas](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L200-L350)
+- [lane runner and hand-off](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L611-L900)
+- [queue depth and probe selection logic](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L1-L200)
 
 **Section sources**
-- [cycle quota model](file://crates/fumox-probe/src/main.rs#L200-L350)
-- [probe repository queue semantics](file://crates/fumox-core/src/repo/probe.rs#L1-L200)
+- [cycle quota model](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L200-L350)
+- [probe repository queue semantics](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L1-L200)
 
 ## T1 Reachability Checks
 
@@ -272,9 +272,9 @@ If the node carries an explicit SNI/server name, that name is used for the TLS h
 - Failures record every attempted address and reason, giving operators visibility into why a node died.
 
 **Section sources**
-- [T1 module documentation and check kind](file://crates/fumox-probe/src/t1.rs#L1-L120)
-- [target structure and dial plan](file://crates/fumox-probe/src/t1.rs#L120-L240)
-- [shared parameter predicates](file://crates/fumox-core/src/params.rs#L1-L200)
+- [T1 module documentation and check kind](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L1-L120)
+- [target structure and dial plan](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L120-L240)
+- [shared parameter predicates](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs#L1-L200)
 
 ## T2 Tunnel Verification
 
@@ -299,7 +299,7 @@ meow-rs exposes delay measurement through `GET /proxies/{name}/delay`. Responses
 
 - Success means the tunnel came up and latency was measured.
 - `ProxyFailed` means the engine answered but reported a dead or unusably slow proxy.
-- `ServiceUnavailable` means the engine itself refused, did not respond, rejected authentication, or gave malformed output — none of these is a proxy failure.
+- `ServiceUnavailable` means the engine itself refused, did not respond, rejected authentication, or gave malformed output. None of these is a proxy failure.
 
 Only `ProxyFailed` charges the proxy’s fail budget.
 
@@ -334,15 +334,15 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [meow client outcomes and thresholds](file://crates/fumox-probe/src/meow.rs#L1-L200)
-- [batch guard and decision flow](file://crates/fumox-probe/src/main.rs#L1-L200)
-- [backoff persistence and recovery](file://crates/fumox-probe/src/main.rs#L611-L900)
+- [meow client outcomes and thresholds](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L200)
+- [batch guard and decision flow](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
+- [backoff persistence and recovery](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L611-L900)
 
 **Section sources**
-- [clash batch generation](file://crates/fumox-probe/src/clash.rs#L1-L200)
-- [meow client outcomes and status classification](file://crates/fumox-probe/src/meow.rs#L1-L200)
-- [batch guard and T2 verdict collection](file://crates/fumox-probe/src/main.rs#L1-L200)
-- [context backoff management](file://crates/fumox-probe/src/main.rs#L611-L900)
+- [clash batch generation](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs#L1-L200)
+- [meow client outcomes and status classification](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L200)
+- [batch guard and T2 verdict collection](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
+- [context backoff management](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L611-L900)
 
 ## Quarantine Ladder and Recovery
 
@@ -356,7 +356,7 @@ Quarantine is progressive protection against noisy or flaky proxies. It begins a
 | `fail_count` | Consecutive failed checks |
 | `quarantined_at` | Time the proxy entered quarantine |
 | `ladder_at` | Scheduled next recovery attempt |
-| `ladder_step` | Which recovery step is pending — step zero is the first second chance |
+| `ladder_step` | Which recovery step is pending: step zero is the first second chance |
 | `last_alive_at` | Timestamp of last successful connectivity |
 | `last_checked_at` | Last health check attempt |
 
@@ -384,13 +384,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [proxy row quarantine fields](file://crates/fumox-core/src/repo/proxies.rs#L1-L200)
-- [status model](file://crates/fumox-core/src/models.rs#L1173-L1280)
+- [proxy row quarantine fields](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L200)
+- [status model](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1173-L1280)
 
 **Section sources**
-- [proxy row fields](file://crates/fumox-core/src/repo/proxies.rs#L1-L200)
-- [status definitions and transitions](file://crates/fumox-core/src/models.rs#L1173-L1280)
-- [probe logging and lifecycle references](file://crates/fumox-probe/src/main.rs#L1-L200)
+- [proxy row fields](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L200)
+- [status definitions and transitions](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1173-L1280)
+- [probe logging and lifecycle references](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
 
 ## Speed Traces and Diagnostics
 
@@ -418,10 +418,10 @@ The result is counted in the `probe_results` journal with kind `speed`, but does
 
 The trace fetch parses selected key-value fields, primarily:
 
-- `ip` — egress IP, validated to remain a proper address literal.
-- `colo` — data center code.
-- `loc` — geographic region.
-- `warp` — WARP state.
+- `ip`: egress IP, validated to remain a proper address literal.
+- `colo`: data center code.
+- `loc`: geographic region.
+- `warp`: WARP state.
 
 Unknown fields can be captured through a configured field list and stored in the row’s trace JSON. Invalid egress IP values are dropped to avoid repeatedly breaking the GeoIP backfill.
 
@@ -441,12 +441,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [clash listener detection](file://crates/fumox-probe/src/clash.rs#L200-L350)
-- [speed implementation](file://crates/fumox-probe/src/speed.rs#L1-L200)
+- [clash listener detection](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs#L200-L350)
+- [speed implementation](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L1-L200)
 
 **Section sources**
-- [clash listener and port extraction](file://crates/fumox-probe/src/clash.rs#L200-L350)
-- [speed and trace logic](file://crates/fumox-probe/src/speed.rs#L1-L200)
+- [clash listener and port extraction](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs#L200-L350)
+- [speed and trace logic](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L1-L200)
 
 ## Failure Logging and Journaling
 
@@ -473,9 +473,9 @@ Every health check produces a row in `probe_results`, enabling history inspectio
 The separation between `t2` and `t2_unverified` is important: an operator or automated watcher can distinguish “the proxy failed” from “the test engine failed.” A batch where every tunnel fails does not charge the fail ladder; it marks the batch as unverified because a fully failed batch is more likely a problem with the test endpoint or the injected configuration than with the proxies themselves.
 
 **Section sources**
-- [journal kinds](file://crates/fumox-core/src/repo/probe.rs#L1-L120)
-- [proxy Debug redaction](file://crates/fumox-core/src/repo/proxies.rs#L1-L200)
-- [batch guard and unverified handling](file://crates/fumox-probe/src/main.rs#L1-L200)
+- [journal kinds](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L1-L120)
+- [proxy Debug redaction](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L200)
+- [batch guard and unverified handling](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
 
 ## Admin Panel Observability
 
@@ -512,8 +512,8 @@ This allows diagnosing whether failures come from direct connectivity or from th
 The admin page can subscribe to server-sent events for near-real-time updates, including backlog changes and heartbeat signals. Each stream is capped at ten minutes to prevent stalled clients from occupying admin connections indefinitely.
 
 **Section sources**
-- [probe handler view](file://crates/fumox-server/src/admin/handlers/probe.rs#L1-L200)
-- [probe template card layout](file://crates/fumox-server/templates/probe.html#L1-L225)
+- [probe handler view](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/probe.rs#L1-L200)
+- [probe template card layout](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/probe.html#L1-L225)
 
 ## Operational Examples
 
@@ -529,9 +529,9 @@ The admin page can subscribe to server-sent events for near-real-time updates, i
 Under Docker Compose, the probe service depends on the server’s health and the meow service’s health.
 
 **Section sources**
-- [compose probe wiring](file://docker-compose.yml#L1-L200)
-- [default configuration table](file://config/app.toml#L1-L200)
-- [database busy timeout requirement](file://config/app.toml#L1-L200)
+- [compose probe wiring](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L200)
+- [default configuration table](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L200)
+- [database busy timeout requirement](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L200)
 
 ### Trigger a Manual Probe
 
@@ -545,8 +545,8 @@ If newly added proxies are not reaching the T1 sample quickly, rely on the prior
 There is no universal “ping one proxy” endpoint documented here; diagnosis flows through ingestion queuing, admin backlog, and journal inspection.
 
 **Section sources**
-- [ingestion refresh limit](file://config/app.toml#L1-L200)
-- [admin backlog explanation](file://crates/fumox-server/templates/probe.html#L1-L120)
+- [ingestion refresh limit](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L200)
+- [admin backlog explanation](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/probe.html#L1-L120)
 
 ### Diagnose Persistent T1 Failures
 
@@ -566,7 +566,7 @@ Likely causes:
 Use the journal’s error text. The probe records the checked address and its reason, including failures on alternate IPs.
 
 **Section sources**
-- [T1 address vetting and dial strategy](file://crates/fumox-probe/src/t1.rs#L120-L240)
+- [T1 address vetting and dial strategy](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L120-L240)
 
 ### Diagnose Persistent T2 Failures
 
@@ -595,9 +595,9 @@ Then inspect:
 - Whether listeners expose enough measurement ports for the intended speed load.
 
 **Section sources**
-- [controller smoke test](file://scripts/meow-controller-smoke.sh#L1-L120)
-- [meow auth and response classification](file://crates/fumox-probe/src/meow.rs#L1-L200)
-- [config path validation](file://crates/fumox-probe/src/main.rs#L900-L1100)
+- [controller smoke test](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L120)
+- [meow auth and response classification](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L200)
+- [config path validation](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L900-L1100)
 
 ### Understand False Negatives
 
@@ -616,9 +616,9 @@ Common probe-side reasons:
 A false-negative scenario does not automatically mean misbehavior; often it indicates the proxy requires a stronger test than the currently configured timeouts can tolerate.
 
 **Section sources**
-- [scheme probe capability](file://crates/fumox-core/src/models.rs#L1173-L1280)
-- [meow outcome classification](file://crates/fumox-probe/src/meow.rs#L1-L200)
-- [batch refusal of a fully failed batch](file://crates/fumox-probe/src/main.rs#L1-L200)
+- [scheme probe capability](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1173-L1280)
+- [meow outcome classification](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L200)
+- [batch refusal of a fully failed batch](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
 
 ## Resource Tuning and Concurrency
 
@@ -649,10 +649,10 @@ The probe is deliberately conservative:
 If the backlog suggests low concurrency, increase `[probe].concurrency`. If the SQLite database reports `SQLITE_BUSY`, increase `[database].busy_timeout_ms` before increasing concurrency. If meow-rs restarts frequently, tune the backoff so probe cycles do not hammer it on recovery.
 
 **Section sources**
-- [cycle budget](file://crates/fumox-probe/src/main.rs#L1-L200)
-- [quota division](file://crates/fumox-probe/src/main.rs#L200-L350)
-- [database busy timeout note](file://config/app.toml#L1-L200)
-- [config validation for meow backoff bounds](file://crates/fumox-core/src/config.rs#L1-L200)
+- [cycle budget](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
+- [quota division](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L200-L350)
+- [database busy timeout note](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L200)
+- [config validation for meow backoff bounds](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L200)
 
 ## Troubleshooting
 
@@ -693,9 +693,9 @@ When meow-rs is down:
 5. Expect backoff to recover to its initial configured length, not jump immediately from a long outage pause without recovery confirmation.
 
 **Section sources**
-- [backoff persistence](file://crates/fumox-probe/src/main.rs#L611-L900)
-- [admin heartbeat and meow cards](file://crates/fumox-server/templates/probe.html#L1-L150)
-- [controller smoke validation](file://scripts/meow-controller-smoke.sh#L1-L120)
+- [backoff persistence](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L611-L900)
+- [admin heartbeat and meow cards](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/probe.html#L1-L150)
+- [controller smoke validation](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L120)
 
 ## Conclusion
 

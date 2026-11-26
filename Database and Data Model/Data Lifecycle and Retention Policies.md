@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document**
-- [retention.rs](file://crates/fumox-core/src/repo/retention.rs)
-- [proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [fetch_log.rs](file://crates/fumox-core/src/repo/fetch_log.rs)
-- [probe.rs](file://crates/fumox-core/src/repo/probe.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [0022_proxies_speed_trace.sql](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
-- [scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [db.rs](file://crates/fumox-core/src/db.rs)
+- [retention.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs)
+- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
+- [probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
+- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
 </cite>
 
 ## Table of Contents
@@ -73,19 +73,19 @@ graph TB
 ```
 
 **Diagram sources**
-- [scheduler.rs:15-18](file://crates/fumox-server/src/scheduler.rs#L15-L18)
-- [scheduler.rs:449-461](file://crates/fumox-server/src/scheduler.rs#L449-L461)
-- [retention.rs:1-16](file://crates/fumox-core/src/repo/retention.rs#L1-L16)
-- [proxies.rs:1-31](file://crates/fumox-core/src/repo/proxies.rs#L1-L31)
-- [fetch_log.rs:1-26](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L26)
-- [probe.rs:4-8](file://crates/fumox-core/src/repo/probe.rs#L4-L8)
+- [scheduler.rs:15-18](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L18)
+- [scheduler.rs:449-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L449-L461)
+- [retention.rs:1-16](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L1-L16)
+- [proxies.rs:1-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L31)
+- [fetch_log.rs:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L26)
+- [probe.rs:4-8](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L4-L8)
 
 **Section sources**
-- [scheduler.rs:15-18](file://crates/fumox-server/src/scheduler.rs#L15-L18)
-- [retention.rs:1-16](file://crates/fumox-core/src/repo/retention.rs#L1-L16)
-- [proxies.rs:1-31](file://crates/fumox-core/src/repo/proxies.rs#L1-L31)
-- [fetch_log.rs:1-26](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L26)
-- [probe.rs:4-8](file://crates/fumox-core/src/repo/probe.rs#L4-L8)
+- [scheduler.rs:15-18](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L18)
+- [retention.rs:1-16](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L1-L16)
+- [proxies.rs:1-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L31)
+- [fetch_log.rs:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L26)
+- [probe.rs:4-8](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L4-L8)
 
 ## Core Components
 This section maps each lifecycle category to its primary storage and processing responsibilities.
@@ -116,16 +116,16 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [proxies.rs:1-31](file://crates/fumox-core/src/repo/proxies.rs#L1-L31)
-- [proxies.rs:337-399](file://crates/fumox-core/src/repo/proxies.rs#L337-L399)
-- [probe.rs:613-634](file://crates/fumox-core/src/repo/probe.rs#L613-L634)
-- [models.rs:91-142](file://crates/fumox-core/src/models.rs#L91-L142)
+- [proxies.rs:1-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L31)
+- [proxies.rs:337-399](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L337-L399)
+- [probe.rs:613-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L613-L634)
+- [models.rs:91-142](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L91-L142)
 
 **Section sources**
-- [proxies.rs:1-31](file://crates/fumox-core/src/repo/proxies.rs#L1-L31)
-- [proxies.rs:337-399](file://crates/fumox-core/src/repo/proxies.rs#L337-L399)
-- [probe.rs:613-634](file://crates/fumox-core/src/repo/probe.rs#L613-L634)
-- [models.rs:91-142](file://crates/fumox-core/src/models.rs#L91-L142)
+- [proxies.rs:1-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L31)
+- [proxies.rs:337-399](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L337-L399)
+- [probe.rs:613-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L613-L634)
+- [models.rs:91-142](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L91-L142)
 
 ## Architecture Overview
 Data moves through a controlled pipeline from upstream source materialization into durable SQLite state, then into queries used by the admin dashboard, subscriptions, and monitoring views.
@@ -154,17 +154,17 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [scheduler.rs:449-461](file://crates/fumox-server/src/scheduler.rs#L449-L461)
-- [proxies.rs:337-399](file://crates/fumox-core/src/repo/proxies.rs#L337-L399)
-- [probe.rs:613-634](file://crates/fumox-core/src/repo/probe.rs#L613-L634)
-- [probe.rs:433-539](file://crates/fumox-core/src/repo/probe.rs#L433-L539)
+- [scheduler.rs:449-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L449-L461)
+- [proxies.rs:337-399](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L337-L399)
+- [probe.rs:613-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L613-L634)
+- [probe.rs:433-539](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L433-L539)
 
 The key architectural contract is that reconciliation owns proxy identity and feed membership, while the probe state machine owns lifecycle fields such as `status`, `fail_count`, quarantine timers, ladder state, failure timestamps, and last-checked timestamps.
 
 **Section sources**
-- [scheduler.rs:449-461](file://crates/fumox-server/src/scheduler.rs#L449-L461)
-- [proxies.rs:1-31](file://crates/fumox-core/src/repo/proxies.rs#L1-L31)
-- [probe.rs:613-634](file://crates/fumox-core/src/repo/probe.rs#L613-L634)
+- [scheduler.rs:449-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L449-L461)
+- [proxies.rs:1-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L31)
+- [probe.rs:613-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L613-L634)
 
 ## Detailed Component Analysis
 
@@ -252,13 +252,13 @@ classDiagram
 ```
 
 **Diagram sources**
-- [proxies.rs:77-202](file://crates/fumox-core/src/repo/proxies.rs#L77-L202)
-- [models.rs:91-142](file://crates/fumox-core/src/models.rs#L91-L142)
+- [proxies.rs:77-202](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L77-L202)
+- [models.rs:91-142](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L91-L142)
 
 **Section sources**
-- [proxies.rs:77-202](file://crates/fumox-core/src/repo/proxies.rs#L77-L202)
-- [models.rs:91-142](file://crates/fumox-core/src/models.rs#L91-L142)
-- [0022_proxies_speed_trace.sql:1-32](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L1-L32)
+- [proxies.rs:77-202](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L77-L202)
+- [models.rs:91-142](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L91-L142)
+- [0022_proxies_speed_trace.sql:1-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L1-L32)
 
 ### Fetch Logs as Appended Diagnostics
 A fetch log row represents one fetch attempt. It stores source identity, wall-clock timestamp, outcome, HTTP-level result, byte count, normalized proxy count, error text, optional error classification, duration, and retry count where available.
@@ -287,14 +287,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetch_log.rs:26-81](file://crates/fumox-core/src/repo/fetch_log.rs#L26-L81)
-- [fetch_log.rs:462-485](file://crates/fumox-core/src/repo/fetch_log.rs#L462-L485)
-- [scheduler.rs:41-98](file://crates/fumox-server/src/scheduler.rs#L41-L98)
+- [fetch_log.rs:26-81](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L26-L81)
+- [fetch_log.rs:462-485](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L462-L485)
+- [scheduler.rs:41-98](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L41-L98)
 
 **Section sources**
-- [fetch_log.rs:26-81](file://crates/fumox-core/src/repo/fetch_log.rs#L26-L81)
-- [fetch_log.rs:462-485](file://crates/fumox-core/src/repo/fetch_log.rs#L462-L485)
-- [scheduler.rs:41-98](file://crates/fumox-server/src/scheduler.rs#L41-L98)
+- [fetch_log.rs:26-81](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L26-L81)
+- [fetch_log.rs:462-485](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L462-L485)
+- [scheduler.rs:41-98](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L41-L98)
 
 ### Probe Queue, History, Speed Traces, and Analytics
 The probe repository manages four closely related areas:
@@ -319,17 +319,17 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [probe.rs:613-634](file://crates/fumox-core/src/repo/probe.rs#L613-L634)
-- [probe.rs:433-539](file://crates/fumox-core/src/repo/probe.rs#L433-L539)
-- [probe.rs:663-689](file://crates/fumox-core/src/repo/probe.rs#L663-L689)
-- [probe.rs:573-590](file://crates/fumox-core/src/repo/probe.rs#L573-L590)
-- [0022_proxies_speed_trace.sql:18-32](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L18-L32)
+- [probe.rs:613-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L613-L634)
+- [probe.rs:433-539](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L433-L539)
+- [probe.rs:663-689](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L663-L689)
+- [probe.rs:573-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L573-L590)
+- [0022_proxies_speed_trace.sql:18-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L18-L32)
 
 **Section sources**
-- [probe.rs:613-634](file://crates/fumox-core/src/repo/probe.rs#L613-L634)
-- [probe.rs:433-539](file://crates/fumox-core/src/repo/probe.rs#L433-L539)
-- [probe.rs:663-689](file://crates/fumox-core/src/repo/probe.rs#L663-L689)
-- [0022_proxies_speed_trace.sql:1-32](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L1-L32)
+- [probe.rs:613-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L613-L634)
+- [probe.rs:433-539](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L433-L539)
+- [probe.rs:663-689](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L663-L689)
+- [0022_proxies_speed_trace.sql:1-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L1-L32)
 
 ### Retention Policy Entry Point and Shared Windows
 Shared retention logic centralizes the policy constants and cutoff computation. It exists so the server and probe daemon cannot drift apart on what “older than the window” means.
@@ -356,14 +356,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [retention.rs:23-64](file://crates/fumox-core/src/repo/retention.rs#L23-L64)
-- [retention.rs:66-134](file://crates/fumox-core/src/repo/retention.rs#L66-L134)
-- [retention.rs:136-187](file://crates/fumox-core/src/repo/retention.rs#L136-L187)
+- [retention.rs:23-64](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L23-L64)
+- [retention.rs:66-134](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L66-L134)
+- [retention.rs:136-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L136-L187)
 
 **Section sources**
-- [retention.rs:23-64](file://crates/fumox-core/src/repo/retention.rs#L23-L64)
-- [retention.rs:66-134](file://crates/fumox-core/src/repo/retention.rs#L66-L134)
-- [retention.rs:136-187](file://crates/fumox-core/src/repo/retention.rs#L136-L187)
+- [retention.rs:23-64](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L23-L64)
+- [retention.rs:66-134](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L66-L134)
+- [retention.rs:136-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L136-L187)
 
 ### Server-Scheduled Retention
 The server's background scheduler has three primary loops: source refresh sweep, geo backfill, and retention sweep. The source refresh loop runs every 30 seconds and applies source TTL plus exponential backoff on repeated failures.
@@ -390,16 +390,16 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [scheduler.rs:15-18](file://crates/fumox-server/src/scheduler.rs#L15-L18)
-- [scheduler.rs:449-461](file://crates/fumox-server/src/scheduler.rs#L449-L461)
-- [scheduler.rs:584-598](file://crates/fumox-server/src/scheduler.rs#L584-L598)
-- [scheduler.rs:647-662](file://crates/fumox-server/src/scheduler.rs#L647-L662)
+- [scheduler.rs:15-18](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L18)
+- [scheduler.rs:449-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L449-L461)
+- [scheduler.rs:584-598](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L584-L598)
+- [scheduler.rs:647-662](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L647-L662)
 
 **Section sources**
-- [scheduler.rs:15-18](file://crates/fumox-server/src/scheduler.rs#L15-L18)
-- [scheduler.rs:449-461](file://crates/fumox-server/src/scheduler.rs#L449-L461)
-- [scheduler.rs:584-598](file://crates/fumox-server/src/scheduler.rs#L584-L598)
-- [scheduler.rs:647-662](file://crates/fumox-server/src/scheduler.rs#L647-L662)
+- [scheduler.rs:15-18](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L18)
+- [scheduler.rs:449-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L449-L461)
+- [scheduler.rs:584-598](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L584-L598)
+- [scheduler.rs:647-662](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L647-L662)
 
 ### Deletion and Trimming Strategies
 Fumox uses two kinds of destructive operations:
@@ -430,12 +430,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [proxies.rs:2562-2607](file://crates/fumox-core/src/repo/proxies.rs#L2562-L2607)
-- [retention.rs:153-187](file://crates/fumox-core/src/repo/retention.rs#L153-L187)
+- [proxies.rs:2562-2607](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L2562-L2607)
+- [retention.rs:153-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L153-L187)
 
 **Section sources**
-- [proxies.rs:2562-2607](file://crates/fumox-core/src/repo/proxies.rs#L2562-L2607)
-- [retention.rs:153-187](file://crates/fumox-core/src/repo/retention.rs#L153-L187)
+- [proxies.rs:2562-2607](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L2562-L2607)
+- [retention.rs:153-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L153-L187)
 
 ## Dependency Analysis
 The retention package depends on three repository modules and delegates actual SQL behavior to them. The server scheduler wraps that dependency in configuration-driven scheduling.
@@ -460,9 +460,9 @@ graph LR
 ```
 
 **Diagram sources**
-- [retention.rs:18-20](file://crates/fumox-core/src/repo/retention.rs#L18-L20)
-- [scheduler.rs:449-461](file://crates/fumox-server/src/scheduler.rs#L449-L461)
-- [scheduler.rs:647-662](file://crates/fumox-server/src/scheduler.rs#L647-L662)
+- [retention.rs:18-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L18-L20)
+- [scheduler.rs:449-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L449-L461)
+- [scheduler.rs:647-662](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L647-L662)
 
 ### Coupling and Safety Constraints
 - Reconciliation writes `proxies` and `proxy_source_links` inside one transaction with `BEGIN IMMEDIATE`, avoiding snapshot upgrades that could collide with concurrent process commits.
@@ -472,10 +472,10 @@ graph LR
 - Geo stamps are paired with entries; if more stamps than entries arrive, the pass refuses to continue, preventing misaligned country/ASN assignment.
 
 **Section sources**
-- [proxies.rs:337-399](file://crates/fumox-core/src/repo/proxies.rs#L337-L399)
-- [retention.rs:1-16](file://crates/fumox-core/src/repo/retention.rs#L1-L16)
-- [retention.rs:153-187](file://crates/fumox-core/src/repo/retention.rs#L153-L187)
-- [proxies.rs:470-482](file://crates/fumox-core/src/repo/proxies.rs#L470-L482)
+- [proxies.rs:337-399](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L337-L399)
+- [retention.rs:1-16](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L1-L16)
+- [retention.rs:153-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L153-L187)
+- [proxies.rs:470-482](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L470-L482)
 
 ## Performance Considerations
 The SQLite layer is deliberately tuned for multi-process WAL operation and controlled concurrency:
@@ -508,10 +508,10 @@ flowchart TD
 [No sources needed since this diagram shows conceptual workload behavior rather than specific code statements]
 
 **Section sources**
-- [db.rs:1-26](file://crates/fumox-core/src/db.rs#L1-L26)
-- [db.rs:94-136](file://crates/fumox-core/src/db.rs#L94-L136)
-- [proxies.rs:337-399](file://crates/fumox-core/src/repo/proxies.rs#L337-L399)
-- [0022_proxies_speed_trace.sql:18-32](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L18-L32)
+- [db.rs:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L26)
+- [db.rs:94-136](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L94-L136)
+- [proxies.rs:337-399](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L337-L399)
+- [0022_proxies_speed_trace.sql:18-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L18-L32)
 
 ## Troubleshooting Guide
 Use these safe manual checks before enabling destructive retention or running cleanup operations.
@@ -555,11 +555,11 @@ These patterns describe readable diagnostic queries; they are not provided as co
 For the probe page, the probe repository exposes aggregate counts suitable for dashboards, including success totals over a rolling window and ranked failure reasons. Fetch logs expose grouped totals across a rolling window for fetch statistics.
 
 **Section sources**
-- [fetch_log.rs:485-554](file://crates/fumox-core/src/repo/fetch_log.rs#L485-L554)
-- [probe.rs:573-590](file://crates/fumox-core/src/repo/probe.rs#L573-L590)
-- [probe.rs:628-634](file://crates/fumox-core/src/repo/probe.rs#L628-L634)
-- [probe.rs:663-689](file://crates/fumox-core/src/repo/probe.rs#L663-L689)
-- [proxies.rs:2562-2607](file://crates/fumox-core/src/repo/proxies.rs#L2562-L2607)
+- [fetch_log.rs:485-554](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L485-L554)
+- [probe.rs:573-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L573-L590)
+- [probe.rs:628-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L628-L634)
+- [probe.rs:663-689](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L663-L689)
+- [proxies.rs:2562-2607](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L2562-L2607)
 
 ## Operational Tuning Guidance
 Retention tuning should balance three factors: capacity, observability, and workload impact.
@@ -635,10 +635,10 @@ flowchart TD
 [No sources needed since this diagram shows conceptual data handling]
 
 **Section sources**
-- [proxies.rs:77-202](file://crates/fumox-core/src/repo/proxies.rs#L77-L202)
-- [proxies.rs:337-399](file://crates/fumox-core/src/repo/proxies.rs#L337-L399)
-- [retention.rs:1-16](file://crates/fumox-core/src/repo/retention.rs#L1-L16)
-- [0022_proxies_speed_trace.sql:1-32](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L1-L32)
+- [proxies.rs:77-202](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L77-L202)
+- [proxies.rs:337-399](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L337-L399)
+- [retention.rs:1-16](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L1-L16)
+- [0022_proxies_speed_trace.sql:1-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql#L1-L32)
 
 ## Conclusion
 Fumox treats proxy entries as near-catalog state refreshed from sources, source and profile entries as stable configuration, fetch logs as append-only diagnostics, probe history as analytical snapshots, and speed traces as diagnostic enrichment tied to proxy rows. Retention is split into shared journal pruning for the server and probe and server-only physical deletion of the `removed` tier.

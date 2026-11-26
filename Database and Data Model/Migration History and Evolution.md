@@ -2,32 +2,32 @@
 
 <cite>
 **Referenced Files in This Document **
-- [0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [0002_probe_requests.sql](file://crates/fumox-core/migrations/0002_probe_requests.sql)
-- [0003_profile_countries.sql](file://crates/fumox-core/migrations/0003_profile_countries.sql)
-- [0004_source_ip_family.sql](file://crates/fumox-core/migrations/0004_source_ip_family.sql)
-- [0005_ladder.sql](file://crates/fumox-core/migrations/0005_ladder.sql)
-- [0006_t2_recency.sql](file://crates/fumox-core/migrations/0006_t2_recency.sql)
-- [0007_t2_block_t1_after_t2_fail.sql](file://crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
-- [0008_proxies_updated_at_index.sql](file://crates/fumox-core/migrations/0008_proxies_updated_at_index.sql)
-- [0009_fetch_log_duration.sql](file://crates/fumox-core/migrations/0009_fetch_log_duration.sql)
-- [0010_proxies_raw_path.sql](file://crates/fumox-core/migrations/0010_proxies_raw_path.sql)
-- [0011_t2_unverified_kind.sql](file://crates/fumox-core/migrations/0011_t2_unverified_kind.sql)
-- [0012_proxies_geo_attempts.sql](file://crates/fumox-core/migrations/0012_proxies_geo backfill attempts migration is not named correctly)
-- [0012_proxies_geo_attempts.sql](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
-- [0013_backfill_last_t2_failed_at.sql](file://crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
-- [0014_proxies_last_t2_checked_at.sql](file://crates/fumox-core/migrations/0014_proxies_last_t2_checked_at.sql)
-- [0015_sources_last_attempt_at.sql](file://crates/fumox-core/migrations/0015_sources_last_attempt_at.sql)
-- [0016_fetch_log_attempts.sql](file://crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
-- [0017_fetch_log_failure_indexes.sql](file://crates/fumox-core/migrations/0017_fetch_log_failure_indexes.sql)
-- [0018_proxies_port_check.sql](file://crates/fumox-core/migrations/0018_proxies_port_check.sql)
-- [0019_sources_access_token.sql](file://crates/fumox-core/migrations/0019_sources_access_token.sql)
-- [0020_fetch_log_keyset_index.sql](file://crates/fumox-core/migrations/0020_fetch_log_keyset_index.sql)
-- [0021_profiles_include_unknown_country.sql](file://crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
-- [0022_proxies_speed_trace.sql](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
-- [db.rs](file://crates/fumox-core/src/db.rs)
-- [repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- [0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [0002_probe_requests.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0002_probe_requests.sql)
+- [0003_profile_countries.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0003_profile_countries.sql)
+- [0004_source_ip_family.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0004_source_ip_family.sql)
+- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
+- [0006_t2_recency.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0006_t2_recency.sql)
+- [0007_t2_block_t1_after_t2_fail.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
+- [0008_proxies_updated_at_index.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0008_proxies_updated_at_index.sql)
+- [0009_fetch_log_duration.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0009_fetch_log_duration.sql)
+- [0010_proxies_raw_path.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0010_proxies_raw_path.sql)
+- [0011_t2_unverified_kind.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0011_t2_unverified_kind.sql)
+- [0012_proxies_geo_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
+- [0012_proxies_geo_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
+- [0013_backfill_last_t2_failed_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
+- [0014_proxies_last_t2_checked_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0014_proxies_last_t2_checked_at.sql)
+- [0015_sources_last_attempt_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0015_sources_last_attempt_at.sql)
+- [0016_fetch_log_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
+- [0017_fetch_log_failure_indexes.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0017_fetch_log_failure_indexes.sql)
+- [0018_proxies_port_check.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0018_proxies_port_check.sql)
+- [0019_sources_access_token.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0019_sources_access_token.sql)
+- [0020_fetch_log_keyset_index.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0020_fetch_log_keyset_index.sql)
+- [0021_profiles_include_unknown_country.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
+- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 </cite>
 
 ## Table of Contents
@@ -61,14 +61,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [db.rs](file://crates/fumox-core/src/db.rs)
-- [repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 
 **Section sources**
-- [db.rs](file://crates/fumox-core/src/db.rs)
-- [repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 
 ## Core Components
 Several tables are repeatedly mutated or referenced across migrations:
@@ -93,9 +93,9 @@ Key concepts:
 - Geo information is server-enriched (`geo_*`); egress information about the proxy’s exit address is separate (`egress_*`).
 
 **Section sources**
-- [0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [0002_probe_requests.sql](file://crates/fumox-core/migrations/0002_probe_requests.sql)
-- [0022_proxies_speed_trace.sql](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
+- [0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [0002_probe_requests.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0002_probe_requests.sql)
+- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
 
 ## Architecture Overview
 The migration pathway runs through the sqlx migrator:
@@ -129,45 +129,45 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [db.rs](file://crates/fumox-core/src/db.rs)
-- [repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 
 **Section sources**
-- [db.rs](file://crates/fumox-core/src/db.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
 
 ## Migration Timeline
 
 ### Group 1: Initial Data Model and Probing Foundations
 
-#### `0001_initial.sql` — Core tables
+#### `0001_initial.sql`: Core tables
 - Target tables: `sources`, `profiles`, `profile_sources`, `proxies`, `proxy_source_links`, `probe_results`, `speed_results`, `fetch_log`, `meta`.
 - New columns and constraints introduced the full base: proxy identity, scheme, credentials, URI parameters, geo fields, probe lifecycle times, indexing by status/host+port/scheme/country, and initial speed columns on the proxy row.
 - Backward compatibility: this is the first version; all later fields were added by later migrations.
 - Operators: this build creates a fresh database only if none exists elsewhere in the same deployment path.
 
-#### `0002_probe_requests.sql` — Probe enqueueing model
+#### `0002_probe_requests.sql`: Probe enqueueing model
 - Target table: `probe_requests`.
 - Business reason: avoid scanning the entire proxy pool for newly ingested unknown proxies. The server enqueues them at ingestion time with a bounded limit; the probe drains newest-first, falling back to random sampling.
 - Backward compatibility: rows are deleted automatically when the linked proxy is dropped.
 
 **Section sources**
-- [0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [0002_probe_requests.sql](file://crates/fumox-core/migrations/0002_probe_requests.sql)
+- [0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [0002_probe_requests.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0002_probe_requests.sql)
 
 ### Group 2: Profile Filtering, Source Transport Tuning, and Quarantine Ladder
 
-#### `0003_profile_countries.sql` — Profile country filter
+#### `0003_profile_countries.sql`: Profile country filter
 - Modified table: `profiles`.
 - New column: `countries` holding a JSON array of ISO 3166-1 alpha-2 codes. NULL or empty means no filtering; when present, proxies without a determined `geo_country` are excluded by default.
 - Backward compatibility: NULL defaults to historical “no filtering”. Existing profiles keep their current behavior until edited.
 
-#### `0004_source_ip_family.sql` — Source IP protocol family override
+#### `0004_source_ip_family.sql`: Source IP protocol family override
 - Modified table: `sources`.
 - New column: `ip_family`; NULL inherits deployment default, `any` allows dual-stack behavior, `ipv4` or `ipv6` restricts connections strictly.
 - Backward compatibility: NULL restores prior global behavior.
 
-#### `0005_ladder.sql` — Ladder-based proxy recovery
+#### `0005_ladder.sql`: Ladder-based proxy recovery
 - Modified tables: `proxies`.
 - New columns: `ladder_at`, `ladder_step`; removed fixed columns `second_chance_at`, `recheck_15m_at`, `recheck_30m_at`, `recheck_1h_at`.
 - Business reason: move from four hard-coded recheck timestamps to a configurable ladder of delays controlled externally. Step 0 is the second chance; steps 1..N represent subsequent retries.
@@ -176,23 +176,23 @@ sequenceDiagram
 - Fallback note: after restart, applications must read `ladder_step` and `ladder_at`; the old step-specific columns no longer exist.
 
 **Section sources**
-- [0003_profile_countries.sql](file://crates/fumox-core/migrations/0003_profile_countries.sql)
-- [0004_source_ip_family.sql](file://crates/fumox-core/migrations/0004_source_ip_family.sql)
-- [0005_ladder.sql](file://crates/fumox-core/migrations/0005_ladder.sql)
+- [0003_profile_countries.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0003_profile_countries.sql)
+- [0004_source_ip_family.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0004_source_ip_family.sql)
+- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
 
 ### Group 3: T2 Recency, T2 Failure Suppression, and Index Performance
 
-#### `0006_t2_recency.sql` — T2 attempt recency index
+#### `0006_t2_recency.sql`: T2 attempt recency index
 - New index: partial index on `probe_results(proxy_id, checked_at)` where `probe_kind = 't2'`.
 - Business reason: replace random ordering so a large pool stops leaving proxies without verified tunnels for long periods. Unchecked proxies come first; oldest last T2 attempt follows.
 
-#### `0007_t2_block_t1_after_t2_fail.sql` — T1 suppression after T2 failure
+#### `0007_t2_block_t1_after_t2_fail.sql`: T1 suppression after T2 failure
 - Modified table: `proxies`.
 - New column: `last_t2_failed_at`; nullable marker meaning “no recent T2 failure”.
 - New index: `idx_proxies_t2_block`.
 - Behavior: once the latest T2 attempt fails, proxy T1 checks are skipped until a successful T2 clears it. The T2 recency batch is therefore the only escape path back to normal operation.
 
-#### `0008_proxies_updated_at_index.sql` — Proxy list pagination performance
+#### `0008_proxies_updated_at_index.sql`: Proxy list pagination performance
 - New index: descending composite index on `proxies(updated_at DESC, id DESC)`.
 - Business reason: administrative listing and pagination previously scanned the full table. This is also the first migration whose cost scales with the size of `proxies`.
 
@@ -210,47 +210,47 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [0007_t2_block_t1_after_t2_fail.sql](file://crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
-- [0006_t2_recency.sql](file://crates/fumox-core/migrations/0006_t2_recency.sql)
+- [0007_t2_block_t1_after_t2_fail.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
+- [0006_t2_recency.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0006_t2_recency.sql)
 
 **Section sources**
-- [0006_t2_recency.sql](file://crates/fumox-core/migrations/0006_t2_recency.sql)
-- [0007_t2_block_t1_after_t2_fail.sql](file://crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
-- [0008_proxies_updated_at_index.sql](file://crates/fumox-core/migrations/0008_proxies_updated_at_index.sql)
+- [0006_t2_recency.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0006_t2_recency.sql)
+- [0007_t2_block_t1_after_t2_fail.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
+- [0008_proxies_updated_at_index.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0008_proxies_updated_at_index.sql)
 
 ### Group 4: Fetch Durability, URI Path Preservation, and T2 Kind Coverage
 
-#### `0009_fetch_log_duration.sql` — Fetch duration field
+#### `0009_fetch_log_duration.sql`: Fetch duration field
 - Modified table: `fetch_log`.
 - New column: `duration_ms`, representing wall-clock time from start of fetch including retries and backoff.
 - Backward compatibility: older log rows have NULL; operator views must tolerate absent measurements.
 
-#### `0010_proxies_raw_path.sql` — Preserve parsed URI path segment
+#### `0010_proxies_raw_path.sql`: Preserve parsed URI path segment
 - Modified table: `proxies`.
 - New column: `raw_path TEXT`.
 - Business reason: previous deployments stored the model’s raw path but lacked the backing column, causing subscription rebuilds to drop the URI path segment. For example, `trojan://…/ws` became `trojan://…`, changing the client-side endpoint.
 - Compatibility: pre-migration rows contain NULL; post-insertion rows carry either a true path or an empty string for URIs without one.
 
-#### `0011_t2_unverified_kind.sql` — Treat unverified T2 attempts as attempts
+#### `0011_t2_unverified_kind.sql`: Treat unverified T2 attempts as attempts
 - Modified index: `idx_probe_t2_last`.
 - Change: replaced old partial index with one covering both `t2` and `t2_unverified`.
 - Business reason: when the tunnel engine never produced a verdict, the proxy still needed to stay out of the probe-recency head. Without widening the index, those rows remained candidates forever.
 
 **Section sources**
-- [0009_fetch_log_duration.sql](file://crates/fumox-core/migrations/0009_fetch_log_duration.sql)
-- [0010_proxies_raw_path.sql](file://crates/fumox-core/migrations/0010_proxies_raw_path.sql)
-- [0011_t2_unverified_kind.sql](file://crates/fumox-core/migrations/0011_t2_unverified_kind.sql)
+- [0009_fetch_log_duration.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0009_fetch_log_duration.sql)
+- [0010_proxies_raw_path.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0010_proxies_raw_path.sql)
+- [0011_t2_unverified_kind.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0011_t2_unverified_kind.sql)
 
 ### Group 5: Geo Backfill Hygiene and Explicit Backfills
 
-#### `0012_proxies_geo_attempts.sql` — Prevent hopeless hosts from starving new rows
+#### `0012_proxies_geo_attempts.sql`: Prevent hopeless hosts from starving new rows
 - Modified table: `proxies`.
 - New columns: `geo_attempts`, `last_geo_attempt_at`.
 - New index: `idx_proxies_geo_attempt`.
 - Business reason: a stale or missing GeoIP database made some hosts permanently unmatched. Without a marker, every backfill pass retried them and consumed budget reserved for never-attempted rows. Now recently attempted hosts are temporarily skipped.
 - Compatibility: zero consecutive failures and NULL last attempt time mean “never tried yet”.
 
-#### `0013_backfill_last_t2_failed_at.sql` — Correct T1 block semantics for existing databases
+#### `0013_backfill_last_t2_failed_at.sql`: Correct T1 block semantics for existing databases
 - Backfill migration: updates `proxies.last_t2_failed_at` based on the most recent T2-related history entry.
 - Business reason: `0007` created a column that looked like “no T2 failure” for every pre-existing proxy, so the T1 query continued serving known untunnellable proxies. This migration reads the actual latest T2-related attempt and sets the blocker accordingly.
 - Compatibility note: NULL remains meaningful for three cases: never had T2 history, latest T2 was successful, or history was trimmed before migration visibility.
@@ -266,76 +266,76 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [0013_backfill_last_t2_failed_at.sql](file://crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
+- [0013_backfill_last_t2_failed_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
 
 **Section sources**
-- [0012_proxies_geo_attempts.sql](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
-- [0013_backfill_last_t2_failed_at.sql](file://crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
+- [0012_proxies_geo_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
+- [0013_backfill_last_t2_failed_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
 
 ### Group 6: Denormalization, Attempt Stamps, and Fetch Journal Improvements
 
-#### `0014_proxies_last_t2_checked_at.sql` — Denormalize T2 recency
+#### `0014_proxies_last_t2_checked_at.sql`: Denormalize T2 recency
 - Modified table: `proxies`.
 - New column: `last_t2_checked_at`; persisted even after journal trimming so trimmed proxies do not look untested again.
 - New index: `idx_proxies_last_t2_checked_at(last_t2_checked_at, id)`.
 - Business reason: moves from a correlated MAX over `probe_results` to a directly readable property, reducing probe candidate-scanning cost.
 
-#### `0015_sources_last_attempt_at.sql` — Visible last-fetch moment
+#### `0015_sources_last_attempt_at.sql`: Visible last-fetch moment
 - Modified table: `sources`.
 - New column: `last_attempt_at`, updated by both success and failure outcomes.
 - Difference from existing `last_fetched_at`: the latter tracks only successful fetches; this new column gives operators a fresher operational signal.
 
-#### `0016_fetch_log_attempts.sql` — Retry count alongside duration
+#### `0016_fetch_log_attempts.sql`: Retry count alongside duration
 - Modified table: `fetch_log`.
 - New column: `attempts INTEGER`; NULL for historic rows.
 - Business reason: distinguishes one very slow upstream request from many fast-but-retried ones.
 
-#### `0017_fetch_log_failure_indexes.sql` — Faster failure browsing
+#### `0017_fetch_log_failure_indexes.sql`: Faster failure browsing
 - New indexes:
   - Partial index for failures: `fetch_log(fetched_at)` where `ok = 0`.
   - Error-class index: `fetch_log(error_class, fetched_at)`.
 - Rationale: the admin failure views scan by time; partial and class indexes prevent full-table scans over mostly-successful journal rows.
 
 **Section sources**
-- [0014_proxies_last_t2_checked_at.sql](file://crates/fumox-core/migrations/0014_proxies_last_t2_checked_at.sql)
-- [0015_sources_last_attempt_at.sql](file://crates/fumox-core/migrations/0015_sources_last_attempt_at.sql)
-- [0016_fetch_log_attempts.sql](file://crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
-- [0017_fetch_log_failure_indexes.sql](file://crates/fumox-core/migrations/0017_fetch_log_failure_indexes.sql)
+- [0014_proxies_last_t2_checked_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0014_proxies_last_t2_checked_at.sql)
+- [0015_sources_last_attempt_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0015_sources_last_attempt_at.sql)
+- [0016_fetch_log_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
+- [0017_fetch_log_failure_indexes.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0017_fetch_log_failure_indexes.sql)
 
 ### Group 7: Port Constraint Rebuild, Source Access Tokens, Pagination Index Upgrade, and Unknown-Country Inclusion
 
-#### `0018_proxies_port_check.sql` — Enforce valid dialable ports
+#### `0018_proxies_port_check.sql`: Enforce valid dialable ports
 - Rebuilt table: `proxies_new` copies only rows with a valid port range, then replaces `proxies`.
 - Constraint: new `CHECK (port BETWEEN 1 AND 65535)`.
 - Transaction control: explicitly marks `-- no-transaction`, manually controls `PRAGMA foreign_keys`, recreates child relationships defensively, and rebuilds every index.
 - Deletion policy: invalid `proxies` rows are removed along with orphaned children from `proxy_source_links`, `probe_results`, `speed_results`, and `probe_requests`.
 - Rollback safety: a mid-rebuild crash rolls back; a post-commit replay is harmless due to `IF EXISTS` guards and the restricted copy predicate.
 
-#### `0019_sources_access_token.sql` — Secure source public endpoint
+#### `0019_sources_access_token.sql`: Secure source public endpoint
 - Modified table: `sources`.
 - New column: `access_token`, storing a hash rather than plaintext.
 - Compatibility: legacy plain-text values continue verifying against the hasher until they are refreshed into hashed form.
 
-#### `0020_fetch_log_keyset_index.sql` — Keyset pagination index
+#### `0020_fetch_log_keyset_index.sql`: Keyset pagination index
 - New index: `idx_fetch_time_id ON fetch_log(fetched_at, id)`.
 - Removed index: `idx_fetch_time`; replaced because keyset pagination requires both components of the sort key.
 - Business reason: fetch-journal screens now use stable cursor pagination instead of `LIMIT/OFFSET`.
 
-#### `0021_profiles_include_unknown_country.sql` — Unknown-country subscription behavior
+#### `0021_profiles_include_unknown_country.sql`: Unknown-country subscription behavior
 - Modified table: `profiles`.
 - New column: `include_unknown_country INTEGER NOT NULL DEFAULT 0`.
 - Business reason: previously, the option existed only in the model/document formats. Importing `true` silently dropped at persistence time. This makes the flag visible to the database layer.
 - Default: disabled, preserving historical behavior where unspecified country proxies remain filtered out when `countries` is configured.
 
 **Section sources**
-- [0018_proxies_port_check.sql](file://crates/fumox-core/migrations/0018_proxies_port_check.sql)
-- [0019_sources_access_token.sql](file://crates/fumox-core/migrations/0019_sources_access_token.sql)
-- [0020_fetch_log_keyset_index.sql](file://crates/fumox-core/migrations/0020_fetch_log_keyset_index.sql)
-- [0021_profiles_include_unknown_country.sql](file://crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
+- [0018_proxies_port_check.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0018_proxies_port_check.sql)
+- [0019_sources_access_token.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0019_sources_access_token.sql)
+- [0020_fetch_log_keyset_index.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0020_fetch_log_keyset_index.sql)
+- [0021_profiles_include_unknown_country.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
 
 ### Group 8: Speed Measurement and Egress Trace
 
-#### `0022_proxies_speed_trace.sql` — Probe speed and Cloudflare trace fields
+#### `0022_proxies_speed_trace.sql`: Probe speed and Cloudflare trace fields
 - Modified table: `proxies`.
 - New columns:
   - `speed_at`: when the last speed measurement occurred.
@@ -351,7 +351,7 @@ flowchart TD
 - Separation of responsibility: the probe writes measurable fields; GeoIP facts for egress addresses are backfilled by the server and must not pass through the probe’s narrow authorizer.
 
 **Section sources**
-- [0022_proxies_speed_trace.sql](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
+- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
 
 ## Database Schema Model
 The central entities evolve together. The diagram below summarizes the final relationships reached through `0022`:
@@ -502,17 +502,17 @@ erDiagram
 ```
 
 **Diagram sources**
-- [0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [0002_probe_requests.sql](file://crates/fumox-core/migrations/0002_probe_requests.sql)
-- [0005_ladder.sql](file://crates/fumox-core/migrations/0005_ladder.sql)
-- [0007_t2_block_t1_after_t2_fail.sql](file://crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
-- [0009_fetch_log_duration.sql](file://crates/fumox-core/migrations/0009_fetch_log_duration.sql)
-- [0010_proxies_raw_path.sql](file://crates/fumox-core/migrations/0010_proxies_raw_path.sql)
-- [0012_proxies_geo_attempts.sql](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
-- [0016_fetch_log_attempts.sql](file://crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
-- [0019_sources_access_token.sql](file://crates/fumox-core/migrations/0019_sources_access_token.sql)
-- [0021_profiles_include_unknown_country.sql](file://crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
-- [0022_proxies_speed_trace.sql](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
+- [0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [0002_probe_requests.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0002_probe_requests.sql)
+- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
+- [0007_t2_block_t1_after_t2_fail.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
+- [0009_fetch_log_duration.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0009_fetch_log_duration.sql)
+- [0010_proxies_raw_path.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0010_proxies_raw_path.sql)
+- [0012_proxies_geo_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
+- [0016_fetch_log_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
+- [0019_sources_access_token.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0019_sources_access_token.sql)
+- [0021_profiles_include_unknown_country.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
+- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
 
 ## Dependency Analysis
 The migration order is not merely chronological by filename; it encodes explicit data dependencies:
@@ -563,15 +563,15 @@ graph LR
 ```
 
 **Diagram sources**
-- [0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [0005_ladder.sql](file://crates/fumox-core/migrations/0005_ladder.sql)
-- [0013_backfill_last_t2_failed_at.sql](file://crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
-- [0018_proxies_port_check.sql](file://crates/fumox-core/migrations/0018_proxies_port_check.sql)
+- [0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
+- [0013_backfill_last_t2_failed_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
+- [0018_proxies_port_check.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0018_proxies_port_check.sql)
 
 **Section sources**
-- [0005_ladder.sql](file://crates/fumox-core/migrations/0005_ladder.sql)
-- [0013_backfill_last_t2_failed_at.sql](file://crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
-- [0018_proxies_port_check.sql](file://crates/fumox-core/migrations/0018_proxies_port_check.sql)
+- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
+- [0013_backfill_last_t2_failed_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
+- [0018_proxies_port_check.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0018_proxies_port_check.sql)
 
 ## Performance Considerations
 - `0008` was the first migration with cost proportional to `proxies`. Because sqlx holds a write transaction for its statements, the probe waits for server readiness rather than starting concurrently.
@@ -603,13 +603,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [db.rs](file://crates/fumox-core/src/db.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 
 **Section sources**
-- [repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
-- [db.rs](file://crates/fumox-core/src/db.rs)
+- [repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
 
 ### When Applied and Actual Schemas Diverge
 Possible divergences and their meanings:
@@ -654,12 +654,12 @@ Privacy considerations during diagnostics:
 - The server includes logging redaction helpers for sensitive outbound operations, but operators must additionally redact credentials from exported database dumps or attached log attachments.
 
 **Section sources**
-- [repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
-- [db.rs](file://crates/fumox-core/src/db.rs)
+- [repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
 
 ## Conclusion
-Fumox’s migrations form a coherent story: starting with subscription modeling and normalized proxy records, then evolving a robust probing system that distinguishes quick reachability from actual tunnel validity; moving fixed quarantine schedules behind a ladder; adding durable fetch metadata; hardening proxy transport constraints; enabling per-source access control and richer profile filtering; improving indexing for admin UIs and pipeline filters; and finally adding speed and egress trace attributes.
+Fumox’s migrations form a coherent story: starting with subscription modeling and normalized proxy records, then evolving a probing system that distinguishes quick reachability from actual tunnel validity; moving fixed quarantine schedules behind a ladder; adding durable fetch metadata; hardening proxy transport constraints; enabling per-source access control and richer profile filtering; improving indexing for admin UIs and pipeline filters; and finally adding speed and egress trace attributes.
 
 For production operators, the essential upgrade checklist is: stop writers, back up the SQLite file and sidecars, watch schema migration logs, restart both server and probe, validate startup health, check known rows such as migration metadata, and redact sensitive fields when publishing diagnostics. When checksums diverge, treat the mismatch as a protective signal rather than a routine condition: confirm whether the change was comment-only, use the repair utility only with opt-in awareness, and introduce a fresh migration file for real schema changes.
 
@@ -700,14 +700,14 @@ For production operators, the essential upgrade checklist is: stop writers, back
 | Speed and trace fields | Recently measured proxies expose speed timestamps and egress/cloudflare columns. | `0022_proxies_speed_trace.sql` |
 
 **Section sources**
-- [0005_ladder.sql](file://crates/fumox-core/migrations/0005_ladder.sql)
-- [0007_t2_block_t1_after_t2_fail.sql](file://crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
-- [0009_fetch_log_duration.sql](file://crates/fumox-core/migrations/0009_fetch_log_duration.sql)
-- [0010_proxies_raw_path.sql](file://crates/fumox-core/migrations/0010_proxies_raw_path.sql)
-- [0013_backfill_last_t2_failed_at.sql](file://crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
-- [0016_fetch_log_attempts.sql](file://crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
-- [0018_proxies_port_check.sql](file://crates/fumox-core/migrations/0018_proxies_port_check.sql)
-- [0019_sources_access_token.sql](file://crates/fumox-core/migrations/0019_sources_access_token.sql)
-- [0020_fetch_log_keyset_index.sql](file://crates/fumox-core/migrations/0020_fetch_log_keyset_index.sql)
-- [0021_profiles_include_unknown_country.sql](file://crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
-- [0022_proxies_speed_trace.sql](file://crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
+- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
+- [0007_t2_block_t1_after_t2_fail.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0007_t2_block_t1_after_t2_fail.sql)
+- [0009_fetch_log_duration.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0009_fetch_log_duration.sql)
+- [0010_proxies_raw_path.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0010_proxies_raw_path.sql)
+- [0013_backfill_last_t2_failed_at.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0013_backfill_last_t2_failed_at.sql)
+- [0016_fetch_log_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0016_fetch_log_attempts.sql)
+- [0018_proxies_port_check.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0018_proxies_port_check.sql)
+- [0019_sources_access_token.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0019_sources_access_token.sql)
+- [0020_fetch_log_keyset_index.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0020_fetch_log_keyset_index.sql)
+- [0021_profiles_include_unknown_country.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0021_profiles_include_unknown_country.sql)
+- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)

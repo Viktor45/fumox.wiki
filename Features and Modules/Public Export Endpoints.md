@@ -2,10 +2,10 @@
 
 <cite>
 **Referenced Files in This Document **
-- [README.md](file://README.md)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
-- [alive_export.rs](file://crates/fumox-server/src/alive_export.rs)
-- [proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [alive_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs)
+- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
 </cite>
 
 ## Table of Contents
@@ -27,18 +27,18 @@
 
 Fumox exposes two public, capability-token–protected proxy export endpoints:
 
-- `GET /export/alive/{token}` — exports every proxy whose current tier is alive.
-- `GET /export/ready/{token}` — exports only verified-ready proxies whose most recent T2 tunnel check succeeded.
+- `GET /export/alive/{token}`: exports every proxy whose current tier is alive.
+- `GET /export/ready/{token}`: exports only verified-ready proxies whose most recent T2 tunnel check succeeded.
 
 These are not ordinary subscription sources. They are dedicated snapshot exports that operate against the database without going through source fetching, administrative CRUD, or profile composition. Their output format is always plain `url_list`; the response body can optionally be served as an attachment when the query parameter `?download=1` is present.
 
 The repository’s README summarizes these alongside other public routes, while the server’s public router explicitly registers both `/export/alive/{token}` and `/export/ready/{token}` under `GET`. The handler documentation also explains that the capability token is shared by both endpoints and that rotating it immediately invalidates both links.
 
 **Section sources**
-- [README.md:1-45](file://README.md#L1-L45)
-- [serve.rs:1-55](file://crates/fumox-server/src/serve.rs#L1-L55)
-- [serve.rs:185-207](file://crates/fumox-server/src/serve.rs#L185-L207)
-- [alive_export.rs:1-40](file://crates/fumox-server/src/alive_export.rs#L1-L40)
+- [README.md:1-45](https://github.com/viktor45/fumox/blob/main/README.md#L1-L45)
+- [serve.rs:1-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L55)
+- [serve.rs:185-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L185-L207)
+- [alive_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L1-L40)
 
 ## Endpoints at a Glance
 
@@ -126,14 +126,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [alive_export.rs:222-246](file://crates/fumox-server/src/alive_export.rs#L222-L246)
-- [alive_export.rs:303-340](file://crates/fumox-server/src/alive_export.rs#L303-L340)
-- [alive_export.rs:252-287](file://crates/fumox-server/src/alive_export.rs#L252-L287)
+- [alive_export.rs:222-246](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L222-L246)
+- [alive_export.rs:303-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L303-L340)
+- [alive_export.rs:252-287](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L252-L287)
 
 **Section sources**
-- [alive_export.rs:120-167](file://crates/fumox-server/src/alive_export.rs#L120-L167)
-- [alive_export.rs:252-287](file://crates/fumox-server/src/alive_export.rs#L252-L287)
-- [alive_export.rs:303-340](file://crates/fumox-server/src/alive_export.rs#L303-L340)
+- [alive_export.rs:120-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L120-L167)
+- [alive_export.rs:252-287](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L252-L287)
+- [alive_export.rs:303-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L303-L340)
 
 ## Request Processing Pipeline
 
@@ -160,9 +160,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:173-207](file://crates/fumox-server/src/serve.rs#L173-L207)
-- [alive_export.rs:222-301](file://crates/fumox-server/src/alive_export.rs#L222-L301)
-- [alive_export.rs:425-505](file://crates/fumox-server/src/alive_export.rs#L425-L505)
+- [serve.rs:173-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L173-L207)
+- [alive_export.rs:222-301](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L222-L301)
+- [alive_export.rs:425-505](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L425-L505)
 
 ### Route Registration
 
@@ -176,8 +176,8 @@ The public router registers the live handlers under `crate::alive_export`:
 All requests entering the public router pass through a common rate-limiting middleware layer before reaching these handlers.
 
 **Section sources**
-- [serve.rs:173-207](file://crates/fumox-server/src/serve.rs#L173-L207)
-- [serve.rs:1-10](file://crates/fumox-server/src/serve.rs#L1-L10)
+- [serve.rs:173-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L173-L207)
+- [serve.rs:1-10](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L10)
 
 ## Query Parameters and Response Formats
 
@@ -212,9 +212,9 @@ The attachment name encodes:
 For example, a ready export downloaded on November 26, 2026 would typically use a filename like `fumox-ready-2026-11-26.txt`.
 
 **Section sources**
-- [alive_export.rs:222-301](file://crates/fumox-server/src/alive_export.rs#L222-L301)
-- [alive_export.rs:356-366](file://crates/fumox-server/src/alive_export.rs#L356-L366)
-- [alive_export.rs:425-505](file://crates/fumox-server/src/alive_export.rs#L425-L505)
+- [alive_export.rs:222-301](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L222-L301)
+- [alive_export.rs:356-366](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L356-L366)
+- [alive_export.rs:425-505](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L425-L505)
 
 ## HTTP Status Codes and Error Responses
 
@@ -232,8 +232,8 @@ For example, a ready export downloaded on November 26, 2026 would typically use 
 The design deliberately keeps unauthorized access responses looking like not-found responses. This avoids leaking existence signals about specific capability tokens or hosts.
 
 **Section sources**
-- [alive_export.rs:222-301](file://crates/fumox-server/src/alive_export.rs#L222-L301)
-- [alive_export.rs:288-340](file://crates/fumox-server/src/alive_export.rs#L288-L340)
+- [alive_export.rs:222-301](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L222-L301)
+- [alive_export.rs:288-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L288-L340)
 
 ## Cache Behavior and Headers
 
@@ -272,8 +272,8 @@ If the tier has more rows than `[server].export_max_rows`, the response:
 4. Records a limited-rate warning so repeated large tiers do not flood logs.
 
 **Section sources**
-- [alive_export.rs:368-424](file://crates/fumox-server/src/alive_export.rs#L368-L424)
-- [alive_export.rs:425-532](file://crates/fumox-server/src/alive_export.rs#L425-L532)
+- [alive_export.rs:368-424](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L368-L424)
+- [alive_export.rs:425-532](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L425-L532)
 
 ## Rate-Limiting and Host Validation
 
@@ -286,8 +286,8 @@ The public router applies its own rate-limiting middleware globally before indiv
 
 Per-IP identities are derived using trusted proxy configuration, so operators exposing Fumox behind reverse proxies should configure:
 
-- `[server].trust_proxy_ips` — trusted upstream CIDRs.
-- `[server].trusted_header` — which header supplies the forwarded client address.
+- `[server].trust_proxy_ips`: trusted upstream CIDRs.
+- `[server].trusted_header`: which header supplies the forwarded client address.
 
 Without this, all traffic may appear to come from the reverse proxy’s IP address and share one budget.
 
@@ -319,13 +319,13 @@ graph TB
 ```
 
 **Diagram sources**
-- [serve.rs:173-207](file://crates/fumox-server/src/serve.rs#L173-L207)
-- [alive_export.rs:288-340](file://crates/fumox-server/src/alive_export.rs#L288-L340)
+- [serve.rs:173-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L173-L207)
+- [alive_export.rs:288-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L288-L340)
 
 **Section sources**
-- [serve.rs:93-151](file://crates/fumox-server/src/serve.rs#L93-L151)
-- [serve.rs:173-207](file://crates/fumox-server/src/serve.rs#L173-L207)
-- [README.md:72-94](file://README.md#L72-L94)
+- [serve.rs:93-151](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L93-L151)
+- [serve.rs:173-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L173-L207)
+- [README.md:72-94](https://github.com/viktor45/fumox/blob/main/README.md#L72-L94)
 
 ## Proxy Subset Definitions
 
@@ -346,11 +346,11 @@ Behind the scenes, the export renderers call distinct repository functions:
 The broader proxy repository also distinguishes `PROXY_STATUS_ALIVE` and status checks involving both `alive` and `ready`, showing that readiness depends on T2-level verification beyond simple liveness.
 
 **Section sources**
-- [alive_export.rs:70-86](file://crates/fumox-server/src/alive_export.rs#L70-L86)
-- [alive_export.rs:455-475](file://crates/fumox-server/src/alive_export.rs#L455-L475)
-- [proxies.rs:100-140](file://crates/fumox-core/src/repo/proxies.rs#L100-L140)
-- [proxies.rs:2014-2069](file://crates/fumox-core/src/repo/proxies.rs#L2014-L2069)
-- [proxies.rs:3062-3115](file://crates/fumox-core/src/repo/proxies.rs#L3062-L3115)
+- [alive_export.rs:70-86](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L70-L86)
+- [alive_export.rs:455-475](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L455-L475)
+- [proxies.rs:100-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L100-L140)
+- [proxies.rs:2014-2069](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L2014-L2069)
+- [proxies.rs:3062-3115](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3062-L3115)
 
 ## Performance Considerations for Large Proxy Sets
 
@@ -386,10 +386,10 @@ When both alive and ready endpoints are exercised simultaneously or repeatedly:
 The render loop converts each selected database row into a serializable proxy entry. Malformed rows are skipped rather than failing the entire export, but a very high skip ratio should be investigated in deployment logs because it indicates degraded data in the proxy table.
 
 **Section sources**
-- [alive_export.rs:23-40](file://crates/fumox-server/src/alive_export.rs#L23-L40)
-- [alive_export.rs:368-424](file://crates/fumox-server/src/alive_export.rs#L368-L424)
-- [alive_export.rs:425-532](file://crates/fumox-server/src/alive_export.rs#L425-L532)
-- [alive_export.rs:507-532](file://crates/fumox-server/src/alive_export.rs#L507-L532)
+- [alive_export.rs:23-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L23-L40)
+- [alive_export.rs:368-424](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L368-L424)
+- [alive_export.rs:425-532](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L425-L532)
+- [alive_export.rs:507-532](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L507-L532)
 
 ## Token Rotation Guidance
 
@@ -427,13 +427,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [alive_export.rs:120-167](file://crates/fumox-server/src/alive_export.rs#L120-L167)
-- [alive_export.rs:134-167](file://crates/fumox-server/src/alive_export.rs#L134-L167)
+- [alive_export.rs:120-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L120-L167)
+- [alive_export.rs:134-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L134-L167)
 
 **Section sources**
-- [alive_export.rs:5-22](file://crates/fumox-server/src/alive_export.rs#L5-L22)
-- [alive_export.rs:120-167](file://crates/fumox-server/src/alive_export.rs#L120-L167)
-- [alive_export.rs:134-167](file://crates/fumox-server/src/alive_export.rs#L134-L167)
+- [alive_export.rs:5-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L5-L22)
+- [alive_export.rs:120-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L120-L167)
+- [alive_export.rs:134-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L134-L167)
 
 ## Client Examples
 
@@ -514,9 +514,9 @@ Expected behavior: `400 Bad Request` with an explanation that the export is alwa
 After rotation, repeat the previous calls using the new token propagated to clients. An old token produces the same `404 Not Found` used for unknown tokens.
 
 **Section sources**
-- [alive_export.rs:222-301](file://crates/fumox-server/src/alive_export.rs#L222-L301)
-- [alive_export.rs:356-366](file://crates/fumox-server/src/alive_export.rs#L356-L366)
-- [alive_export.rs:425-505](file://crates/fumox-server/src/alive_export.rs#L425-L505)
+- [alive_export.rs:222-301](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L222-L301)
+- [alive_export.rs:356-366](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L356-L366)
+- [alive_export.rs:425-505](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L425-L505)
 
 ## Implementation References
 
@@ -537,13 +537,13 @@ After rotation, repeat the previous calls using the new token propagated to clie
 | Deployment security and host configuration advice | `README.md` |
 
 **Section sources**
-- [serve.rs:1-55](file://crates/fumox-server/src/serve.rs#L1-L55)
-- [serve.rs:93-151](file://crates/fumox-server/src/serve.rs#L93-L151)
-- [serve.rs:173-207](file://crates/fumox-server/src/serve.rs#L173-L207)
-- [alive_export.rs:1-40](file://crates/fumox-server/src/alive_export.rs#L1-L40)
-- [alive_export.rs:120-167](file://crates/fumox-server/src/alive_export.rs#L120-L167)
-- [alive_export.rs:222-340](file://crates/fumox-server/src/alive_export.rs#L222-L340)
-- [alive_export.rs:425-532](file://crates/fumox-server/src/alive_export.rs#L425-L532)
-- [proxies.rs:100-140](file://crates/fumox-core/src/repo/proxies.rs#L100-L140)
-- [proxies.rs:2014-2069](file://crates/fumox-core/src/repo/proxies.rs#L2014-L2069)
-- [README.md:72-94](file://README.md#L72-L94)
+- [serve.rs:1-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L55)
+- [serve.rs:93-151](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L93-L151)
+- [serve.rs:173-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L173-L207)
+- [alive_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L1-L40)
+- [alive_export.rs:120-167](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L120-L167)
+- [alive_export.rs:222-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L222-L340)
+- [alive_export.rs:425-532](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L425-L532)
+- [proxies.rs:100-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L100-L140)
+- [proxies.rs:2014-2069](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L2014-L2069)
+- [README.md:72-94](https://github.com/viktor45/fumox/blob/main/README.md#L72-L94)

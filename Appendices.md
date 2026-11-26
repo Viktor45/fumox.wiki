@@ -2,28 +2,28 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [Cargo.toml](file://Cargo.toml)
-- [cliff.toml](file://cliff.toml)
-- [.github/workflows/ci.yml](file://.github/workflows/ci.yml)
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [.github/workflows/cleanup-ghcr.yml](file://.github/workflows/cleanup-ghcr.yml)
-- [.github/workflows/docker-meow.yml](file://.github/workflows/docker-meow.yml)
-- [.github/workflows/update-meow.yml](file://.github/workflows/update-meow.yml)
-- [scripts/image-release.sh](file://scripts/image-release.sh)
-- [scripts/release-tags.py](file://scripts/release-tags.py)
-- [scripts/make-changelog.py](file://scripts/make-changelog.py)
-- [scripts/cleanup-ghcr.sh](file://scripts/cleanup-ghcr.sh)
-- [scripts/tests/image-release.test.py](file://scripts/tests/image-release.test.py)
-- [scripts/tests/cleanup-ghcr.test.sh](file://scripts/tests/cleanup-ghcr.test.sh)
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [crates/fumox-core/tests/migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
-- [crates/fumox-core/migrations/0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [docker/quadlet/fumox.env.example](file://docker/quadlet/fumox.env.example)
-- [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
+- [.github/workflows/ci.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [.github/workflows/cleanup-ghcr.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/cleanup-ghcr.yml)
+- [.github/workflows/docker-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker-meow.yml)
+- [.github/workflows/update-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/update-meow.yml)
+- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
+- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
+- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
+- [scripts/cleanup-ghcr.sh](https://github.com/viktor45/fumox/blob/main/scripts/cleanup-ghcr.sh)
+- [scripts/tests/image-release.test.py](https://github.com/viktor45/fumox/blob/main/scripts/tests/image-release.test.py)
+- [scripts/tests/cleanup-ghcr.test.sh](https://github.com/viktor45/fumox/blob/main/scripts/tests/cleanup-ghcr.test.sh)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
+- [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [docker/quadlet/fumox.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example)
+- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
+- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
 </cite>
 
 ## Table of Contents
@@ -48,7 +48,7 @@ Fumox uses `sqlx::migrate!()` with immutable migration files under `crates/fumox
 | Stored checksum differs from embedded files | Startup stops with a version mismatch error | Rebuild or correct the source tree, then use the opt-in or the standalone repair utility for comment-only edits. |
 | A newer migration is applied but this binary does not embed it | Upgrade fails, cannot downgrade transparently | Run the newer binary that produced the database state, then roll back the image before changing versions again. |
 
-The first migration establishes `sources`, `profiles`, `proxy_source_links`, `proxies`, `probe_results`, `speed_results`, `fetch_log`, and `meta` (see [crates/fumox-core/migrations/0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)). Later migrations add columns, indices, enum-friendly fields, speed traces, access tokens, and related bookkeeping. Treat any change that adds a NOT NULL column without a sensible default, renames a table/column, or drops data as a **breaking migration**.
+The first migration establishes `sources`, `profiles`, `proxy_source_links`, `proxies`, `probe_results`, `speed_results`, `fetch_log`, and `meta` (see [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)). Later migrations add columns, indices, enum-friendly fields, speed traces, access tokens, and related bookkeeping. Treat any change that adds a NOT NULL column without a sensible default, renames a table/column, or drops data as a **breaking migration**.
 
 ```mermaid
 flowchart TD
@@ -67,8 +67,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
 
 #### Safe Upgrade Procedure
 1. Record the currently running image tag and the checksum of its persistent storage path before starting.
@@ -108,15 +108,15 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [crates/fumox-core/migrations/0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
 
 #### Checksum Repair Procedures
 There are two supported ways to recover from an immaterial checksum difference where all applied DDL already matches the current build:
 
 1. **Opt-in on boot**  
-   Enable `[database].allow_checksum_repair` so `db::migrate_with()` re-stamps `_sqlx_migrations.checksum` rows after verifying that all applied migrations are present and none are marked failed. Tests assert the default is `Refuse`, that the breadcrumb records repaired versions, and that refused runs leave the database untouched ([crates/fumox-core/tests/migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)).
+   Enable `[database].allow_checksum_repair` so `db::migrate_with()` re-stamps `_sqlx_migrations.checksum` rows after verifying that all applied migrations are present and none are marked failed. Tests assert the default is `Refuse`, that the breadcrumb records repaired versions, and that refused runs leave the database untouched ([crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)).
 
 2. **Standalone repair utility**  
    Run `cargo run --bin repair_migration_checksums -- <path>` to repair only metadata. The utility:
@@ -143,19 +143,19 @@ When reviewing migration history:
 | Increased `max_connections` | Memory growth | Plan capacity before enabling. |
 
 #### Related Database Files
-- Schema definition: [crates/fumox-core/migrations/0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- Connection pooling and migration entry points: [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- Standalone repair tool: [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- Automated safety tests: [crates/fumox-core/tests/migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- Schema definition: [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- Connection pooling and migration entry points: [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- Standalone repair tool: [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- Automated safety tests: [crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 - Quadlet volumes exposing persistent data and GeoLite directories:  
-  [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume),  
-  [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
+  [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume),  
+  [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
 
 **Section sources**
-- [crates/fumox-core/migrations/0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- [crates/fumox-core/tests/migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
+- [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- [crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
 
 ## Release Engineering Appendix
 
@@ -172,9 +172,9 @@ The workspace version lives in the top-level Cargo manifest; the Rust edition ta
 | Branch-tag prefix | Built for non-default branches but kept isolated from release promotion. |
 
 **Section sources**
-- [Cargo.toml](file://Cargo.toml)
-- [scripts/release-tags.py](file://scripts/release-tags.py)
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
 
 ### Image Build Pipeline
 The Docker workflow publishes per-architecture images by digest into GHCR and merges them into a multi-arch index. Both `fumox` and `fumox-meow` share a candidate → verify → promote flow, but only `fumox` reuses the quality gate.
@@ -204,10 +204,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [.github/workflows/ci.yml](file://.github/workflows/ci.yml)
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [.github/workflows/docker-meow.yml](file://.github/workflows/docker-meow.yml)
-- [scripts/image-release.sh](file://scripts/image-release.sh)
+- [.github/workflows/ci.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [.github/workflows/docker-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker-meow.yml)
+- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
 
 Key properties verified by integration-style tests:
 
@@ -218,9 +218,9 @@ Key properties verified by integration-style tests:
 - The fumox publish path requires the quality gate; the meow publish path does not rebuild the Rust codebase because it packages a pinned upstream binary.
 
 **Section sources**
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [.github/workflows/docker-meow.yml](file://.github/workflows/docker-meow.yml)
-- [scripts/tests/image-release.test.py](file://scripts/tests/image-release.test.py)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [.github/workflows/docker-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker-meow.yml)
+- [scripts/tests/image-release.test.py](https://github.com/viktor45/fumox/blob/main/scripts/tests/image-release.test.py)
 
 ### Changelog Generation
 The repository uses git-cliff in `cliff.toml` and post-processes its flat output with `scripts/make-changelog.py`:
@@ -251,12 +251,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [cliff.toml](file://cliff.toml)
-- [scripts/make-changelog.py](file://scripts/make-changelog.py)
+- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
+- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
 
 **Section sources**
-- [cliff.toml](file://cliff.toml)
-- [scripts/make-changelog.py](file://scripts/make-changelog.py)
+- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
+- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
 
 ### Image Tagging Rules
 Published references are defined by docker metadata actions plus explicit conditions:
@@ -273,8 +273,8 @@ Published references are defined by docker metadata actions plus explicit condit
 Tag decisions come from `scripts/release-tags.py`, which reads `GITHUB_EVENT_NAME`, `GITHUB_REF`, and `GITHUB_SHA`, validates that the tag still points to the triggering commit, compares with other published versions, and exports boolean flags consumed by the pipeline.
 
 **Section sources**
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [scripts/release-tags.py](file://scripts/release-tags.py)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
 
 ### Image Promotion and Provenance
 `scripts/image-release.sh` implements three commands:
@@ -288,9 +288,9 @@ Tag decisions come from `scripts/release-tags.py`, which reads `GITHUB_EVENT_NAM
 Attestations are pushed twice: against each platform build digest and again against the merged candidate index. Deletion is handled separately by retention automation and is never part of promotion.
 
 **Section sources**
-- [scripts/image-release.sh](file://scripts/image-release.sh)
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [.github/workflows/docker-meow.yml](file://.github/workflows/docker-meow.yml)
+- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [.github/workflows/docker-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker-meow.yml)
 
 ### Retention Cleanup
 The cleanup workflow runs manually or according to its dispatcher configuration and invokes `scripts/cleanup-ghcr.sh`. By design:
@@ -320,13 +320,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [.github/workflows/cleanup-ghcr.yml](file://.github/workflows/cleanup-ghcr.yml)
-- [scripts/cleanup-ghcr.sh](file://scripts/cleanup-ghcr.sh)
+- [.github/workflows/cleanup-ghcr.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/cleanup-ghcr.yml)
+- [scripts/cleanup-ghcr.sh](https://github.com/viktor45/fumox/blob/main/scripts/cleanup-ghcr.sh)
 
 **Section sources**
-- [.github/workflows/cleanup-ghcr.yml](file://.github/workflows/cleanup-ghcr.yml)
-- [scripts/cleanup-ghcr.sh](file://scripts/cleanup-ghcr.sh)
-- [scripts/tests/cleanup-ghcr.test.sh](file://scripts/tests/cleanup-ghcr.test.sh)
+- [.github/workflows/cleanup-ghcr.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/cleanup-ghcr.yml)
+- [scripts/cleanup-ghcr.sh](https://github.com/viktor45/fumox/blob/main/scripts/cleanup-ghcr.sh)
+- [scripts/tests/cleanup-ghcr.test.sh](https://github.com/viktor45/fumox/blob/main/scripts/tests/cleanup-ghcr.test.sh)
 
 ### Meow-rs Update Automation
 A scheduled weekly workflow (Monday 04:17 UTC) or a manual dispatch updates the pinned `meow-rs` binary version, compares current and desired hashes, and opens a reconciliation PR using `scripts/open-meow-pr.sh`. The separate meow packaging workflow takes a tag and two sha256 inputs, validates the version format and hash lengths, downloads and verifies the upstream assets implicitly through the image build, and applies the same candidate/verify/promote provenance flow.
@@ -337,8 +337,8 @@ Recommended practice:
 - Review the generated PR for unexpected changes beyond the asset pins.
 
 **Section sources**
-- [.github/workflows/update-meow.yml](file://.github/workflows/update-meow.yml)
-- [.github/workflows/docker-meow.yml](file://.github/workflows/docker-meow.yml)
+- [.github/workflows/update-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/update-meow.yml)
+- [.github/workflows/docker-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker-meow.yml)
 
 ## Operator Checklist
 
@@ -352,10 +352,10 @@ Recommended practice:
 Relevant configuration surface includes database settings exposed through the container environments documented in the quadlet example, as well as runtime parameters in the core library.
 
 **Section sources**
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [docker/quadlet/fumox.env.example](file://docker/quadlet/fumox.env.example)
-- [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [docker/quadlet/fumox.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example)
+- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
+- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
 
 ### Monitoring and SLOs
 - Alert on startup failures that mention schema or migration errors; treat them as unrecoverable without a controlled rollback.
@@ -387,9 +387,9 @@ Recommended restore procedure:
 5. Do not reuse a WAL file against a different database; always pair snapshot files taken together.
 
 **Section sources**
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
+- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
 
 ### Security Review Notes
 - The server stores credentials and secrets in the database; ensure the filesystem mount restricts access appropriately and encrypt the underlying storage if required by policy.
@@ -399,8 +399,8 @@ Recommended restore procedure:
 - Dependabot and CI lint jobs are used in the repository; operators consuming this project should also pin dependencies in their own dependency-update policies.
 
 **Section sources**
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [scripts/tests/image-release.test.py](file://scripts/tests/image-release.test.py)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [scripts/tests/image-release.test.py](https://github.com/viktor45/fumox/blob/main/scripts/tests/image-release.test.py)
 
 ### Compliance Notes Around Third-Party Sources and GeoLite2
 - Proxy sources are external and untrusted: sanitize outputs, validate host/port/IP fields, constrain parsing, redact sensitive credential strings, and avoid returning source-provided secrets verbatim to downstream consumers.
@@ -411,22 +411,22 @@ Recommended restore procedure:
 [No sources needed since this section summarizes policy observations without analyzing specific code]
 
 ### Related Documentation
-- General user and setup guide: [USERGUIDE.md](file://USERGUIDE.md)
-- Repository overview and quick start: [README.md](file://README.md)
+- General user and setup guide: [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- Repository overview and quick start: [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
 - User guide translations and localized materials (when available): linked from the project’s root documentation.
-- Migration repair tool usage and safety constraints: [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
-- Changelog generation and commit conventions: [cliff.toml](file://cliff.toml), [scripts/make-changelog.py](file://scripts/make-changelog.py)
-- Image tagging and promotion rules: [scripts/release-tags.py](file://scripts/release-tags.py), [scripts/image-release.sh](file://scripts/image-release.sh), [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
+- Migration repair tool usage and safety constraints: [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
+- Changelog generation and commit conventions: [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml), [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
+- Image tagging and promotion rules: [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py), [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh), [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
 
 **Section sources**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [cliff.toml](file://cliff.toml)
-- [scripts/make-changelog.py](file://scripts/make-changelog.py)
-- [scripts/release-tags.py](file://scripts/release-tags.py)
-- [scripts/image-release.sh](file://scripts/image-release.sh)
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [crates/fumox-core/examples/repair_migration_checksums.rs](file://crates/fumox-core/examples/repair_migration_checksums.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
+- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
+- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
+- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
 
 ## Conclusion
 Fumox’s maintenance model treats the SQLite schema as immutable migration history, the container index as an attested digest-bound artifact, and operational risk around upgrades, external sources, and geo data as bounded by snapshots, careful rollout, and operator-controlled toggles. Use the version migration safeguards when upgrading, the tagged image digests when deploying or rolling back, and this checklist when planning capacity, monitoring health, preserving backups, and satisfying compliance expectations.

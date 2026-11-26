@@ -2,21 +2,21 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [docker/README.md](file://docker/README.md)
-- [docker/quadlet/fumox.pod](file://docker/quadlet/fumox.pod)
-- [docker/quadlet/fumox-worker.pod](file://docker/quadlet/fumox-worker.pod)
-- [docker/quadlet/fumox-server.container](file://docker/quadlet/fumox-server.container)
-- [docker/quadlet/fumox-probe.container](file://docker/quadlet/fumox-probe.container)
-- [docker/quadlet/fumox-meow.container](file://docker/quadlet/fumox-meow.container)
-- [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
-- [docker/quadlet/fumox-meow.volume](file://docker/quadlet/fumox-meow.volume)
-- [docker/quadlet/fumox.env.example](file://docker/quadlet/fumox.env.example)
-- [docker/quadlet/fumox-admin.env.example](file://docker/quadlet/fumox-admin.env.example)
-- [docker/kube/fumox.kube](file://docker/kube/fumox.kube)
-- [docker/kube/fumox-pod.yaml](file://docker/kube/fumox-pod.yaml)
-- [docker-compose.yml](file://docker-compose.yml)
-- [README.md](file://README.md)
+- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
+- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
+- [docker/quadlet/fumox-worker.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod)
+- [docker/quadlet/fumox-server.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container)
+- [docker/quadlet/fumox-probe.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container)
+- [docker/quadlet/fumox-meow.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container)
+- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
+- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
+- [docker/quadlet/fumox-meow.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume)
+- [docker/quadlet/fumox.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example)
+- [docker/quadlet/fumox-admin.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example)
+- [docker/kube/fumox.kube](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube)
+- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
 </cite>
 
 ## Table of Contents
@@ -54,7 +54,7 @@ The split is intentional. The kernel handles untrusted proxy traffic and its con
 Quadlet does not build images. You prepare container images outside of these units, either by pulling and tagging GHCR images locally or by building from source before starting systemd units.
 
 **Section sources**
-- [docker/README.md:1-40](file://docker/README.md#L1-L40)
+- [docker/README.md:1-40](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L40)
 
 ## Project Structure
 
@@ -92,7 +92,7 @@ flowchart TD
 For comparison, the repository also contains kube-style quadlet units and Compose definitions. The kube variant is useful when YAML is preferred, but the quadlet directories described above are the canonical native systemd integration.
 
 **Section sources**
-- [docker/README.md:1-40](file://docker/README.md#L1-L40)
+- [docker/README.md:1-40](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L40)
 
 ## Pod-based Architecture
 
@@ -164,19 +164,19 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox.pod:12-35](file://docker/quadlet/fumox.pod#L12-L35)
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
-- [docker/quadlet/fumox-server.container:1-54](file://docker/quadlet/fumox-server.container#L1-L54)
-- [docker/quadlet/fumox-probe.container:1-58](file://docker/quadlet/fumox-probe.container#L1-L58)
-- [docker/quadlet/fumox-meow.container:1-50](file://docker/quadlet/fumox-meow.container#L1-L50)
+- [docker/quadlet/fumox.pod:12-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L12-L35)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox-server.container:1-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L1-L54)
+- [docker/quadlet/fumox-probe.container:1-58](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L58)
+- [docker/quadlet/fumox-meow.container:1-50](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L50)
 
 **Section sources**
-- [docker/README.md:70-110](file://docker/README.md#L70-L110)
-- [docker/quadlet/fumox.pod:12-35](file://docker/quadlet/fumox.pod#L12-L35)
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
-- [docker/quadlet/fumox-server.container:21-54](file://docker/quadlet/fumox-server.container#L21-L54)
-- [docker/quadlet/fumox-probe.container:18-58](file://docker/quadlet/fumox-probe.container#L18-L58)
-- [docker/quadlet/fumox-meow.container:17-50](file://docker/quadlet/fumox-meow.container#L17-L50)
+- [docker/README.md:70-110](https://github.com/viktor45/fumox/blob/main/docker/README.md#L70-L110)
+- [docker/quadlet/fumox.pod:12-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L12-L35)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox-server.container:21-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L21-L54)
+- [docker/quadlet/fumox-probe.container:18-58](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L18-L58)
+- [docker/quadlet/fumox-meow.container:17-50](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L17-L50)
 
 ## Shared Volumes and Data Model
 
@@ -219,11 +219,11 @@ erDiagram
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
-- [docker/quadlet/fumox-server.container:40-54](file://docker/quadlet/fumox-server.container#L40-L54)
-- [docker/quadlet/fumox-probe.container:46-58](file://docker/quadlet/fumox-probe.container#L46-L58)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox-server.container:40-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L40-L54)
+- [docker/quadlet/fumox-probe.container:46-58](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L46-L58)
 
 The design keeps data separate from user configuration:
 
@@ -233,13 +233,13 @@ The design keeps data separate from user configuration:
 - Application state and migration artifacts go into `/app/data`.
 
 **Section sources**
-- [docker/README.md:60-90](file://docker/README.md#L60-L90)
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
-- [docker/quadlet/fumox-server.container:40-54](file://docker/quadlet/fumox-server.container#L40-L54)
-- [docker/quadlet/fumox-probe.container:46-58](file://docker/quadlet/fumox-probe.container#L46-L58)
-- [docker/quadlet/fumox-meow.container:46-50](file://docker/quadlet/fumox-meow.container#L46-L50)
+- [docker/README.md:60-90](https://github.com/viktor45/fumox/blob/main/docker/README.md#L60-L90)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox-server.container:40-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L40-L54)
+- [docker/quadlet/fumox-probe.container:46-58](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L46-L58)
+- [docker/quadlet/fumox-meow.container:46-50](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L46-L50)
 
 ## Quadlet Unit Reference
 
@@ -270,7 +270,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox.pod:12-35](file://docker/quadlet/fumox.pod#L12-L35)
+- [docker/quadlet/fumox.pod:12-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L12-L35)
 
 #### Worker Pod: `fumox-worker.pod`
 
@@ -291,11 +291,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
 
 **Section sources**
-- [docker/quadlet/fumox.pod:12-35](file://docker/quadlet/fumox.pod#L12-L35)
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox.pod:12-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L12-L35)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
 
 ### Container Units
 
@@ -337,7 +337,7 @@ classDiagram
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox-server.container:1-101](file://docker/quadlet/fumox-server.container#L1-L101)
+- [docker/quadlet/fumox-server.container:1-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L1-L101)
 
 #### Probe Container: `fumox-probe.container`
 
@@ -374,7 +374,7 @@ classDiagram
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox-probe.container:1-76](file://docker/quadlet/fumox-probe.container#L1-L76)
+- [docker/quadlet/fumox-probe.container:1-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L76)
 
 #### Kernel Container: `fumox-meow.container`
 
@@ -410,12 +410,12 @@ classDiagram
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox-meow.container:1-69](file://docker/quadlet/fumox-meow.container#L1-L69)
+- [docker/quadlet/fumox-meow.container:1-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L69)
 
 **Section sources**
-- [docker/quadlet/fumox-server.container:21-101](file://docker/quadlet/fumox-server.container#L21-L101)
-- [docker/quadlet/fumox-probe.container:1-76](file://docker/quadlet/fumox-probe.container#L1-L76)
-- [docker/quadlet/fumox-meow.container:1-69](file://docker/quadlet/fumox-meow.container#L1-L69)
+- [docker/quadlet/fumox-server.container:21-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L21-L101)
+- [docker/quadlet/fumox-probe.container:1-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L76)
+- [docker/quadlet/fumox-meow.container:1-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L69)
 
 ## Deployment Procedures
 
@@ -435,9 +435,9 @@ Recommended workflow:
 Do not mix mutable image tags with digest pins in the same deployment.
 
 **Section sources**
-- [docker/README.md:20-50](file://docker/README.md#L20-L50)
-- [docker/kube/fumox-pod.yaml:9-19](file://docker/kube/fumox-pod.yaml#L9-L19)
-- [docker/quadlet/fumox-meow.container:1-18](file://docker/quadlet/fumox-meow.container#L1-L18)
+- [docker/README.md:20-50](https://github.com/viktor45/fumox/blob/main/docker/README.md#L20-L50)
+- [docker/kube/fumox-pod.yaml:9-19](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L9-L19)
+- [docker/quadlet/fumox-meow.container:1-18](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L18)
 
 ### Prepare Configuration
 
@@ -451,8 +451,8 @@ If you supply your own GeoLite2 databases:
 You can inspect the real host path for a named volume by running `podman volume mount fumox-geo`.
 
 **Section sources**
-- [docker/README.md:35-40](file://docker/README.md#L35-L40)
-- [docker/README.md:60-90](file://docker/README.md#L60-L90)
+- [docker/README.md:35-40](https://github.com/viktor45/fumox/blob/main/docker/README.md#L35-L40)
+- [docker/README.md:60-90](https://github.com/viktor45/fumox/blob/main/docker/README.md#L60-L90)
 
 ### Install Quadlet Units
 
@@ -475,8 +475,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/README.md:90-120](file://docker/README.md#L90-L120)
-- [docker/kube/fumox.kube:20-33](file://docker/kube/fumox.kube#L20-L33)
+- [docker/README.md:90-120](https://github.com/viktor45/fumox/blob/main/docker/README.md#L90-L120)
+- [docker/kube/fumox.kube:20-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L20-L33)
 
 ### Generate Quadlets from Existing Compose Files
 
@@ -499,11 +499,11 @@ Quadlet can generate units from Compose input. The general steps are:
 Generated units rarely match this repository’s quadlet files exactly because Compose semantics differ from quadlet semantics. Treat generation as a starting point, not the final deployment specification.
 
 **Section sources**
-- [docker-compose.yml:1-40](file://docker-compose.yml#L1-L40)
-- [docker/quadlet/fumox-server.container:21-54](file://docker/quadlet/fumox-server.container#L21-L54)
-- [docker/quadlet/fumox-probe.container:1-20](file://docker/quadlet/fumox-probe.container#L1-L20)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
-- [docker/quadlet/fumox-admin.env.example:1-35](file://docker/quadlet/fumox-admin.env.example#L1-L35)
+- [docker-compose.yml:1-40](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L40)
+- [docker/quadlet/fumox-server.container:21-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L21-L54)
+- [docker/quadlet/fumox-probe.container:1-20](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L20)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox-admin.env.example:1-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example#L1-L35)
 
 ### Load Volumes and Pods
 
@@ -527,10 +527,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/README.md:100-130](file://docker/README.md#L100-L130)
+- [docker/README.md:100-130](https://github.com/viktor45/fumox/blob/main/docker/README.md#L100-L130)
 
 **Section sources**
-- [docker/README.md:90-130](file://docker/README.md#L90-L130)
+- [docker/README.md:90-130](https://github.com/viktor45/fumox/blob/main/docker/README.md#L90-L130)
 
 ## Environment Variables and Secrets
 
@@ -565,11 +565,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox.env.example:1-52](file://docker/quadlet/fumox.env.example#L1-L52)
-- [docker/quadlet/fumox-admin.env.example:1-35](file://docker/quadlet/fumox-admin.env.example#L1-L35)
-- [docker/quadlet/fumox-server.container:34-50](file://docker/quadlet/fumox-server.container#L34-L50)
-- [docker/quadlet/fumox-probe.container:40-46](file://docker/quadlet/fumox-probe.container#L40-L46)
-- [docker/quadlet/fumox-meow.container:42-46](file://docker/quadlet/fumox-meow.container#L42-L46)
+- [docker/quadlet/fumox.env.example:1-52](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example#L1-L52)
+- [docker/quadlet/fumox-admin.env.example:1-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example#L1-L35)
+- [docker/quadlet/fumox-server.container:34-50](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L34-L50)
+- [docker/quadlet/fumox-probe.container:40-46](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L40-L46)
+- [docker/quadlet/fumox-meow.container:42-46](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L42-L46)
 
 ### Required and Optional Variables
 
@@ -586,9 +586,9 @@ flowchart TD
 Generate the two required tokens with random values. Never use placeholder strings in production.
 
 **Section sources**
-- [docker/quadlet/fumox.env.example:10-52](file://docker/quadlet/fumox.env.example#L10-L52)
-- [docker/quadlet/fumox-admin.env.example:10-35](file://docker/quadlet/fumox-admin.env.example#L10-L35)
-- [docker/README.md:40-70](file://docker/README.md#L40-L70)
+- [docker/quadlet/fumox.env.example:10-52](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example#L10-L52)
+- [docker/quadlet/fumox-admin.env.example:10-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example#L10-L35)
+- [docker/README.md:40-70](https://github.com/viktor45/fumox/blob/main/docker/README.md#L40-L70)
 
 ## TLS, Reverse Proxy, and Security
 
@@ -625,9 +625,9 @@ flowchart TD
 [No sources needed since this diagram shows conceptual workflow, not actual code structure]
 
 **Section sources**
-- [docker/README.md:40-90](file://docker/README.md#L40-L90)
-- [README.md:35-80](file://README.md#L35-L80)
-- [docker-compose.yml:80-120](file://docker-compose.yml#L80-L120)
+- [docker/README.md:40-90](https://github.com/viktor45/fumox/blob/main/docker/README.md#L40-L90)
+- [README.md:35-80](https://github.com/viktor45/fumox/blob/main/README.md#L35-L80)
+- [docker-compose.yml:80-120](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L80-L120)
 
 ## Runtime Management and Logs
 
@@ -667,10 +667,10 @@ flowchart TD
 ```
 
 **Section sources**
-- [docker/README.md:90-135](file://docker/README.md#L90-L135)
-- [docker/quadlet/fumox-server.container:66-101](file://docker/quadlet/fumox-server.container#L66-L101)
-- [docker/quadlet/fumox-probe.container:60-76](file://docker/quadlet/fumox-probe.container#L60-L76)
-- [docker/quadlet/fumox-meow.container:52-69](file://docker/quadlet/fumox-meow.container#L52-L69)
+- [docker/README.md:90-135](https://github.com/viktor45/fumox/blob/main/docker/README.md#L90-L135)
+- [docker/quadlet/fumox-server.container:66-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L66-L101)
+- [docker/quadlet/fumox-probe.container:60-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L60-L76)
+- [docker/quadlet/fumox-meow.container:52-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L52-L69)
 
 ## Images, Rolling Updates, and Schema Migrations
 
@@ -699,9 +699,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/README.md:20-50](file://docker/README.md#L20-L50)
-- [docker/kube/fumox-pod.yaml:45-80](file://docker/kube/fumox-pod.yaml#L45-L80)
-- [docker/quadlet/fumox-meow.container:1-18](file://docker/quadlet/fumox-meow.container#L1-L18)
+- [docker/README.md:20-50](https://github.com/viktor45/fumox/blob/main/docker/README.md#L20-L50)
+- [docker/kube/fumox-pod.yaml:45-80](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L45-L80)
+- [docker/quadlet/fumox-meow.container:1-18](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L18)
 
 ### Automatic Schema Migrations
 
@@ -726,8 +726,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/README.md:110-135](file://docker/README.md#L110-L135)
-- [docker/README.md:240-320](file://docker/README.md#L240-L320)
+- [docker/README.md:110-135](https://github.com/viktor45/fumox/blob/main/docker/README.md#L110-L135)
+- [docker/README.md:240-320](https://github.com/viktor45/fumox/blob/main/docker/README.md#L240-L320)
 
 ### Operational Workflow
 
@@ -741,9 +741,9 @@ flowchart TD
 8. If needed, restart only the probe or kernel without touching the server, depending on the change.
 
 **Section sources**
-- [docker/README.md:20-50](file://docker/README.md#L20-L50)
-- [docker/README.md:110-135](file://docker/README.md#L110-L135)
-- [docker/kube/fumox-pod.yaml:80-140](file://docker/kube/fumox-pod.yaml#L80-L140)
+- [docker/README.md:20-50](https://github.com/viktor45/fumox/blob/main/docker/README.md#L20-L50)
+- [docker/README.md:110-135](https://github.com/viktor45/fumox/blob/main/docker/README.md#L110-L135)
+- [docker/kube/fumox-pod.yaml:80-140](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L80-L140)
 
 ## Process Priority and systemd Resource Controls
 
@@ -782,14 +782,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox-server.container:80-101](file://docker/quadlet/fumox-server.container#L80-L101)
-- [docker/quadlet/fumox-probe.container:70-76](file://docker/quadlet/fumox-probe.container#L70-L76)
-- [docker/quadlet/fumox-meow.container:60-69](file://docker/quadlet/fumox-meow.container#L60-L69)
+- [docker/quadlet/fumox-server.container:80-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L80-L101)
+- [docker/quadlet/fumox-probe.container:70-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L70-L76)
+- [docker/quadlet/fumox-meow.container:60-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L60-L69)
 
 **Section sources**
-- [docker/quadlet/fumox-server.container:80-101](file://docker/quadlet/fumox-server.container#L80-L101)
-- [docker/quadlet/fumox-probe.container:70-76](file://docker/quadlet/fumox-probe.container#L70-L76)
-- [docker/quadlet/fumox-meow.container:60-69](file://docker/quadlet/fumox-meow.container#L60-L69)
+- [docker/quadlet/fumox-server.container:80-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L80-L101)
+- [docker/quadlet/fumox-probe.container:70-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L70-L76)
+- [docker/quadlet/fumox-meow.container:60-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L60-L69)
 
 ## Troubleshooting Guide
 
@@ -810,9 +810,9 @@ Volumes created by one UID/GID may not be readable or writable by the container 
 - Prefer `install -m 600` when creating environment files and verify host directory ownership.
 
 **Section sources**
-- [docker/quadlet/fumox-data.volume:8-15](file://docker/quadlet/fumox-data.volume#L8-L15)
-- [docker/quadlet/fumox-meow.volume:10-17](file://docker/quadlet/fumox-meow.volume#L10-L17)
-- [docker/quadlet/fumox-geo.volume:8-14](file://docker/quadlet/fumox-geo.volume#L8-L14)
+- [docker/quadlet/fumox-data.volume:8-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L8-L15)
+- [docker/quadlet/fumox-meow.volume:10-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L10-L17)
+- [docker/quadlet/fumox-geo.volume:8-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L8-L14)
 
 ### Problem: systemd Access Denied
 
@@ -830,7 +830,7 @@ User-managed quadlet units run under the calling user’s systemd manager. Root 
 - Avoid mixing root-owned unit directories with `~/.config/containers/systemd`.
 
 **Section sources**
-- [docker/README.md:90-120](file://docker/README.md#L90-L120)
+- [docker/README.md:90-120](https://github.com/viktor45/fumox/blob/main/docker/README.md#L90-L120)
 
 ### Problem: Volume Mount Failures
 
@@ -845,11 +845,11 @@ User-managed quadlet units run under the calling user’s systemd manager. Root 
 - Verify SELinux contexts or file contexts if your distribution enforces label-based access. The quadlet definitions include the `,z` mount option, indicating expected relabeling behavior, but failures still indicate missing or incorrect context.
 
 **Section sources**
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
-- [docker/quadlet/fumox-server.container:40-54](file://docker/quadlet/fumox-server.container#L40-L54)
-- [docker/quadlet/fumox-probe.container:46-58](file://docker/quadlet/fumox-probe.container#L46-L58)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox-server.container:40-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L40-L54)
+- [docker/quadlet/fumox-probe.container:46-58](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L46-L58)
 
 ### Problem: systemd Cgroup Limits Killed Services
 
@@ -869,9 +869,9 @@ Cgroup memory, CPU, or PID/task limits may be too small for current workloads.
 - Compare against the baseline limits in the three container units before raising them broadly.
 
 **Section sources**
-- [docker/quadlet/fumox-server.container:80-101](file://docker/quadlet/fumox-server.container#L80-L101)
-- [docker/quadlet/fumox-probe.container:70-76](file://docker/quadlet/fumox-probe.container#L70-L76)
-- [docker/quadlet/fumox-meow.container:60-69](file://docker/quadlet/fumox-meow.container#L60-L69)
+- [docker/quadlet/fumox-server.container:80-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L80-L101)
+- [docker/quadlet/fumox-probe.container:70-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L70-L76)
+- [docker/quadlet/fumox-meow.container:60-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L60-L69)
 
 ### Problem: Quadlet Generation Warnings
 
@@ -893,11 +893,11 @@ Cgroup memory, CPU, or PID/task limits may be too small for current workloads.
 - Do not commit unreviewed generated units as the deployment source.
 
 **Section sources**
-- [docker/quadlet/fumox.pod:12-35](file://docker/quadlet/fumox.pod#L12-L35)
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
-- [docker/quadlet/fumox-server.container:21-54](file://docker/quadlet/fumox-server.container#L21-L54)
-- [docker/quadlet/fumox-probe.container:1-20](file://docker/quadlet/fumox-probe.container#L1-L20)
-- [docker/quadlet/fumox-admin.env.example:1-35](file://docker/quadlet/fumox-admin.env.example#L1-L35)
+- [docker/quadlet/fumox.pod:12-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L12-L35)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox-server.container:21-54](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L21-L54)
+- [docker/quadlet/fumox-probe.container:1-20](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L20)
+- [docker/quadlet/fumox-admin.env.example:1-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example#L1-L35)
 
 ### Problem: Admin Panel Redirect Loop Over HTTP
 
@@ -915,8 +915,8 @@ Cgroup memory, CPU, or PID/task limits may be too small for current workloads.
 - Rotate the admin token during quiet periods because rotation invalidates active sessions.
 
 **Section sources**
-- [docker/README.md:60-90](file://docker/README.md#L60-L90)
-- [docker/quadlet/fumox-admin.env.example:15-35](file://docker/quadlet/fumox-admin.env.example#L15-L35)
+- [docker/README.md:60-90](https://github.com/viktor45/fumox/blob/main/docker/README.md#L60-L90)
+- [docker/quadlet/fumox-admin.env.example:15-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example#L15-L35)
 
 ## Conclusion
 

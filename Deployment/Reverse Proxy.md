@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document **
-- [README.md](file://README.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/README.md](file://docker/README.md)
-- [docker/nginx/Dockerfile](file://docker/nginx/Dockerfile)
-- [docker/nginx/nginx.conf](file://docker/nginx/nginx.conf)
-- [docker/nginx/templates/default.conf.template](file://docker/nginx/templates/default.conf.template)
-- [docker/nginx/resolver-compose.conf](file://docker/nginx/resolver-compose.conf)
-- [docker/nginx/resolver-podman.conf](file://docker/nginx/resolver-podman.conf)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
+- [docker/nginx/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile)
+- [docker/nginx/nginx.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf)
+- [docker/nginx/templates/default.conf.template](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template)
+- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
+- [docker/nginx/resolver-podman.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf)
 </cite>
 
 ## Table of Contents
@@ -38,8 +38,8 @@ By default, the public subscription ports are reachable from the container host 
 This document explains how the Nginx container option works, when you should choose it versus integrating Fumox into your own gateway, and what headers, timeouts, DNS resolution, rate limiting, authentication, and security settings must be configured regardless of deployment.
 
 **Section sources**
-- [README.md:1-40](file://README.md#L1-L40)
-- [docker-compose.yml:69-103](file://docker-compose.yml#L69-L103)
+- [README.md:1-40](https://github.com/viktor45/fumox/blob/main/README.md#L1-L40)
+- [docker-compose.yml:69-103](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L69-L103)
 
 ## Project Structure
 The reverse proxy material lives under `docker/nginx`. Its key files form three layers:
@@ -67,14 +67,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [docker/nginx/Dockerfile:35-74](file://docker/nginx/Dockerfile#L35-L74)
-- [docker/nginx/nginx.conf:43-106](file://docker/nginx/nginx.conf#L43-L106)
-- [docker/nginx/templates/default.conf.template:24-147](file://docker/nginx/templates/default.conf.template#L24-L147)
+- [docker/nginx/Dockerfile:35-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L35-L74)
+- [docker/nginx/nginx.conf:43-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L43-L106)
+- [docker/nginx/templates/default.conf.template:24-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L24-L147)
 
 **Section sources**
-- [docker/nginx/Dockerfile:1-74](file://docker/nginx/Dockerfile#L1-L74)
-- [docker/nginx/nginx.conf:1-106](file://docker/nginx/nginx.conf#L1-L106)
-- [docker/nginx/templates/default.conf.template:1-23](file://docker/nginx/templates/default.conf.template#L1-L23)
+- [docker/nginx/Dockerfile:1-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L1-L74)
+- [docker/nginx/nginx.conf:1-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L1-L106)
+- [docker/nginx/templates/default.conf.template:1-23](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L1-L23)
 
 ## When to Use Each Option
 
@@ -94,9 +94,9 @@ graph TB
 In every case, the integration contract is the same: expose HTTP or HTTPS at your gateway, route `/sub`, `/src`, `/export`, `/healthz`, and `/admin` to Fumox, forward trusted client identity, enable Host validation on Fumox, and honor its streaming endpoints and body-size requirements.
 
 **Section sources**
-- [docker/README.md:1-21](file://docker/README.md#L1-L21)
-- [docker/README.md:152-170](file://docker/README.md#L152-L170)
-- [docker-compose.yml:69-103](file://docker-compose.yml#L69-L103)
+- [docker/README.md:1-21](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L21)
+- [docker/README.md:152-170](https://github.com/viktor45/fumox/blob/main/docker/README.md#L152-L170)
+- [docker-compose.yml:69-103](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L69-L103)
 
 ## Nginx Container Architecture
 
@@ -146,11 +146,11 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [docker/nginx/templates/default.conf.template:41-147](file://docker/nginx/templates/default.conf.template#L41-L147)
+- [docker/nginx/templates/default.conf.template:41-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L41-L147)
 
 **Section sources**
-- [docker/nginx/Dockerfile:64-74](file://docker/nginx/Dockerfile#L64-L74)
-- [docker/nginx/templates/default.conf.template:1-23](file://docker/nginx/templates/default.conf.template#L1-L23)
+- [docker/nginx/Dockerfile:64-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L64-L74)
+- [docker/nginx/templates/default.conf.template:1-23](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L1-L23)
 
 ## Default Nginx Configuration
 
@@ -179,10 +179,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/nginx/nginx.conf:16-106](file://docker/nginx/nginx.conf#L16-L106)
+- [docker/nginx/nginx.conf:16-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L16-L106)
 
 **Section sources**
-- [docker/nginx/nginx.conf:1-106](file://docker/nginx/nginx.conf#L1-L106)
+- [docker/nginx/nginx.conf:1-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L1-L106)
 
 ### Path routing table
 The template defines the effective path routes:
@@ -209,10 +209,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/nginx/templates/default.conf.template:41-147](file://docker/nginx/templates/default.conf.template#L41-L147)
+- [docker/nginx/templates/default.conf.template:41-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L41-L147)
 
 **Section sources**
-- [docker/nginx/templates/default.conf.template:41-147](file://docker/nginx/templates/default.conf.template#L41-L147)
+- [docker/nginx/templates/default.conf.template:41-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L41-L147)
 
 ## Resolver and DNS Behavior
 
@@ -250,14 +250,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/nginx/Dockerfile:48-63](file://docker/nginx/Dockerfile#L48-L63)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
+- [docker/nginx/Dockerfile:48-63](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L48-L63)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
 
 **Section sources**
-- [docker/nginx/Dockerfile:48-63](file://docker/nginx/Dockerfile#L48-L63)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
+- [docker/nginx/Dockerfile:48-63](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L48-L63)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
 
 ## TLS and Certificate Termination
 
@@ -283,12 +283,12 @@ When terminating TLS at a cloud provider or external load balancer:
 - Forward the original `Host` value only if the gateway validates the Host before reaching Fumox.
 - Forward the original client IP using a trusted proxy header, typically `X-Forwarded-For`, depending on whether the gateway inserts its own hop.
 - On Fumox, enable trust for the load balancer's CIDR or service subnet, set the matching trusted proxy header, and add the canonical public hostname to both allowed-hosts lists.
-- Disable `Strict-Transport-Security` in the application if the load balancer already sends it; otherwise you risk duplicate headers. Do not disable it merely because the frontend still talks plain HTTP to Fumox behind a trusted proxy — instead configure proper TLS termination and forwarded-scheme handling.
+- Disable `Strict-Transport-Security` in the application if the load balancer already sends it; otherwise you risk duplicate headers. Do not disable it merely because the frontend still talks plain HTTP to Fumox behind a trusted proxy; instead, configure proper TLS termination and forwarded-scheme handling.
 
 **Section sources**
-- [docker/nginx/Dockerfile:8-33](file://docker/nginx/Dockerfile#L8-L33)
-- [docker/nginx/templates/default.conf.template:63-88](file://docker/nginx/templates/default.conf.template#L63-L88)
-- [README.md:40-76](file://README.md#L40-L76)
+- [docker/nginx/Dockerfile:8-33](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L8-L33)
+- [docker/nginx/templates/default.conf.template:63-88](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L63-L88)
+- [README.md:40-76](https://github.com/viktor45/fumox/blob/main/README.md#L40-L76)
 
 ## General Reverse Proxy Integration Patterns
 
@@ -337,8 +337,8 @@ The exact syntax varies, but the logical rules are:
 - Cloud managed load balancer: forward `X-Forwarded-For`, `X-Forwarded-Proto`, and `Host` from trusted frontend pools, and enforce TLS at the edge.
 
 **Section sources**
-- [docker/nginx/templates/default.conf.template:89-147](file://docker/nginx/templates/default.conf.template#L89-L147)
-- [docker/nginx/nginx.conf:67-106](file://docker/nginx/nginx.conf#L67-L106)
+- [docker/nginx/templates/default.conf.template:89-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L89-L147)
+- [docker/nginx/nginx.conf:67-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L67-L106)
 
 ## Client IP Preservation and Security Headers
 
@@ -384,15 +384,15 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [README.md:40-76](file://README.md#L40-L76)
-- [docker-compose.yml:93-121](file://docker-compose.yml#L93-L121)
-- [docker/nginx/templates/default.conf.template:10-23](file://docker/nginx/templates/default.conf.template#L10-L23)
+- [README.md:40-76](https://github.com/viktor45/fumox/blob/main/README.md#L40-L76)
+- [docker-compose.yml:93-121](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L93-L121)
+- [docker/nginx/templates/default.conf.template:10-23](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L10-L23)
 
 **Section sources**
-- [README.md:40-76](file://README.md#L40-L76)
-- [docker-compose.yml:93-121](file://docker-compose.yml#L93-L121)
-- [docker/nginx/nginx.conf:16-35](file://docker/nginx/nginx.conf#L16-L35)
-- [docker/nginx/templates/default.conf.template:63-147](file://docker/nginx/templates/default.conf.template#L63-L147)
+- [README.md:40-76](https://github.com/viktor45/fumox/blob/main/README.md#L40-L76)
+- [docker-compose.yml:93-121](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L93-L121)
+- [docker/nginx/nginx.conf:16-35](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L16-L35)
+- [docker/nginx/templates/default.conf.template:63-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L63-L147)
 
 ## Performance, Timeouts, and Buffering
 
@@ -431,12 +431,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/nginx/nginx.conf:55-74](file://docker/nginx/nginx.conf#L55-L74)
-- [docker/nginx/templates/default.conf.template:100-147](file://docker/nginx/templates/default.conf.template#L100-L147)
+- [docker/nginx/nginx.conf:55-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L55-L74)
+- [docker/nginx/templates/default.conf.template:100-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L100-L147)
 
 **Section sources**
-- [docker/nginx/nginx.conf:48-106](file://docker/nginx/nginx.conf#L48-L106)
-- [docker/nginx/templates/default.conf.template:100-147](file://docker/nginx/templates/default.conf.template#L100-L147)
+- [docker/nginx/nginx.conf:48-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L48-L106)
+- [docker/nginx/templates/default.conf.template:100-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L100-L147)
 
 ## Validation Procedures
 
@@ -487,9 +487,9 @@ If rate limiting is enabled:
 - If using Kubernetes Ingress, verify that annotations for `X-Forwarded-For`, `X-Forwarded-Proto`, and `Host` are correctly applied to the backend service.
 
 **Section sources**
-- [docker/nginx/templates/default.conf.template:63-147](file://docker/nginx/templates/default.conf.template#L63-L147)
-- [docker/nginx/nginx.conf:48-106](file://docker/nginx/nginx.conf#L48-L106)
-- [README.md:11-39](file://README.md#L11-L39)
+- [docker/nginx/templates/default.conf.template:63-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L63-L147)
+- [docker/nginx/nginx.conf:48-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L48-L106)
+- [README.md:11-39](https://github.com/viktor45/fumox/blob/main/README.md#L11-L39)
 
 ## Troubleshooting Guide
 
@@ -513,10 +513,10 @@ If rate limiting is enabled:
 5. Ensure health/readiness probes indicate the service is running before routing traffic.
 
 **Section sources**
-- [docker-compose.yml:69-103](file://docker-compose.yml#L69-L103)
-- [docker/nginx/Dockerfile:64-74](file://docker/nginx/Dockerfile#L64-L74)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
+- [docker-compose.yml:69-103](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L69-L103)
+- [docker/nginx/Dockerfile:64-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L64-L74)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
 
 ### DNS resolution failures
 **Symptoms:**
@@ -539,9 +539,9 @@ If rate limiting is enabled:
 4. Avoid adding a second conflicting resolver.
 
 **Section sources**
-- [docker/nginx/Dockerfile:48-63](file://docker/nginx/Dockerfile#L48-L63)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
+- [docker/nginx/Dockerfile:48-63](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L48-L63)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
 
 ### 502 Bad Gateway
 **Symptoms:**
@@ -563,9 +563,9 @@ If rate limiting is enabled:
 5. Reload Nginx only after confirming certificates and TLS configuration.
 
 **Section sources**
-- [docker/nginx/nginx.conf:67-74](file://docker/nginx/nginx.conf#L67-L74)
-- [docker/nginx/templates/default.conf.template:100-147](file://docker/nginx/templates/default.conf.template#L100-L147)
-- [README.md:40-76](file://README.md#L40-L76)
+- [docker/nginx/nginx.conf:67-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L67-L74)
+- [docker/nginx/templates/default.conf.template:100-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L100-L147)
+- [README.md:40-76](https://github.com/viktor45/fumox/blob/main/README.md#L40-L76)
 
 ### Certificate chain issues
 **Symptoms:**
@@ -588,8 +588,8 @@ If rate limiting is enabled:
 5. Confirm there is no second HSTS header from a prior load balancer.
 
 **Section sources**
-- [docker/nginx/Dockerfile:8-33](file://docker/nginx/Dockerfile#L8-L33)
-- [docker/nginx/templates/default.conf.template:63-88](file://docker/nginx/templates/default.conf.template#L63-L88)
+- [docker/nginx/Dockerfile:8-33](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L8-L33)
+- [docker/nginx/templates/default.conf.template:63-88](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L63-L88)
 
 ### Excessive buffering delays subscription responses
 **Symptoms:**
@@ -610,7 +610,7 @@ If rate limiting is enabled:
 5. Monitor Nginx and Fumox logs for delayed responses and stalled streams.
 
 **Section sources**
-- [docker/nginx/templates/default.conf.template:89-147](file://docker/nginx/templates/default.conf.template#L89-L147)
+- [docker/nginx/templates/default.conf.template:89-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L89-L147)
 
 ### Rate limiting appears collapsed
 **Symptoms:**
@@ -630,8 +630,8 @@ If rate limiting is enabled:
 4. Repeat tests from multiple client subnets to confirm separate budgets.
 
 **Section sources**
-- [README.md:40-76](file://README.md#L40-L76)
-- [docker-compose.yml:93-121](file://docker-compose.yml#L93-L121)
+- [README.md:40-76](https://github.com/viktor45/fumox/blob/main/README.md#L40-L76)
+- [docker-compose.yml:93-121](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L93-L121)
 
 ## Conclusion
 The Nginx container is a convenient, pre-tuned TLS front for Fumox, particularly in Compose or Podman/Kubernetes deployments where you want a single image to handle HTTPS, ACME challenges, redirects, header forwarding, and path-specific timeouts. It solves a common operational problem without requiring you to write Nginx or gateway code yourself.

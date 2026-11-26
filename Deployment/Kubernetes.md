@@ -2,10 +2,10 @@
 
 <cite>
 **Referenced Files in This Document**
-- [fumox.kube](file://docker/kube/fumox.kube)
-- [fumox-pod.yaml](file://docker/kube/fumox-pod.yaml)
-- [README.md](file://README.md)
-- [docker README](file://docker/README.md)
+- [fumox.kube](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube)
+- [fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [docker README](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 </cite>
 
 ## Table of Contents
@@ -31,9 +31,9 @@ This document explains how Fumox is deployed on Kubernetes using the included ma
 The repository includes a Podman-specific `.kube` unit plus a YAML manifest; Kubernetes users can treat those manifests as reference material for equivalent resources.
 
 **Section sources**
-- [fumox.kube:1-33](file://docker/kube/fumox.kube#L1-L33)
-- [README.md:1-30](file://README.md#L1-L30)
-- [docker README:1-28](file://docker/README.md#L1-L28)
+- [fumox.kube:1-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L1-L33)
+- [README.md:1-30](https://github.com/viktor45/fumox/blob/main/README.md#L1-L30)
+- [docker README:1-28](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L28)
 
 ## Project Structure
 The deployment assets relevant to Kubernetes-style workloads are located under `docker/kube`:
@@ -65,22 +65,22 @@ graph TB
 | `README.md` | General project overview, quick start, configuration defaults, geo enrichment behavior, and reverse proxy/security notes used throughout the stack. |
 
 **Diagram sources**
-- [fumox.kube:1-33](file://docker/kube/fumox.kube#L1-L33)
-- [fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
-- [docker README:1-28](file://docker/README.md#L1-L28)
+- [fumox.kube:1-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L1-L33)
+- [fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
+- [docker README:1-28](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L28)
 
 **Section sources**
-- [fumox.kube:1-33](file://docker/kube/fumox.kube#L1-L33)
-- [fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
-- [README.md:1-40](file://README.md#L1-L40)
-- [docker README:1-40](file://docker/README.md#L1-L40)
+- [fumox.kube:1-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L1-L33)
+- [fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
+- [README.md:1-40](https://github.com/viktor45/fumox/blob/main/README.md#L1-L40)
+- [docker README:1-40](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L40)
 
 ## Core Components
 ### Manifest-Level View
 `fumox-pod.yaml` defines two Kubernetes-shaped Pod objects:
 
-1. `fumox` — contains the subscription/admin server with its read/write storage, Geo database directory, and loopback-admin port.
-2. `fumox-worker` — contains the probe process and the optional meow-rs kernel sharing a network namespace across the two containers inside that Worker Pod.
+1. `fumox`: contains the subscription/admin server with its read/write storage, Geo database directory, and loopback-admin port.
+2. `fumox-worker`: contains the probe process and the optional meow-rs kernel sharing a network namespace across the two containers inside that Worker Pod.
 
 ```mermaid
 flowchart TD
@@ -96,8 +96,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fumox-pod.yaml:41-133](file://docker/kube/fumox-pod.yaml#L41-L133)
-- [fumox-pod.yaml:134-260](file://docker/kube/fumox-pod.yaml#L134-L260)
+- [fumox-pod.yaml:41-133](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L133)
+- [fumox-pod.yaml:134-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L260)
 
 ### Multi-Container Pod Design
 The manifests intentionally split responsibilities:
@@ -109,8 +109,8 @@ The manifests intentionally split responsibilities:
 There is no direct network path from the server to the kernel. All state coordination between server and probe goes through the shared SQLite volume; all probe-to-kernel communication goes through the shared meow configuration volume and local loopback.
 
 **Section sources**
-- [fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
-- [docker README:49-100](file://docker/README.md#L49-L100)
+- [fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
+- [docker README:49-100](https://github.com/viktor45/fumox/blob/main/docker/README.md#L49-L100)
 
 ## Architecture Overview
 The intended runtime is Podman’s kube-compatible mode rather than a general-purpose Kubernetes control plane. Nevertheless, the manifests use standard Kubernetes kinds, making them useful as a blueprint for equivalent deployments.
@@ -136,15 +136,15 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [fumox.kube:8-33](file://docker/kube/fumox.kube#L8-L33)
-- [fumox-pod.yaml:41-60](file://docker/kube/fumox-pod.yaml#L41-L60)
-- [fumox-pod.yaml:134-168](file://docker/kube/fumox-pod.yaml#L134-L168)
+- [fumox.kube:8-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L8-L33)
+- [fumox-pod.yaml:41-60](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L60)
+- [fumox-pod.yaml:134-168](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L168)
 
 Because SQLite is the backend, the manifests do not support concurrent writers safely. Only one active Fumox server should write the database. This affects replica count, migration strategy, and load distribution.
 
 **Section sources**
-- [fumox.kube:8-33](file://docker/kube/fumox.kube#L8-L33)
-- [fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
+- [fumox.kube:8-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L8-L33)
+- [fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
 
 ## Detailed Component Analysis
 ### Server Container
@@ -172,11 +172,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fumox-pod.yaml:53-124](file://docker/kube/fumox-pod.yaml#L53-L124)
+- [fumox-pod.yaml:53-124](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L53-L124)
 
 **Section sources**
-- [fumox-pod.yaml:41-133](file://docker/kube/fumox-pod.yaml#L41-L133)
-- [README.md:31-108](file://README.md#L31-L108)
+- [fumox-pod.yaml:41-133](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L133)
+- [README.md:31-108](https://github.com/viktor45/fumox/blob/main/README.md#L31-L108)
 
 ### Worker Pod: Probe Container
 - **Command**: Runs `fumox-probe` through the container entrypoint rather than replacing it.
@@ -193,7 +193,7 @@ flowchart TD
 - **Security context**: Same non-root posture as the server but running as user `999`, group `999`.
 
 **Section sources**
-- [fumox-pod.yaml:134-199](file://docker/kube/fumox-pod.yaml#L134-L199)
+- [fumox-pod.yaml:134-199](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L199)
 
 ### Optional meow-rs Kernel Sidecar
 The manifest includes a third container, `meow`, sharing the worker pod’s network namespace:
@@ -236,12 +236,12 @@ classDiagram
 ```
 
 **Diagram sources**
-- [fumox-pod.yaml:53-124](file://docker/kube/fumox-pod.yaml#L53-L124)
-- [fumox-pod.yaml:134-199](file://docker/kube/fumox-pod.yaml#L134-L199)
-- [fumox-pod.yaml:201-260](file://docker/kube/fumox-pod.yaml#L201-L260)
+- [fumox-pod.yaml:53-124](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L53-L124)
+- [fumox-pod.yaml:134-199](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L199)
+- [fumox-pod.yaml:201-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L201-L260)
 
 **Section sources**
-- [fumox-pod.yaml:201-260](file://docker/kube/fumox-pod.yaml#L201-L260)
+- [fumox-pod.yaml:201-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L201-L260)
 
 ### Namespaces, Secrets, and Storage
 #### Namespace
@@ -275,8 +275,8 @@ Although the Kubernetes-shaped manifest uses PersistentVolumeClaims, several com
 For pure Kubernetes without custom Podman compatibility layers, operators should replace or translate the Pod and related volume assumptions with actual PersistentVolumeClaim definitions and their supporting PersistentVolumes or Dynamic Provisioner claims.
 
 **Section sources**
-- [fumox-pod.yaml:41-199](file://docker/kube/fumox-pod.yaml#L41-L199)
-- [docker README:61-120](file://docker/README.md#L61-L120)
+- [fumox-pod.yaml:41-199](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L199)
+- [docker README:61-120](https://github.com/viktor45/fumox/blob/main/docker/README.md#L61-L120)
 
 ## Dependency Analysis
 ### Component Dependencies
@@ -293,9 +293,9 @@ graph LR
 ```
 
 **Diagram sources**
-- [fumox-pod.yaml:53-124](file://docker/kube/fumox-pod.yaml#L53-L124)
-- [fumox-pod.yaml:134-260](file://docker/kube/fumox-pod.yaml#L134-L260)
-- [README.md:41-93](file://README.md#L41-L93)
+- [fumox-pod.yaml:53-124](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L53-L124)
+- [fumox-pod.yaml:134-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L260)
+- [README.md:41-93](https://github.com/viktor45/fumox/blob/main/README.md#L41-L93)
 
 ### Manifest Dependencies
 | Resource | Depends On | Reason |
@@ -311,8 +311,8 @@ graph LR
 | `Pod: fumox-worker` | `hostPath:/opt/fumox/config` | Read-only view of app configuration. |
 
 **Section sources**
-- [fumox-pod.yaml:53-124](file://docker/kube/fumox-pod.yaml#L53-L124)
-- [fumox-pod.yaml:134-260](file://docker/kube/fumox-pod.yaml#L134-L260)
+- [fumox-pod.yaml:53-124](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L53-L124)
+- [fumox-pod.yaml:134-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L260)
 
 ## Performance Considerations
 ### Resource Budget
@@ -352,8 +352,8 @@ Horizontal scaling should therefore be limited to client request multiplexing be
 - Place PVCs on storage classes optimized for small, frequent writes since SQLite prefers low-latency block storage.
 
 **Section sources**
-- [fumox-pod.yaml:53-124](file://docker/kube/fumox-pod.yaml#L53-L124)
-- [fumox-pod.yaml:134-260](file://docker/kube/fumox-pod.yaml#L134-L260)
+- [fumox-pod.yaml:53-124](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L53-L124)
+- [fumox-pod.yaml:134-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L134-L260)
 
 ## Troubleshooting Guide
 ### Pending or Bound PVCs
@@ -429,9 +429,9 @@ Horizontal scaling should therefore be limited to client request multiplexing be
 - Rotate admin tokens cautiously because changes invalidate active sessions.
 
 **Section sources**
-- [README.md:77-108](file://README.md#L77-L108)
-- [docker README:101-159](file://docker/README.md#L101-L159)
-- [fumox-pod.yaml:53-89](file://docker/kube/fumox-pod.yaml#L53-L89)
+- [README.md:77-108](https://github.com/viktor45/fumox/blob/main/README.md#L77-L108)
+- [docker README:101-159](https://github.com/viktor45/fumox/blob/main/docker/README.md#L101-L159)
+- [fumox-pod.yaml:53-89](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L53-L89)
 
 ## Apply Workflow
 ### 1. Prepare Infrastructure
@@ -578,12 +578,12 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [fumox-pod.yaml:41-124](file://docker/kube/fumox-pod.yaml#L41-L124)
+- [fumox-pod.yaml:41-124](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L124)
 
 **Section sources**
-- [docker README:29-159](file://docker/README.md#L29-L159)
-- [fumox-pod.yaml:41-260](file://docker/kube/fumox-pod.yaml#L41-L260)
-- [README.md:41-108](file://README.md#L41-L108)
+- [docker README:29-159](https://github.com/viktor45/fumox/blob/main/docker/README.md#L29-L159)
+- [fumox-pod.yaml:41-260](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L260)
+- [README.md:41-108](https://github.com/viktor45/fumox/blob/main/README.md#L41-L108)
 
 ## Conclusion
 The provided Kubernetes-shaped manifests describe a security-conscious Fumox deployment that separates the public-facing server from the probe and optional proxy kernel. They rely on shared volumes and a SQLite backend, which imposes strong operational constraints: keep the server to a single active writer, manage storage explicitly, isolate secrets carefully, and expose the application through a proper Kubernetes Service and Ingress rather than raw host ports.

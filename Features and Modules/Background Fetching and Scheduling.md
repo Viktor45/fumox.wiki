@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [sources.rs](file://crates/fumox-core/src/repo/sources.rs)
-- [fetch_log.rs](file://crates/fumox-core/src/repo/fetch_log.rs)
-- [retention.rs](file://crates/fumox-core/src/repo/retention.rs)
+- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
+- [fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
+- [retention.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs)
 </cite>
 
 ## Table of Contents
@@ -90,9 +90,9 @@ graph TB
 ```
 
 **Diagram sources**
-- [scheduler.rs:1-200](file://crates/fumox-server/src/scheduler.rs#L1-L200)
-- [ingest.rs:90-200](file://crates/fumox-server/src/ingest.rs#L90-L200)
-- [fetcher.rs:1-120](file://crates/fumox-server/src/fetcher.rs#L1-L120)
+- [scheduler.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L200)
+- [ingest.rs:90-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L90-L200)
+- [fetcher.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L120)
 
 ## Background Scheduling Lifecycle
 
@@ -132,7 +132,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [scheduler.rs:130-300](file://crates/fumox-server/src/scheduler.rs#L130-L300)
+- [scheduler.rs:130-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L130-L300)
 
 Key scheduling decisions:
 
@@ -160,8 +160,8 @@ The admin panel sends a source identifier to the scheduler over a bounded channe
 This distinction matters for operators: “queued” means a concurrency permit is unavailable; “started” means the fetch has actually begun; “failed” covers network, server, client, parse, storage, timeout, and panic cases.
 
 **Section sources**
-- [scheduler.rs:1-200](file://crates/fumox-server/src/scheduler.rs#L1-L200)
-- [scheduler.rs:591-1018](file://crates/fumox-server/src/scheduler.rs#L591-L1018)
+- [scheduler.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L200)
+- [scheduler.rs:591-1018](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L591-L1018)
 
 ## Fetcher and HTTP Execution
 
@@ -204,8 +204,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:80-240](file://crates/fumox-server/src/fetcher.rs#L80-L240)
-- [fetcher.rs:260-589](file://crates/fumox-server/src/fetcher.rs#L260-L589)
+- [fetcher.rs:80-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L80-L240)
+- [fetcher.rs:260-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L260-L589)
 
 Important execution characteristics:
 
@@ -229,9 +229,9 @@ SSRF rejection has two forms:
 Both rejected paths report an HTTP-style client error in fetch logs with status 403 and a reason explaining why the address was refused, rather than leaving the operator guessing about an upstream status.
 
 **Section sources**
-- [fetcher.rs:1-240](file://crates/fumox-server/src/fetcher.rs#L1-L240)
-- [fetcher.rs:240-589](file://crates/fumox-server/src/fetcher.rs#L240-L589)
-- [config.rs:1100-1240](file://crates/fumox-core/src/config.rs#L1100-L1240)
+- [fetcher.rs:1-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L240)
+- [fetcher.rs:240-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L240-L589)
+- [config.rs:1100-1240](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1100-L1240)
 
 ## Result Ingestion, Journaling, and Backoff
 
@@ -279,8 +279,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [ingest.rs:90-200](file://crates/fumox-server/src/ingest.rs#L90-L200)
-- [scheduler.rs:860-1018](file://crates/fumox-server/src/scheduler.rs#L860-L1018)
+- [ingest.rs:90-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L90-L200)
+- [scheduler.rs:860-1018](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L860-L1018)
 
 ### Failure Classification and Recoverability
 
@@ -321,10 +321,10 @@ The scheduler’s backoff uses exponential growth starting at 60 seconds, doubli
 If there are no recorded failures, only ordinary TTL matters. If there is no journal history, only TTL matters.
 
 **Section sources**
-- [ingest.rs:90-300](file://crates/fumox-server/src/ingest.rs#L90-L300)
-- [ingest.rs:340-360](file://crates/fumox-server/src/ingest.rs#L340-L360)
-- [scheduler.rs:60-180](file://crates/fumox-server/src/scheduler.rs#L60-L180)
-- [scheduler.rs:420-600](file://crates/fumox-server/src/scheduler.rs#L420-L600)
+- [ingest.rs:90-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L90-L300)
+- [ingest.rs:340-360](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L340-L360)
+- [scheduler.rs:60-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L60-L180)
+- [scheduler.rs:420-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L420-L600)
 
 ## Configuration Reference
 
@@ -392,9 +392,9 @@ The shared retention sweep runs in this order:
 4. On the server side, additionally purge removed-proxy rows past their removal TTL.
 
 **Section sources**
-- [config.rs:1100-1300](file://crates/fumox-core/src/config.rs#L1100-L1300)
-- [config.rs:201-582](file://crates/fumox-core/src/config.rs#L201-L582)
-- [retention.rs:1-120](file://crates/fumox-core/src/repo/retention.rs#L1-L120)
+- [config.rs:1100-1300](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1100-L1300)
+- [config.rs:201-582](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L201-L582)
+- [retention.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L1-L120)
 
 ## Data Models and Persistence
 
@@ -443,10 +443,10 @@ Changes to fetch-relevant fields invalidate the freshness stamp, so the next ref
 | `error` | First retention failure encountered. |
 
 **Section sources**
-- [models.rs:530-700](file://crates/fumox-core/src/models.rs#L530-L700)
-- [fetch_log.rs:1-120](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
-- [sources.rs:201-360](file://crates/fumox-core/src/repo/sources.rs#L201-L360)
-- [retention.rs:1-120](file://crates/fumox-core/src/repo/retention.rs#L1-L120)
+- [models.rs:530-700](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L530-L700)
+- [fetch_log.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
+- [sources.rs:201-360](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L201-L360)
+- [retention.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L1-L120)
 
 ## UI Badges and Admin Navigation
 
@@ -475,9 +475,9 @@ The fetch log supports filtering by:
 - Keyset-based pagination.
 
 **Section sources**
-- [scheduler.rs:1018-1200](file://crates/fumox-server/src/scheduler.rs#L1018-L1200)
-- [fetch_log.rs:120-320](file://crates/fumox-core/src/repo/fetch_log.rs#L120-L320)
-- [sources.rs:360-500](file://crates/fumox-core/src/repo/sources.rs#L360-L500)
+- [scheduler.rs:1018-1200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1018-L1200)
+- [fetch_log.rs:120-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L120-L320)
+- [sources.rs:360-500](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L360-L500)
 
 ## Performance Characteristics
 
@@ -512,9 +512,9 @@ The scheduler itself drains every spawned ingestion task, which prevents runaway
 | Fetch log grows without bound | Reduce `fetch_log_days` or increase retention frequency. |
 
 **Section sources**
-- [scheduler.rs:591-1018](file://crates/fumox-server/src/scheduler.rs#L591-L1018)
-- [fetch_log.rs:480-500](file://crates/fumox-core/src/repo/fetch_log.rs#L480-L500)
-- [fetcher.rs:60-120](file://crates/fumox-server/src/fetcher.rs#L60-L120)
+- [scheduler.rs:591-1018](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L591-L1018)
+- [fetch_log.rs:480-500](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L480-L500)
+- [fetcher.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L60-L120)
 
 ## Troubleshooting Guide
 
@@ -643,10 +643,10 @@ The scheduler itself drains every spawned ingestion task, which prevents runaway
 - Investigate SQLite permissions and disk space when rotation fails.
 
 **Section sources**
-- [fetcher.rs:200-589](file://crates/fumox-server/src/fetcher.rs#L200-L589)
-- [scheduler.rs:300-600](file://crates/fumox-server/src/scheduler.rs#L300-L600)
-- [retention.rs:120-220](file://crates/fumox-core/src/repo/retention.rs#L120-L220)
-- [ingest.rs:200-360](file://crates/fumox-server/src/ingest.rs#L200-L360)
+- [fetcher.rs:200-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L200-L589)
+- [scheduler.rs:300-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L300-L600)
+- [retention.rs:120-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs#L120-L220)
+- [ingest.rs:200-360](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L200-L360)
 
 ## Conclusion
 

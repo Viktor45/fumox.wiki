@@ -2,16 +2,16 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [crates/fumox-core/src/bootstrap.rs](file://crates/fumox-core/src/bootstrap.rs)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/src/sqlite_guard.rs](file://crates/fumox-core/src/sqlite_guard.rs)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
-- [crates/fumox-server/src/scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
-- [crates/fumox-server/src/admin/mod.rs](file://crates/fumox-server/src/admin/mod.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [crates/fumox-core/src/bootstrap.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/src/sqlite_guard.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
+- [crates/fumox-server/src/admin/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
 </cite>
 
 ## Table of Contents
@@ -29,7 +29,7 @@
 
 ## Introduction
 
-Fumox is built around two long-lived Rust processes that share only one durable boundary: an SQLite database in WAL mode. Neither process calls the other over HTTP or any IPC channel at runtime. This separation keeps the request path small and resilient while allowing probe logic — health checks, sampling, TLS/TCP probing, tunnel verification, quarantine scheduling, and backfill coordination — to run independently, with its own pool sizing, concurrency budget, restart-safe state, and backoff policy.
+Fumox is built around two long-lived Rust processes that share only one durable boundary: an SQLite database in WAL mode. Neither process calls the other over HTTP or any IPC channel at runtime. This separation keeps the request path small and resilient while allowing probe logic, including health checks, sampling, TLS/TCP probing, tunnel verification, quarantine scheduling, and backfill coordination, to run independently, with its own pool sizing, concurrency budget, restart-safe state, and backoff policy.
 
 The server owns the user-visible surface: `/sub`, `/src`, export endpoints, liveness checks, ingestion scheduling for upstream sources, and the SSR-based admin panel. The probe owns dynamic proxy lifecycle state: which proxies are alive, unknown, dead, quarantined, speed-traced, or waiting for T2 validation. Every state transition written by either process is visible to the other after it commits; there is no separate cache layer between them.
 
@@ -55,9 +55,9 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:1-120](file://crates/fumox-server/src/main.rs#L1-L120)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-core/src/db.rs:1-30](file://crates/fumox-core/src/db.rs#L1-L30)
+- [crates/fumox-server/src/main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L120)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-core/src/db.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L30)
 
 The diagram captures the actual runtime contract: both processes talk to SQLite, but there is no arrow between them. Direct RPC, message queues, or filesystem notification channels are not part of this production boundary.
 
@@ -91,8 +91,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/bootstrap.rs:15-60](file://crates/fumox-core/src/bootstrap.rs#L15-L60)
-- [crates/fumox-core/src/config.rs:1-45](file://crates/fumox-core/src/config.rs#L1-L45)
+- [crates/fumox-core/src/bootstrap.rs:15-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L15-L60)
+- [crates/fumox-core/src/config.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L45)
 
 ### Environment Variable Responsibilities
 
@@ -109,9 +109,9 @@ flowchart TD
 Operators must ensure that the *same logical configuration* reaches both processes. A server started with `--config /etc/fumox/server.toml` and a probe started without an explicit `FUMOX_CONFIG` may point at different files if the probe's working directory differs. The bootstrap journal is the first place to look when behavior diverges.
 
 **Section sources**
-- [crates/fumox-core/src/bootstrap.rs:15-96](file://crates/fumox-core/src/bootstrap.rs#L15-L96)
-- [crates/fumox-core/src/config.rs:1-45](file://crates/fumox-core/src/config.rs#L1-L45)
-- [crates/fumox-core/src/config.rs:46-110](file://crates/fumox-core/src/config.rs#L46-L110)
+- [crates/fumox-core/src/bootstrap.rs:15-96](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L15-L96)
+- [crates/fumox-core/src/config.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L45)
+- [crates/fumox-core/src/config.rs:46-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L46-L110)
 
 ## Shared Data Plane: SQLite as the Only Shared Resource
 
@@ -147,14 +147,14 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/db.rs:60-110](file://crates/fumox-core/src/db.rs#L60-L110)
-- [crates/fumox-core/src/sqlite_guard.rs:1-45](file://crates/fumox-core/src/sqlite_guard.rs#L1-L45)
-- [crates/fumox-core/src/sqlite_guard.rs:100-170](file://crates/fumox-core/src/sqlite_guard.rs#L100-L170)
+- [crates/fumox-core/src/db.rs:60-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L60-L110)
+- [crates/fumox-core/src/sqlite_guard.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs#L1-L45)
+- [crates/fumox-core/src/sqlite_guard.rs:100-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs#L100-L170)
 
 **Section sources**
-- [crates/fumox-core/src/db.rs:1-30](file://crates/fumox-core/src/db.rs#L1-L30)
-- [crates/fumox-core/src/db.rs:60-190](file://crates/fumox-core/src/db.rs#L60-L190)
-- [crates/fumox-core/src/sqlite_guard.rs:1-45](file://crates/fumox-core/src/sqlite_guard.rs#L1-L45)
+- [crates/fumox-core/src/db.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L30)
+- [crates/fumox-core/src/db.rs:60-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L60-L190)
+- [crates/fumox-core/src/sqlite_guard.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs#L1-L45)
 
 ## fumox-server: Public Server, Scheduler, and Admin Panel
 
@@ -194,8 +194,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:35-60](file://crates/fumox-server/src/main.rs#L35-L60)
-- [crates/fumox-server/src/main.rs:100-190](file://crates/fumox-server/src/main.rs#L100-L190)
+- [crates/fumox-server/src/main.rs:35-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L60)
+- [crates/fumox-server/src/main.rs:100-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L100-L190)
 
 The server exposes its primary responsibilities as independent concerns:
 
@@ -211,9 +211,9 @@ The server exposes its primary responsibilities as independent concerns:
 | Backfills | `egress_backfill.rs`, `geo_backfill.rs` | Retrospective enrichment jobs. |
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:1-190](file://crates/fumox-server/src/main.rs#L1-L190)
-- [crates/fumox-server/src/scheduler.rs:1-45](file://crates/fumox-server/src/scheduler.rs#L1-L45)
-- [crates/fumox-server/src/events.rs:1-40](file://crates/fumox-server/src/events.rs#L1-L40)
+- [crates/fumox-server/src/main.rs:1-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L190)
+- [crates/fumox-server/src/scheduler.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L45)
+- [crates/fumox-server/src/events.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L40)
 
 ### Public Endpoints
 
@@ -233,8 +233,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/serve.rs:1-50](file://crates/fumox-server/src/serve.rs#L1-L50)
-- [crates/fumox-server/src/serve.rs:250-320](file://crates/fumox-server/src/serve.rs#L250-L320)
+- [crates/fumox-server/src/serve.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L50)
+- [crates/fumox-server/src/serve.rs:250-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L250-L320)
 
 The server does not call the probe directly. It reads profile configurations, proxy entries, source information, and journal rows from SQLite. The probe writes the health columns those routes ultimately consume.
 
@@ -263,11 +263,11 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/scheduler.rs:30-160](file://crates/fumox-server/src/scheduler.rs#L30-L160)
+- [crates/fumox-server/src/scheduler.rs:30-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L30-L160)
 
 **Section sources**
-- [crates/fumox-server/src/scheduler.rs:1-140](file://crates/fumox-server/src/scheduler.rs#L1-L140)
-- [crates/fumox-server/src/serve.rs:1-60](file://crates/fumox-server/src/serve.rs#L1-L60)
+- [crates/fumox-server/src/scheduler.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L140)
+- [crates/fumox-server/src/serve.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L60)
 
 ## fumox-probe: Quarantine, Sampling, Tunnel, and Backoff
 
@@ -301,9 +301,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-80](file://crates/fumox-probe/src/main.rs#L1-L80)
-- [crates/fumox-probe/src/main.rs:180-240](file://crates/fumox-probe/src/main.rs#L180-L240)
-- [crates/fumox-probe/src/main.rs:300-442](file://crates/fumox-probe/src/main.rs#L300-L442)
+- [crates/fumox-probe/src/main.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L80)
+- [crates/fumox-probe/src/main.rs:180-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L180-L240)
+- [crates/fumox-probe/src/main.rs:300-442](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L300-L442)
 
 ### State Ownership Separation
 
@@ -338,11 +338,11 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:300-420](file://crates/fumox-probe/src/main.rs#L300-L420)
+- [crates/fumox-probe/src/main.rs:300-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L300-L420)
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-80](file://crates/fumox-probe/src/main.rs#L1-L80)
-- [crates/fumox-probe/src/main.rs:300-442](file://crates/fumox-probe/src/main.rs#L300-L442)
+- [crates/fumox-probe/src/main.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L80)
+- [crates/fumox-probe/src/main.rs:300-442](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L300-L442)
 
 ## Architecture Overview
 
@@ -384,10 +384,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/bootstrap.rs:15-60](file://crates/fumox-core/src/bootstrap.rs#L15-L60)
-- [crates/fumox-core/src/config.rs:1-45](file://crates/fumox-core/src/config.rs#L1-L45)
-- [crates/fumox-core/src/db.rs:1-30](file://crates/fumox-core/src/db.rs#L1-L30)
-- [crates/fumox-core/src/sqlite_guard.rs:1-45](file://crates/fumox-core/src/sqlite_guard.rs#L1-L45)
+- [crates/fumox-core/src/bootstrap.rs:15-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L15-L60)
+- [crates/fumox-core/src/config.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L45)
+- [crates/fumox-core/src/db.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L30)
+- [crates/fumox-core/src/sqlite_guard.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs#L1-L45)
 
 ## Detailed Component Analysis
 
@@ -417,12 +417,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/config.rs:100-210](file://crates/fumox-core/src/config.rs#L100-L210)
-- [crates/fumox-core/src/config.rs:210-500](file://crates/fumox-core/src/config.rs#L210-L500)
+- [crates/fumox-core/src/config.rs:100-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L100-L210)
+- [crates/fumox-core/src/config.rs:210-500](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L210-L500)
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:90-210](file://crates/fumox-core/src/config.rs#L90-L210)
-- [crates/fumox-core/src/config.rs:500-620](file://crates/fumox-core/src/config.rs#L500-L620)
+- [crates/fumox-core/src/config.rs:90-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L90-L210)
+- [crates/fumox-core/src/config.rs:500-620](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L500-L620)
 
 ### Administrative Event Flow
 
@@ -443,12 +443,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
 
 The broadcast channel is intentionally small and allows event drops because polls and page refreshes remain the authoritative view; SSE is an optimization.
 
 **Section sources**
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
 
 ### Health and Graceful Shutdown
 
@@ -491,12 +491,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/serve.rs:200-260](file://crates/fumox-server/src/serve.rs#L200-L260)
+- [crates/fumox-server/src/serve.rs:200-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L200-L260)
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:35-60](file://crates/fumox-server/src/main.rs#L35-L60)
-- [crates/fumox-server/src/serve.rs:200-260](file://crates/fumox-server/src/serve.rs#L200-L260)
-- [crates/fumox-probe/src/main.rs:180-240](file://crates/fumox-probe/src/main.rs#L180-L240)
+- [crates/fumox-server/src/main.rs:35-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L60)
+- [crates/fumox-server/src/serve.rs:200-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L200-L260)
+- [crates/fumox-probe/src/main.rs:180-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L180-L240)
 
 ## Deployment and Shutdown Coordination
 
@@ -553,8 +553,8 @@ No manifest creates a direct HTTP dependency between the server and probe contai
 Use identical configuration entry points. Prefer passing the same TOML path to both processes, and pin environment overrides explicitly.
 
 **Section sources**
-- [crates/fumox-core/src/bootstrap.rs:15-96](file://crates/fumox-core/src/bootstrap.rs#L15-L96)
-- [crates/fumox-core/src/config.rs:60-110](file://crates/fumox-core/src/config.rs#L60-L110)
+- [crates/fumox-core/src/bootstrap.rs:15-96](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L15-L96)
+- [crates/fumox-core/src/config.rs:60-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L60-L110)
 
 ### Migration Ordering Conflicts
 
@@ -583,7 +583,7 @@ Use identical configuration entry points. Prefer passing the same TOML path to b
 Coordinate releases by process version, not just image tags, or ensure deployments upgrade servers and probes consistently. Use the migration repair tool only after inspecting the checksum mismatch.
 
 **Section sources**
-- [crates/fumox-core/src/db.rs:60-110](file://crates/fumox-core/src/db.rs#L60-L110)
+- [crates/fumox-core/src/db.rs:60-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L60-L110)
 
 ### Probe Unable to Write Expected Columns
 
@@ -605,7 +605,7 @@ The probe pool applies an authorizer that denies writes outside its explicit all
 4. Add the column to the guard rules only if it is genuinely probe-owned state.
 
 **Section sources**
-- [crates/fumox-core/src/sqlite_guard.rs:60-140](file://crates/fumox-core/src/sqlite_guard.rs#L60-L140)
+- [crates/fumox-core/src/sqlite_guard.rs:60-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs#L60-L140)
 
 ### Meow-RS Backoff Does Not Clear After Recovery
 
@@ -628,7 +628,7 @@ The probe pool applies an authorizer that denies writes outside its explicit all
 3. Check whether multiple ServiceUnavailable outcomes in one batch pushed the abort threshold.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:300-442](file://crates/fumox-probe/src/main.rs#L300-L442)
+- [crates/fumox-probe/src/main.rs:300-442](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L300-L442)
 
 ### Graceful Shutdown Windows Are Too Short
 
@@ -649,9 +649,9 @@ The server uses a fixed 10-second drain deadline. Requests without clean closure
 - Use `/healthz` only for liveness, and higher-level readiness checks separately if the application needs longer warmup or draining behavior.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:35-60](file://crates/fumox-server/src/main.rs#L35-L60)
-- [crates/fumox-server/src/main.rs:120-190](file://crates/fumox-server/src/main.rs#L120-L190)
-- [crates/fumox-server/src/serve.rs:200-260](file://crates/fumox-server/src/serve.rs#L200-L260)
+- [crates/fumox-server/src/main.rs:35-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L60)
+- [crates/fumox-server/src/main.rs:120-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L120-L190)
+- [crates/fumox-server/src/serve.rs:200-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L200-L260)
 
 ## Conclusion
 

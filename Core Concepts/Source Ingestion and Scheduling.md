@@ -2,13 +2,13 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [ingest.rs](file://crates/fumox-core/src/ingest.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [ssrf.rs](file://crates/fumox-core/src/ssrf.rs)
-- [fetch_log.rs](file://crates/fumox-core/src/repo/fetch_log.rs)
-- [fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [ssrf.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ssrf.rs)
+- [fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
+- [fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
 </cite>
 
 ## Table of Contents
@@ -62,8 +62,8 @@ Two Rust crates contribute most directly to source ingestion and scheduling:
 The project README describes Fumox conceptually: it fetches proxy lists from many sources, filters and refines them in real time, and serves structured subscriptions. Configuration defaults and environment variables are declared at the application layer; concrete network behavior is implemented beneath `fumox-server`.
 
 **Section sources**
-- [README.md:1-12](file://README.md#L1-L12)
-- [README.md:105-110](file://README.md#L105-L110)
+- [README.md:1-12](https://github.com/viktor45/fumox/blob/main/README.md#L1-L12)
+- [README.md:105-110](https://github.com/viktor45/fumox/blob/main/README.md#L105-L110)
 
 ## Core Components
 
@@ -139,8 +139,8 @@ classDiagram
 ```
 
 **Diagram sources**
-- [fetcher.rs:201-352](file://crates/fumox-server/src/fetcher.rs#L201-L352)
-- [fetcher.rs:589-1080](file://crates/fumox-server/src/fetcher.rs#L589-L1080)
+- [fetcher.rs:201-352](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L352)
+- [fetcher.rs:589-1080](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L589-L1080)
 
 Key implementation characteristics:
 
@@ -157,9 +157,9 @@ Key implementation characteristics:
 | Error classification | Failures fall into `Network`, `HttpServer`, or `HttpClient`; response-too-large is classified as server-like because repeated fetches will still exceed the limit. |
 
 **Section sources**
-- [fetcher.rs:1-197](file://crates/fumox-server/src/fetcher.rs#L1-L197)
-- [fetcher.rs:201-352](file://crates/fumox-server/src/fetcher.rs#L201-L352)
-- [fetcher.rs:589-1080](file://crates/fumox-server/src/fetcher.rs#L589-L1080)
+- [fetcher.rs:1-197](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L197)
+- [fetcher.rs:201-352](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L352)
+- [fetcher.rs:589-1080](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L589-L1080)
 
 ### Scheduler: Periodic Trigger and Backoff Control
 
@@ -198,8 +198,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [scheduler.rs:1-120](file://crates/fumox-server/src/scheduler.rs#L1-L120)
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
+- [scheduler.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L120)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
 
 Important sequence:
 
@@ -231,9 +231,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
-- [fetcher.rs:201-589](file://crates/fumox-server/src/fetcher.rs#L201-L589)
-- [fetch_log.rs:42-70](file://crates/fumox-core/src/repo/fetch_log.rs#L42-L70)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
+- [fetcher.rs:201-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L589)
+- [fetch_log.rs:42-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L42-L70)
 
 The scheduler's failure-backoff computation is intentionally cautious:
 
@@ -260,11 +260,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [scheduler.rs:60-198](file://crates/fumox-server/src/scheduler.rs#L60-L198)
-- [scheduler.rs:201-247](file://crates/fumox-server/src/scheduler.rs#L201-L247)
+- [scheduler.rs:60-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L60-L198)
+- [scheduler.rs:201-247](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L247)
 
 **Section sources**
-- [scheduler.rs:1-590](file://crates/fumox-server/src/scheduler.rs#L1-L590)
+- [scheduler.rs:1-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L590)
 
 ### Fetch Logging: Success, Failure, Size, Duration, Attempts, and Error Messages
 
@@ -298,12 +298,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetch_log.rs:42-70](file://crates/fumox-core/src/repo/fetch_log.rs#L42-L70)
-- [fetch_log.rs:201-653](file://crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
+- [fetch_log.rs:42-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L42-L70)
+- [fetch_log.rs:201-653](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
 
 **Section sources**
-- [fetch_log.rs:1-120](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
-- [fetch_log.rs:201-653](file://crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
+- [fetch_log.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
+- [fetch_log.rs:201-653](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
 
 ### Ingestion Policy: Live Proxies versus Feed Churn
 
@@ -326,10 +326,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 **Section sources**
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 ### SSRF Protection: DNS Timeouts, Address Vetting, and Resolution Limits
 
@@ -363,13 +363,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [ssrf.rs:1-198](file://crates/fumox-core/src/ssrf.rs#L1-L198)
-- [config.rs:151-171](file://crates/fumox-core/src/config.rs#L151-L171)
-- [fetcher.rs:201-352](file://crates/fumox-server/src/fetcher.rs#L201-L352)
+- [ssrf.rs:1-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ssrf.rs#L1-L198)
+- [config.rs:151-171](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L151-L171)
+- [fetcher.rs:201-352](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L352)
 
 **Section sources**
-- [ssrf.rs:1-198](file://crates/fumox-core/src/ssrf.rs#L1-L198)
-- [config.rs:151-171](file://crates/fumox-core/src/config.rs#L151-L171)
+- [ssrf.rs:1-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ssrf.rs#L1-L198)
+- [config.rs:151-171](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L151-L171)
 
 ## Architecture Overview
 
@@ -404,11 +404,11 @@ This is a conceptual view of the integration points. Actual boundaries are:
 The scheduler obtains enabled sources from the database, consults the journal only for sources where the last recorded attempt failed, and runs ingestion under an overall budget and a global concurrency semaphore. The fetcher handles all network-level safety and retry logic; the scheduler coordinates process-level backoff, deduplication, and observability.
 
 **Diagram sources**
-- [scheduler.rs:1-120](file://crates/fumox-server/src/scheduler.rs#L1-L120)
-- [fetcher.rs:1-197](file://crates/fumox-server/src/fetcher.rs#L1-L197)
-- [ssrf.rs:1-95](file://crates/fumox-core/src/ssrf.rs#L1-L95)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [fetch_log.rs:1-120](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
+- [scheduler.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L120)
+- [fetcher.rs:1-197](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L197)
+- [ssrf.rs:1-95](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ssrf.rs#L1-L95)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [fetch_log.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
 
 ## Detailed Component Analysis
 
@@ -441,12 +441,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:589-1080](file://crates/fumox-server/src/fetcher.rs#L589-L1080)
+- [fetcher.rs:589-1080](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L589-L1080)
 
 Although the user objective mentions “response decoding” and “format auto-detection”, the fetcher’s contract ends at the decoded HTTP body buffer. Format parsing is delegated to downstream ingest stages and parsers such as Clash, Sing-box, shadowsocks URI, and VMess implementations under `fumox-core/src/formats` and `fumox-core/src/parsers`. The fetcher itself performs transport-layer compression handling by enabling gzip and Brotli in the client builder and counting decoded response bytes.
 
 **Section sources**
-- [fetcher.rs:589-1080](file://crates/fumox-server/src/fetcher.rs#L589-L1080)
+- [fetcher.rs:589-1080](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L589-L1080)
 
 ### Retry and Backoff Algorithm
 
@@ -481,8 +481,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:201-352](file://crates/fumox-server/src/fetcher.rs#L201-L352)
-- [fetcher.rs:589-1080](file://crates/fumox-server/src/fetcher.rs#L589-L1080)
+- [fetcher.rs:201-352](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L352)
+- [fetcher.rs:589-1080](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L589-L1080)
 
 Maximum backoff and retry caps exist independently:
 
@@ -494,8 +494,8 @@ Maximum backoff and retry caps exist independently:
 These three bounds prevent a misconfigured source from holding concurrency permits, database connections, or scheduler locks indefinitely.
 
 **Section sources**
-- [fetcher.rs:1-197](file://crates/fumox-server/src/fetcher.rs#L1-L197)
-- [fetcher.rs:201-352](file://crates/fumox-server/src/fetcher.rs#L201-L352)
+- [fetcher.rs:1-197](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L197)
+- [fetcher.rs:201-352](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L352)
 
 ### Scheduler Backoff and Scheduled Trigger Logic
 
@@ -537,12 +537,12 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [scheduler.rs:60-198](file://crates/fumox-server/src/scheduler.rs#L60-L198)
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
+- [scheduler.rs:60-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L60-L198)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
 
 **Section sources**
-- [scheduler.rs:60-198](file://crates/fumox-server/src/scheduler.rs#L60-L198)
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
+- [scheduler.rs:60-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L60-L198)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
 
 ## Dependency Analysis
 
@@ -586,16 +586,16 @@ Potential failure modes visible in the code:
 | Fetch log | Expensive admin scanning | Uses keyset cursors and batch deletes. |
 
 **Diagram sources**
-- [config.rs:151-171](file://crates/fumox-core/src/config.rs#L151-L171)
-- [fetcher.rs:201-589](file://crates/fumox-server/src/fetcher.rs#L201-L589)
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
-- [ssrf.rs:1-198](file://crates/fumox-core/src/ssrf.rs#L1-L198)
-- [fetch_log.rs:201-653](file://crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
+- [config.rs:151-171](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L151-L171)
+- [fetcher.rs:201-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L589)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
+- [ssrf.rs:1-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ssrf.rs#L1-L198)
+- [fetch_log.rs:201-653](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
 
 **Section sources**
-- [fetcher.rs:201-589](file://crates/fumox-server/src/fetcher.rs#L201-L589)
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
-- [ssrf.rs:1-198](file://crates/fumox-core/src/ssrf.rs#L1-L198)
+- [fetcher.rs:201-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L589)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
+- [ssrf.rs:1-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ssrf.rs#L1-L198)
 
 ## Performance Considerations
 
@@ -690,14 +690,14 @@ Global aggregators often face mixed-quality upstreams. Use the following reasoni
 Configuration values come from `app.toml` and can be overridden by `FUMOX_*` environment variables, with the loader validating unknown keys to catch typos.
 
 **Section sources**
-- [fetcher.rs:1-197](file://crates/fumox-server/src/fetcher.rs#L1-L197)
-- [fetcher.rs:201-589](file://crates/fumox-server/src/fetcher.rs#L201-L589)
-- [scheduler.rs:60-198](file://crates/fumox-server/src/scheduler.rs#L60-L198)
-- [scheduler.rs:201-590](file://crates/fumox-server/src/scheduler.rs#L201-L590)
-- [fetch_log.rs:42-120](file://crates/fumox-core/src/repo/fetch_log.rs#L42-L120)
-- [fetch_log.rs:201-653](file://crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
-- [config.rs:151-171](file://crates/fumox-core/src/config.rs#L151-L171)
-- [config.rs:966-1004](file://crates/fumox-core/src/config.rs#L966-L1004)
+- [fetcher.rs:1-197](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L197)
+- [fetcher.rs:201-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L201-L589)
+- [scheduler.rs:60-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L60-L198)
+- [scheduler.rs:201-590](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L201-L590)
+- [fetch_log.rs:42-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L42-L120)
+- [fetch_log.rs:201-653](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L201-L653)
+- [config.rs:151-171](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L151-L171)
+- [config.rs:966-1004](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L966-L1004)
 
 ## Conclusion
 

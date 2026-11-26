@@ -2,18 +2,18 @@
 
 <cite>
 **Referenced Files in This Document **
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker-compose.build.yml](file://docker-compose.build.yml)
-- [README.md](file://docker/README.md)
-- [Dockerfile](file://docker/meow/Dockerfile)
-- [config.yaml.template](file://docker/meow/config.yaml.template)
-- [entrypoint.sh](file://docker/meow/entrypoint.sh)
-- [resolver-compose.conf](file://docker/nginx/resolver-compose.conf)
-- [smoke-up.sh](file://scripts/smoke-up.sh)
-- [smoke-down.sh](file://scripts/smoke-down.sh)
-- [geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [app.toml](file://crates/fumox-core/reference/app.toml)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
+- [Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
+- [entrypoint.sh](https://github.com/viktor45/fumox/blob/main/docker/meow/entrypoint.sh)
+- [resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
+- [smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
+- [smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
+- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
 </cite>
 
 ## Table of Contents
@@ -43,8 +43,8 @@ This document explains how to deploy Fumox with `docker compose`. The stack runs
 All images use pinned digests so that an identical deployed image is reproduced on later restarts. The build overlay composes over those definitions to produce local images but must be combined with the base file rather than used alone.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker-compose.build.yml](file://docker-compose.build.yml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
 
 ## Project Structure
 
@@ -75,20 +75,20 @@ graph TB
 ```
 
 **Diagram sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker-compose.build.yml](file://docker-compose.build.yml)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
-- [docker/meow/config.yaml.template](file://docker/meow/config.yaml.template)
-- [docker/meow/entrypoint.sh](file://docker/meow/entrypoint.sh)
-- [docker/nginx/resolver-compose.conf](file://docker/nginx/resolver-compose.conf)
-- [crates/fumox-core/reference/app.toml](file://crates/fumox-core/reference/app.toml)
-- [crates/fumox-server/src/geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [docker/meow/config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
+- [docker/meow/entrypoint.sh](https://github.com/viktor45/fumox/blob/main/docker/meow/entrypoint.sh)
+- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
+- [crates/fumox-core/reference/app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
+- [crates/fumox-server/src/geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker-compose.build.yml](file://docker-compose.build.yml)
-- [README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ## Compose Services Overview
 
@@ -112,8 +112,8 @@ The server exposes the public subscription API, the health endpoint, and the adm
 | Logging | Rotating JSON file, max 50 MB, 3 files | Protects the host disk from unbounded logs |
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
 
 ### `fumox-probe` (`probe`)
 
@@ -132,8 +132,8 @@ The probe reads the proxy list from the same SQLite volume as the server, perfor
 | Logging | Rotating JSON file, max 50 MB | No host port mapping |
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ### `meow-rs` (`meow`)
 
@@ -152,9 +152,9 @@ Meow-rs is a minimal proxy kernel configured exclusively through REST calls by t
 | Network assignment | `default` + `meow` | Needs outbound access and the internal probe network |
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
-- [docker/meow/entrypoint.sh](file://docker/meow/entrypoint.sh)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [docker/meow/entrypoint.sh](https://github.com/viktor45/fumox/blob/main/docker/meow/entrypoint.sh)
 
 ## Volumes and Persistent Data
 
@@ -169,7 +169,7 @@ Meow-rs is a minimal proxy kernel configured exclusively through REST calls by t
 Each named volume is declared at the bottom of the compose file with default driver options. They are created automatically on first run under the active Docker/Podman project namespace.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
 
 ### Bind-Mounted Configuration Directory
 
@@ -182,9 +182,9 @@ The path `./config` on the host is mounted into the containers at `/app/config`.
 This is the location for `app.toml`. It should contain the application settings documented in the reference configuration.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [README.md](file://docker/README.md)
-- [app.toml](file://crates/fumox-core/reference/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
 
 ## GeoLite2 Database Handling
 
@@ -213,8 +213,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [crates/fumox-server/src/geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [crates/fumox-server/src/geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
 
 ### First-Run Manual Placement
 
@@ -230,9 +230,9 @@ After adding them, restart the stack. Because the compose-level variable outrank
 If you need custom placement, remove `FUMOX_GEO__DB_DIR` from the environment and set `[geo].db_dir` in `app.toml` instead.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [crates/fumox-server/src/geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [crates/fumox-server/src/geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ## Environment Variables
 
@@ -270,9 +270,9 @@ The following variables apply to the Fumox stack. Values from a dotenv file such
 The `CHANGE ME` placeholder is intentionally rejected on non-loopback bindings. Do not store these secrets in version control.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/entrypoint.sh](file://docker/meow/entrypoint.sh)
-- [app.toml](file://crates/fumox-core/reference/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/entrypoint.sh](https://github.com/viktor45/fumox/blob/main/docker/meow/entrypoint.sh)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
 
 ## Networking and DNS Resolution
 
@@ -299,8 +299,8 @@ graph TB
 ```
 
 **Diagram sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/config.yaml.template](file://docker/meow/config.yaml.template)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
 
 | Network | Members | Visibility | Reason |
 |---|---|---|---|
@@ -329,8 +329,8 @@ This makes nginx rely on Docker’s embedded DNS rather than resolving service n
 For environments where another DNS forwarder or system resolver is preferred, replace the resolver address and adjust TTL behavior accordingly.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/nginx/resolver-compose.conf](file://docker/nginx/resolver-compose.conf)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
 
 ## Step-by-Step Deployment Guide
 
@@ -376,8 +376,8 @@ FUMOX_ADMIN__SECURE_COOKIES=false
 Leave other values unset to use their compose defaults.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ### 4. Start the Stack
 
@@ -451,11 +451,11 @@ scripts/smoke-down.sh --purge-volumes
 ```
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
-- [scripts/smoke-up.sh](file://scripts/smoke-up.sh)
-- [scripts/smoke-down.sh](file://scripts/smoke-down.sh)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
+- [scripts/smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
 
 ## Dependency and Startup Order
 
@@ -483,9 +483,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/config.yaml.template](file://docker/meow/config.yaml.template)
-- [docker/meow/entrypoint.sh](file://docker/meow/entrypoint.sh)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
+- [docker/meow/entrypoint.sh](https://github.com/viktor45/fumox/blob/main/docker/meow/entrypoint.sh)
 
 Key ordering rules:
 
@@ -496,8 +496,8 @@ Key ordering rules:
 - Both health checks use a 10-second start period and a retry window covering around a minute of startup jitter.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ## Performance Guidance
 
@@ -513,8 +513,8 @@ The SQLite backend supports a configurable connection pool defined in the applic
 Recommended starting point: leave defaults unless ingestion latency or query contention is visible. Increase gradually and monitor database busy states.
 
 **Section sources**
-- [app.toml](file://crates/fumox-core/reference/app.toml)
-- [docker-compose.yml](file://docker-compose.yml)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
 
 ### Probe Concurrency and Memory Allocation
 
@@ -575,9 +575,9 @@ Source fetching uses a per-process concurrency cap. For repositories with dozens
 Logging is configured with rotating JSON-file drivers capped at 50 MB and 3 files. This protects the host from accumulating logs indefinitely. Increase the limit only if diagnostic retention requirements justify extra disk usage.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/config.yaml.template](file://docker/meow/config.yaml.template)
-- [app.toml](file://crates/fumox-core/reference/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
 
 ## Troubleshooting Guide
 
@@ -605,8 +605,8 @@ Logging is configured with rotating JSON-file drivers capped at 50 MB and 3 file
 - Remove stale or cross-project volumes only if you have no existing production SQLite or GeoLite2 data.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
 
 ### Missing or Stale GeoLite2 Databases
 
@@ -628,9 +628,9 @@ Logging is configured with rotating JSON-file drivers capped at 50 MB and 3 file
 The implementation enforces download time limits, maximum byte sizes, redirect restrictions, and metadata markers. A partial file is discarded, and the failure retries on the next restart.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [crates/fumox-server/src/geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [app.toml](file://crates/fumox-core/reference/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [crates/fumox-server/src/geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
 
 ### Firewall Conflicts
 
@@ -651,8 +651,8 @@ The implementation enforces download time limits, maximum byte sizes, redirect r
 6. When configuring a trusted reverse proxy, fill `[server] trust_proxy_ips`, `trust_proxy_header`, and both server/admin `allowed_hosts` as documented in the compose comments and application reference.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [app.toml](file://crates/fumox-core/reference/app.toml)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
 
 ### Image Pull Failures
 
@@ -677,9 +677,9 @@ The implementation enforces download time limits, maximum byte sizes, redirect r
 5. If CI or offline builders are involved, prepull the images and tags them to local names before running Compose.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker-compose.build.yml](file://docker-compose.build.yml)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
 
 ### Service Startup Ordering Issues
 
@@ -711,8 +711,8 @@ The implementation enforces download time limits, maximum byte sizes, redirect r
 - If the problem persists, confirm that the shared volumes are not corrupted and that the meow controller is listening on port 9090 internally.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ### Admin Panel Login Problems
 
@@ -736,8 +736,8 @@ The implementation enforces download time limits, maximum byte sizes, redirect r
 5. Review admin login and redirect logs inside the server container.
 
 **Section sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [README.md](file://docker/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
 
 ### Graceful Shutdown Behavior
 
@@ -762,9 +762,9 @@ docker compose down --timeout 30
 Avoid repeated `SIGKILL` cycles; rapid forced restarts can cause SQLite lock contention and delayed recovery. Let the health checker validate stability after each restart.
 
 **Section sources**
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
-- [docker-compose.yml](file://docker-compose.yml)
-- [scripts/smoke-down.sh](file://scripts/smoke-down.sh)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [scripts/smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
 
 ## Conclusion
 

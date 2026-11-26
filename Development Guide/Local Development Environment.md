@@ -2,16 +2,16 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [Cargo.toml](file://Cargo.toml)
-- [config/app.toml](file://config/app.toml)
-- [crates/fumox-core/Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [crates/fumox-probe/Cargo.toml](file://crates/fumox-probe/Cargo.toml)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [USERGUIDE.md](file://USERGUIDE.md)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [config/app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
+- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [crates/fumox-probe/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
 </cite>
 
 ## Table of Contents
@@ -38,8 +38,8 @@ The workspace root is defined at `Cargo.toml` and declares three members:
 - `crates/fumox-probe`: health-check daemon that probes proxy entries and updates their lifecycle status through SQLite.
 
 **Section sources**
-- [Cargo.toml:1-10](file://Cargo.toml#L1-L10)
-- [README.md:1-15](file://README.md#L1-L15)
+- [Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L10)
+- [README.md:1-15](https://github.com/viktor45/fumox/blob/main/README.md#L1-L15)
 
 ## Project Structure
 Fumox is a Rust workspace using Cargo's workspace resolver and shared metadata. Every package inherits the workspace edition and minimum Rust version rather than declaring them again.
@@ -62,11 +62,11 @@ graph TB
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-10](file://Cargo.toml#L1-L10)
-- [crates/fumox-core/Cargo.toml:1-5](file://crates/fumox-core/Cargo.toml#L1-L5)
-- [crates/fumox-server/Cargo.toml:1-5](file://crates/fumox-server/Cargo.toml#L1-L5)
-- [crates/fumox-probe/Cargo.toml:1-5](file://crates/fumox-probe/Cargo.toml#L1-L5)
-- [config/app.toml:1-20](file://config/app.toml#L1-L20)
+- [Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L10)
+- [crates/fumox-core/Cargo.toml:1-5](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L5)
+- [crates/fumox-server/Cargo.toml:1-5](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L5)
+- [crates/fumox-probe/Cargo.toml:1-5](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L5)
+- [config/app.toml:1-20](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L20)
 
 ### Key directories
 | Path | Purpose |
@@ -80,8 +80,8 @@ graph TB
 | `docker/` | Compose, Quadlet, Kubernetes manifests, and container recipes; helpful context, but this guide focuses on direct `cargo` execution. |
 
 **Section sources**
-- [README.md:16-41](file://README.md#L16-L41)
-- [config/app.toml:1-20](file://config/app.toml#L1-L20)
+- [README.md:16-41](https://github.com/viktor45/fumox/blob/main/README.md#L16-L41)
+- [config/app.toml:1-20](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L20)
 
 ## Toolchain and Workspace Setup
 Fumox requires the following:
@@ -100,8 +100,8 @@ To verify your environment before proceeding:
 - Confirm you can execute Cargo commands from the repository root.
 
 **Section sources**
-- [Cargo.toml:1-10](file://Cargo.toml#L1-L10)
-- [config/app.toml:12-21](file://config/app.toml#L12-L21)
+- [Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L10)
+- [config/app.toml:12-21](https://github.com/viktor45/fumox/blob/main/config/app.toml#L12-L21)
 
 ## Build, Run, and Test Commands
 All commands below are intended to be run from the repository root.
@@ -142,12 +142,12 @@ For faster feedback during development, prefer per-crate commands after a full w
 - If build performance matters, consider enabling cargo parallelism through Cargo's own options (for example, `-j` when invoking make-style tasks that wrap Cargo); native compilation still depends on the available CPU cores and C toolchain support for vendored SQLite.
 
 **Section sources**
-- [Cargo.toml:1-10](file://Cargo.toml#L1-L10)
-- [Cargo.toml:135-141](file://Cargo.toml#L135-L141)
-- [README.md:27-41](file://README.md#L27-L41)
-- [crates/fumox-core/Cargo.toml:10-17](file://crates/fumox-core/Cargo.toml#L10-L17)
-- [crates/fumox-server/Cargo.toml:37-44](file://crates/fumox-server/Cargo.toml#L37-L44)
-- [crates/fumox-probe/Cargo.toml:17-32](file://crates/fumox-probe/Cargo.toml#L17-L32)
+- [Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L10)
+- [Cargo.toml:135-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L135-L141)
+- [README.md:27-41](https://github.com/viktor45/fumox/blob/main/README.md#L27-L41)
+- [crates/fumox-core/Cargo.toml:10-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L10-L17)
+- [crates/fumox-server/Cargo.toml:37-44](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L37-L44)
+- [crates/fumox-probe/Cargo.toml:17-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L17-L32)
 
 ## Minimal SQLite Server Workflow
 The fastest local path is to rely on the shipped default `config/app.toml` file. Its defaults define a public listener, a SQLite file, and sensible fallback values. You do not need to edit every section; omit keys to keep their built-in defaults.
@@ -180,9 +180,9 @@ The fastest local path is to rely on the shipped default `config/app.toml` file.
 The health-check mode does not require the caller to have `curl` installed inside containers: the server binary itself supports checking its own `/healthz`. See the next section for details.
 
 **Section sources**
-- [config/app.toml:22-41](file://config/app.toml#L22-L41)
-- [config/app.toml:46-78](file://config/app.toml#L46-L78)
-- [crates/fumox-server/src/main.rs:35-82](file://crates/fumox-server/src/main.rs#L35-L82)
+- [config/app.toml:22-41](https://github.com/viktor45/fumox/blob/main/config/app.toml#L22-L41)
+- [config/app.toml:46-78](https://github.com/viktor45/fumox/blob/main/config/app.toml#L46-L78)
+- [crates/fumox-server/src/main.rs:35-82](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L82)
 
 ## Configuration: File and Environment Variables
 Fumox loads configuration in layers:
@@ -209,12 +209,12 @@ Useful server flags:
 Unknown configuration keys are rejected rather than silently ignored, making typos visible at startup. Unknown `FUMOX_*` names are generally rejected unless they belong to a small list of non-config deployment variables recognized for compose and container orchestration purposes.
 
 **Section sources**
-- [config/app.toml:1-20](file://config/app.toml#L1-L20)
-- [crates/fumox-core/src/config.rs:1-14](file://crates/fumox-core/src/config.rs#L1-L14)
-- [crates/fumox-core/src/config.rs:42-98](file://crates/fumox-core/src/config.rs#L42-L98)
-- [crates/fumox-core/src/config.rs:100-166](file://crates/fumox-core/src/config.rs#L100-L166)
-- [crates/fumox-server/src/main.rs:35-57](file://crates/fumox-server/src/main.rs#L35-L57)
-- [README.md:33-39](file://README.md#L33-L39)
+- [config/app.toml:1-20](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L20)
+- [crates/fumox-core/src/config.rs:1-14](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L14)
+- [crates/fumox-core/src/config.rs:42-98](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L42-L98)
+- [crates/fumox-core/src/config.rs:100-166](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L100-L166)
+- [crates/fumox-server/src/main.rs:35-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L57)
+- [README.md:33-39](https://github.com/viktor45/fumox/blob/main/README.md#L33-L39)
 
 ## Verifying Health and the Admin Panel
 ### Service health endpoint
@@ -254,15 +254,15 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:35-82](file://crates/fumox-server/src/main.rs#L35-L82)
-- [config/app.toml:22-41](file://config/app.toml#L22-L41)
-- [config/app.toml:95-116](file://config/app.toml#L95-L116)
+- [crates/fumox-server/src/main.rs:35-82](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L82)
+- [config/app.toml:22-41](https://github.com/viktor45/fumox/blob/main/config/app.toml#L22-L41)
+- [config/app.toml:95-116](https://github.com/viktor45/fumox/blob/main/config/app.toml#L95-L116)
 
 **Section sources**
-- [config/app.toml:22-41](file://config/app.toml#L22-L41)
-- [config/app.toml:95-116](file://config/app.toml#L95-L116)
-- [crates/fumox-server/src/main.rs:35-82](file://crates/fumox-server/src/main.rs#L35-L82)
-- [README.md:17-39](file://README.md#L17-L39)
+- [config/app.toml:22-41](https://github.com/viktor45/fumox/blob/main/config/app.toml#L22-L41)
+- [config/app.toml:95-116](https://github.com/viktor45/fumox/blob/main/config/app.toml#L95-L116)
+- [crates/fumox-server/src/main.rs:35-82](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L35-L82)
+- [README.md:17-39](https://github.com/viktor45/fumox/blob/main/README.md#L17-L39)
 
 ## Importing Source Data or Fixtures
 After the server starts and the database is created and migrated, populate proxies using the admin panel's import functionality or feed live sources.
@@ -285,8 +285,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:62-110](file://crates/fumox-server/src/main.rs#L62-L110)
-- [config/app.toml:46-78](file://config/app.toml#L46-L78)
+- [crates/fumox-server/src/main.rs:62-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L62-L110)
+- [config/app.toml:46-78](https://github.com/viktor45/fumox/blob/main/config/app.toml#L46-L78)
 
 ### Where import functionality lives
 - Admin imports are implemented under the admin module; handlers include route-specific modules for proxy, profile, and pipeline operations.
@@ -294,9 +294,9 @@ flowchart TD
 - For local development without internet access, import a prepared fixture file directly rather than relying on remote sources.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:62-110](file://crates/fumox-server/src/main.rs#L62-L110)
-- [config/app.toml:79-105](file://config/app.toml#L79-L105)
-- [crates/fumox-server/Cargo.toml:1-5](file://crates/fumox-server/Cargo.toml#L1-L5)
+- [crates/fumox-server/src/main.rs:62-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L62-L110)
+- [config/app.toml:79-105](https://github.com/viktor45/fumox/blob/main/config/app.toml#L79-L105)
+- [crates/fumox-server/Cargo.toml:1-5](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L5)
 
 ## Initializing GeoLite Databases
 Geo enrichment uses MaxMind GeoLite2 databases stored under `[geo].db_dir`, which defaults to `config/`.
@@ -320,14 +320,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [README.md:42-70](file://README.md#L42-L70)
-- [config/app.toml:117-136](file://config/app.toml#L117-L136)
-- [crates/fumox-server/src/main.rs:93-110](file://crates/fumox-server/src/main.rs#L93-L110)
+- [README.md:42-70](https://github.com/viktor45/fumox/blob/main/README.md#L42-L70)
+- [config/app.toml:117-136](https://github.com/viktor45/fumox/blob/main/config/app.toml#L117-L136)
+- [crates/fumox-server/src/main.rs:93-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L93-L110)
 
 **Section sources**
-- [README.md:42-70](file://README.md#L42-L70)
-- [config/app.toml:117-136](file://config/app.toml#L117-L136)
-- [USERGUIDE.md](file://USERGUIDE.md)
+- [README.md:42-70](https://github.com/viktor45/fumox/blob/main/README.md#L42-L70)
+- [config/app.toml:117-136](https://github.com/viktor45/fumox/blob/main/config/app.toml#L117-L136)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
 
 ## Running the Probe
 The probe is a separate process from the server. After you have proxy entries in SQLite, start it like any other workspace binary:
@@ -362,8 +362,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-17](file://crates/fumox-probe/src/main.rs#L1-L17)
-- [crates/fumox-probe/Cargo.toml:1-10](file://crates/fumox-probe/Cargo.toml#L1-L10)
+- [crates/fumox-probe/src/main.rs:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L17)
+- [crates/fumox-probe/Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L10)
 
 ### Sample proxy endpoints
 When testing locally:
@@ -372,9 +372,9 @@ When testing locally:
 - Do not expect T2 tunnel checks to succeed if no valid tunnel-capable proxy is in the database or if meow-rs cannot reach it.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-17](file://crates/fumox-probe/src/main.rs#L1-L17)
-- [crates/fumox-probe/Cargo.toml:1-10](file://crates/fumox-probe/Cargo.toml#L1-L10)
-- [config/app.toml:158-200](file://config/app.toml#L158-L200)
+- [crates/fumox-probe/src/main.rs:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L17)
+- [crates/fumox-probe/Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L10)
+- [config/app.toml:158-200](https://github.com/viktor45/fumox/blob/main/config/app.toml#L158-L200)
 
 ## Architecture Overview
 At runtime, the server and probe are distinct processes sharing SQLite as their single source of truth. The core crate contains the schema, persistence helpers, protocol parsers, GeoIP resolution, and TLS bootstrap.
@@ -394,11 +394,11 @@ graph LR
 ```
 
 **Diagram sources**
-- [crates/fumox-core/Cargo.toml:1-17](file://crates/fumox-core/Cargo.toml#L1-L17)
-- [crates/fumox-server/Cargo.toml:1-44](file://crates/fumox-server/Cargo.toml#L1-L44)
-- [crates/fumox-probe/Cargo.toml:1-32](file://crates/fumox-probe/Cargo.toml#L1-L32)
-- [crates/fumox-server/src/main.rs:62-110](file://crates/fumox-server/src/main.rs#L62-L110)
-- [crates/fumox-probe/src/main.rs:1-17](file://crates/fumox-probe/src/main.rs#L1-L17)
+- [crates/fumox-core/Cargo.toml:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L17)
+- [crates/fumox-server/Cargo.toml:1-44](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L44)
+- [crates/fumox-probe/Cargo.toml:1-32](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L32)
+- [crates/fumox-server/src/main.rs:62-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L62-L110)
+- [crates/fumox-probe/src/main.rs:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L17)
 
 ### Process roles and coupling
 | Component | Role | Coupling |
@@ -410,10 +410,10 @@ graph LR
 | meow-rs | Optional second-stage tunnel validator. | Checked lazily; probe backoffs when unavailable. |
 
 **Section sources**
-- [README.md:1-15](file://README.md#L1-L15)
-- [Cargo.toml:53-73](file://Cargo.toml#L53-L73)
-- [Cargo.toml:74-104](file://Cargo.toml#L74-L104)
-- [config/app.toml:117-136](file://config/app.toml#L117-L136)
+- [README.md:1-15](https://github.com/viktor45/fumox/blob/main/README.md#L1-L15)
+- [Cargo.toml:53-73](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L53-L73)
+- [Cargo.toml:74-104](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L74-L104)
+- [config/app.toml:117-136](https://github.com/viktor45/fumox/blob/main/config/app.toml#L117-L136)
 
 ## Troubleshooting Guide
 
@@ -438,8 +438,8 @@ graph LR
 - Retry the server startup after fixing network access.
 
 **Section sources**
-- [Cargo.toml:1-10](file://Cargo.toml#L1-L10)
-- [README.md:42-70](file://README.md#L42-L70)
+- [Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L10)
+- [README.md:42-70](https://github.com/viktor45/fumox/blob/main/README.md#L42-L70)
 
 ### Failed or rejected migrations
 **Symptoms**
@@ -460,8 +460,8 @@ Migration checksums are computed over the whole file. Editing a comment changes 
 4. Avoid editing applied migration files in production-like workflows; treat them as immutable history once applied.
 
 **Section sources**
-- [config/app.toml:55-78](file://config/app.toml#L55-L78)
-- [crates/fumox-core/Cargo.toml:10-17](file://crates/fumox-core/Cargo.toml#L10-L17)
+- [config/app.toml:55-78](https://github.com/viktor45/fumox/blob/main/config/app.toml#L55-L78)
+- [crates/fumox-core/Cargo.toml:10-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L10-L17)
 
 ### Port conflicts
 **Symptoms**
@@ -474,8 +474,8 @@ Migration checksums are computed over the whole file. Editing a comment changes 
 - Stop another process already holding port 8080, or pick unused ports for local development.
 
 **Section sources**
-- [config/app.toml:22-41](file://config/app.toml#L22-L41)
-- [crates/fumox-core/src/config.rs:42-55](file://crates/fumox-core/src/config.rs#L42-L55)
+- [config/app.toml:22-41](https://github.com/viktor45/fumox/blob/main/config/app.toml#L22-L41)
+- [crates/fumox-core/src/config.rs:42-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L42-L55)
 
 ### TLS issues
 **Symptoms**
@@ -491,10 +491,10 @@ Migration checksums are computed over the whole file. Editing a comment changes 
 - TLS implementation uses rustls with an explicit crypto provider installation; do not assume the presence of system TLS trust stores beyond normal Cargo build outputs.
 
 **Section sources**
-- [README.md:70-101](file://README.md#L70-L101)
-- [Cargo.toml:31-51](file://Cargo.toml#L31-L51)
-- [config/app.toml:22-41](file://config/app.toml#L22-L41)
-- [config/app.toml:95-116](file://config/app.toml#L95-L116)
+- [README.md:70-101](https://github.com/viktor45/fumox/blob/main/README.md#L70-L101)
+- [Cargo.toml:31-51](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L31-L51)
+- [config/app.toml:22-41](https://github.com/viktor45/fumox/blob/main/config/app.toml#L22-L41)
+- [config/app.toml:95-116](https://github.com/viktor45/fumox/blob/main/config/app.toml#L95-L116)
 
 ### SQLITE_BUSY and concurrent writers
 **Symptoms**
@@ -507,7 +507,7 @@ The server and probe write SQLite concurrently. Without a meaningful busy timeou
 Ensure `[database].busy_timeout_ms` is set to a nonzero value. The configuration includes a range-oriented default purpose: two processes write, so locking behavior must be tuned for cooperative retries.
 
 **Section sources**
-- [config/app.toml:46-67](file://config/app.toml#L46-L67)
+- [config/app.toml:46-67](https://github.com/viktor45/fumox/blob/main/config/app.toml#L46-L67)
 
 ### Admin panel redirect loops over HTTP
 **Symptoms**
@@ -520,8 +520,8 @@ Cookies marked `Secure` are dropped over plain HTTP.
 Set `FUMOX_ADMIN__SECURE_COOKIES=false` when the panel is reached over HTTP. Only enable it when HTTPS termination is in front of the server.
 
 **Section sources**
-- [README.md:90-101](file://README.md#L90-L101)
-- [config/app.toml:95-116](file://config/app.toml#L95-L116)
+- [README.md:90-101](https://github.com/viktor45/fumox/blob/main/README.md#L90-L101)
+- [config/app.toml:95-116](https://github.com/viktor45/fumox/blob/main/config/app.toml#L95-L116)
 
 ### GeoLite files not found
 **Symptoms**
@@ -534,8 +534,8 @@ Set `FUMOX_ADMIN__SECURE_COOKIES=false` when the panel is reached over HTTP. Onl
 4. Restart the server if the files existed before boot but were placed later.
 
 **Section sources**
-- [README.md:42-70](file://README.md#L42-L70)
-- [config/app.toml:117-136](file://config/app.toml#L117-L136)
+- [README.md:42-70](https://github.com/viktor45/fumox/blob/main/README.md#L42-L70)
+- [config/app.toml:117-136](https://github.com/viktor45/fumox/blob/main/config/app.toml#L117-L136)
 
 ### Proxy checks show constant failure
 **Symptoms**
@@ -548,8 +548,8 @@ Set `FUMOX_ADMIN__SECURE_COOKIES=false` when the panel is reached over HTTP. Onl
 - Check whether the meow tunnel engine is reachable; the probe backoffs and marks unverified cases rather than permanently blaming proxies.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-17](file://crates/fumox-probe/src/main.rs#L1-L17)
-- [config/app.toml:158-200](file://config/app.toml#L158-L200)
+- [crates/fumox-probe/src/main.rs:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L17)
+- [config/app.toml:158-200](https://github.com/viktor45/fumox/blob/main/config/app.toml#L158-L200)
 
 ## Conclusion
 Fumox's local development flow centers on a Cargo workspace with one shared library and two executable services. Start by confirming Rust Edition 2024 and `rustc ≥ 1.98`, then build and run the server with SQLite enabled via the default `config/app.toml`. Populate data through the admin panel or configured sources, initialize GeoLite files either manually or automatically, and launch the probe to exercise the proxy health lifecycle. Use `--print-config` and environment variables to inspect merged configuration, validate `/healthz`, and debug common issues such as failed migrations, TLS settings, port conflicts, and missing dependencies.

@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document**
-- [pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [pipeline_editor.rs](file://crates/fumox-server/src/admin/pipeline_editor.rs)
-- [handlers/pipeline.rs](file://crates/fumox-server/src/admin/handlers/pipeline.rs)
-- [_preview.html](file://crates/fumox-server/templates/pipeline/_preview.html)
-- [_widget.html](file://crates/fumox-server/templates/pipeline/_widget.html)
-- [ingest.rs](file://crates/fumox-core/src/ingest.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
+- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [pipeline_editor.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs)
+- [handlers/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs)
+- [_preview.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_preview.html)
+- [_widget.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_widget.html)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
 </cite>
 
 ## Table of Contents
@@ -35,7 +35,7 @@ A typical production pipeline might:
 - Limit the final list per source and globally before encoding into a client format.
 
 **Section sources**
-- [pipeline.rs:1-70](file://crates/fumox-server/src/pipeline.rs#L1-L70)
+- [pipeline.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L70)
 
 ## Project Structure
 The pipeline system lives at the intersection of Rust runtime logic and server-side UI generation:
@@ -63,15 +63,15 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:987-1350](file://crates/fumox-server/src/pipeline.rs#L987-L1350)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [proxies.rs:1-300](file://crates/fumox-core/src/repo/proxies.rs#L1-L300)
-- [models.rs:1-120](file://crates/fumox-core/src/models.rs#L1-L120)
+- [pipeline.rs:987-1350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L987-L1350)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [proxies.rs:1-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L300)
+- [models.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L120)
 
 **Section sources**
-- [pipeline.rs:1-120](file://crates/fumox-server/src/pipeline.rs#L1-L120)
-- [pipeline_editor.rs:1-80](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L80)
-- [handlers/pipeline.rs:1-40](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L40)
+- [pipeline.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L120)
+- [pipeline_editor.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L80)
+- [handlers/pipeline.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L40)
 
 ## Core Components
 The pipeline is represented by two related configurations:
@@ -210,15 +210,15 @@ classDiagram
 ```
 
 **Diagram sources**
-- [pipeline.rs:41-200](file://crates/fumox-server/src/pipeline.rs#L41-L200)
-- [pipeline.rs:350-550](file://crates/fumox-server/src/pipeline.rs#L350-L550)
-- [pipeline_editor.rs:1-150](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L150)
-- [models.rs:12-60](file://crates/fumox-core/src/models.rs#L12-L60)
+- [pipeline.rs:41-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L41-L200)
+- [pipeline.rs:350-550](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L350-L550)
+- [pipeline_editor.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L150)
+- [models.rs:12-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L60)
 
 **Section sources**
-- [pipeline.rs:1-200](file://crates/fumox-server/src/pipeline.rs#L1-L200)
-- [pipeline_editor.rs:1-200](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L200)
-- [models.rs:12-60](file://crates/fumox-core/src/models.rs#L12-L60)
+- [pipeline.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L200)
+- [pipeline_editor.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L200)
+- [models.rs:12-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L60)
 
 ## Architecture Overview
 Pipelines have three integration points:
@@ -253,10 +253,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [handlers/pipeline.rs:1-140](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L140)
-- [pipeline_editor.rs:200-420](file://crates/fumox-server/src/admin/pipeline_editor.rs#L200-L420)
-- [pipeline.rs:601-986](file://crates/fumox-server/src/pipeline.rs#L601-L986)
-- [pipeline.rs:987-1350](file://crates/fumox-server/src/pipeline.rs#L987-L1350)
+- [handlers/pipeline.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L140)
+- [pipeline_editor.rs:200-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L200-L420)
+- [pipeline.rs:601-986](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L601-L986)
+- [pipeline.rs:987-1350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L987-L1350)
 
 ## Detailed Component Analysis
 
@@ -308,13 +308,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:1-70](file://crates/fumox-server/src/pipeline.rs#L1-L70)
-- [pipeline.rs:987-1010](file://crates/fumox-server/src/pipeline.rs#L987-L1010)
-- [pipeline.rs:1288-1350](file://crates/fumox-server/src/pipeline.rs#L1288-L1350)
+- [pipeline.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L70)
+- [pipeline.rs:987-1010](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L987-L1010)
+- [pipeline.rs:1288-1350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1288-L1350)
 
 **Section sources**
-- [pipeline.rs:1-70](file://crates/fumox-server/src/pipeline.rs#L1-L70)
-- [pipeline.rs:987-1350](file://crates/fumox-server/src/pipeline.rs#L987-L1350)
+- [pipeline.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L70)
+- [pipeline.rs:987-1350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L987-L1350)
 
 ### Rule Categories
 
@@ -337,12 +337,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:1288-1310](file://crates/fumox-server/src/pipeline.rs#L1288-L1310)
-- [models.rs:12-60](file://crates/fumox-core/src/models.rs#L12-L60)
+- [pipeline.rs:1288-1310](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1288-L1310)
+- [models.rs:12-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L60)
 
 **Section sources**
-- [pipeline.rs:488-507](file://crates/fumox-server/src/pipeline.rs#L488-L507)
-- [pipeline.rs:1288-1310](file://crates/fumox-server/src/pipeline.rs#L1288-L1310)
+- [pipeline.rs:488-507](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L488-L507)
+- [pipeline.rs:1288-1310](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1288-L1310)
 
 #### Geo-Based Routing
 Geo functionality appears in two layers:
@@ -368,14 +368,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:1047-1118](file://crates/fumox-server/src/pipeline.rs#L1047-L1118)
-- [proxies.rs:35-105](file://crates/fumox-core/src/repo/proxies.rs#L35-L105)
-- [proxies.rs:105-200](file://crates/fumox-core/src/repo/proxies.rs#L105-L200)
+- [pipeline.rs:1047-1118](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1047-L1118)
+- [proxies.rs:35-105](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L35-L105)
+- [proxies.rs:105-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L105-L200)
 
 **Section sources**
-- [pipeline.rs:1047-1118](file://crates/fumox-server/src/pipeline.rs#L1047-L1118)
-- [pipeline.rs:1118-1169](file://crates/fumox-server/src/pipeline.rs#L1118-L1169)
-- [proxies.rs:35-105](file://crates/fumox-core/src/repo/proxies.rs#L35-L105)
+- [pipeline.rs:1047-1118](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1047-L1118)
+- [pipeline.rs:1118-1169](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1118-L1169)
+- [proxies.rs:35-105](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L35-L105)
 
 #### Protocol Filtering
 Protocol filtering supports both include and exclude sets. When both are present, the effective behavior is their intersection. Protocols come from the central `Scheme` enumeration, which is also the authoritative serialization format for wire names.
@@ -383,9 +383,9 @@ Protocol filtering supports both include and exclude sets. When both are present
 Supported schemes include `vless`, `vmess`, `trojan`, `ss`, `hysteria2`, `tuic`, `mieru`, `socks5`, `naive`, `snell`, and `anytls`. Some schemes, such as `tuic` and `mieru`, remain permanently unprobeable under current semantics.
 
 **Section sources**
-- [pipeline.rs:1024-1046](file://crates/fumox-server/src/pipeline.rs#L1024-L1046)
-- [models.rs:12-60](file://crates/fumox-core/src/models.rs#L12-L60)
-- [models.rs:80-120](file://crates/fumox-core/src/models.rs#L80-L120)
+- [pipeline.rs:1024-1046](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1024-L1046)
+- [models.rs:12-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L60)
+- [models.rs:80-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L120)
 
 #### Label Assignment
 Label assignment happens through the geo step when enabled. The configured template rewrites the proxy’s display name using available facts: country, egress country, city, ASN, egress ASN, location, speed, and datacenter details. Built-in defaults describe the standard output shape, and administrators can override it.
@@ -410,17 +410,17 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:147-200](file://crates/fumox-server/src/pipeline.rs#L147-L200)
-- [pipeline.rs:1169-1197](file://crates/fumox-server/src/pipeline.rs#L1169-L1197)
-- [pipeline.rs:1216-1287](file://crates/fumox-server/src/pipeline.rs#L1216-L1287)
-- [pipeline_editor.rs:80-150](file://crates/fumox-server/src/admin/pipeline_editor.rs#L80-L150)
+- [pipeline.rs:147-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L147-L200)
+- [pipeline.rs:1169-1197](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1169-L1197)
+- [pipeline.rs:1216-1287](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1216-L1287)
+- [pipeline_editor.rs:80-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L80-L150)
 
 **Section sources**
-- [pipeline.rs:147-200](file://crates/fumox-server/src/pipeline.rs#L147-L200)
-- [pipeline.rs:529-570](file://crates/fumox-server/src/pipeline.rs#L529-L570)
-- [pipeline.rs:1169-1197](file://crates/fumox-server/src/pipeline.rs#L1169-L1197)
-- [pipeline.rs:1216-1287](file://crates/fumox-server/src/pipeline.rs#L1216-L1287)
-- [pipeline_editor.rs:80-150](file://crates/fumox-server/src/admin/pipeline_editor.rs#L80-L150)
+- [pipeline.rs:147-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L147-L200)
+- [pipeline.rs:529-570](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L529-L570)
+- [pipeline.rs:1169-1197](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1169-L1197)
+- [pipeline.rs:1216-1287](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1216-L1287)
+- [pipeline_editor.rs:80-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L80-L150)
 
 #### Sorting and Output Limits
 Sorting accepts five strategies:
@@ -434,15 +434,15 @@ Sorting accepts five strategies:
 An output limit truncates the final list after deduplication and sorting, ensuring the retained subset preserves the chosen ranking.
 
 **Section sources**
-- [pipeline.rs:529-570](file://crates/fumox-server/src/pipeline.rs#L529-L570)
-- [pipeline.rs:1288-1350](file://crates/fumox-server/src/pipeline.rs#L1288-L1350)
+- [pipeline.rs:529-570](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L529-L570)
+- [pipeline.rs:1288-1350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1288-L1350)
 
 #### Health Filtering
 By default, quarantine and removed proxies are excluded from subscription output. Administrators may customize this set; unknown status strings are reported as field errors. The health check is reapplied defensively in the serving pipeline even if upstream systems already manage probe states.
 
 **Section sources**
-- [pipeline.rs:430-480](file://crates/fumox-server/src/pipeline.rs#L430-L480)
-- [pipeline.rs:1284-1287](file://crates/fumox-server/src/pipeline.rs#L1284-L1287)
+- [pipeline.rs:430-480](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L430-L480)
+- [pipeline.rs:1284-1287](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1284-L1287)
 
 ### Source-Specific Processing
 Each source may define its own pipeline. During reconciliation, entries are upserted by fingerprint and link metadata refreshed, while lifecycle state remains owned by the probing subsystem. If a source defines drop rules, those rules affect what is persisted.
@@ -463,22 +463,22 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [proxies.rs:1-300](file://crates/fumox-core/src/repo/proxies.rs#L1-L300)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [proxies.rs:1-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L300)
 
 **Section sources**
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [proxies.rs:1-300](file://crates/fumox-core/src/repo/proxies.rs#L1-L300)
-- [pipeline.rs:1197-1216](file://crates/fumox-server/src/pipeline.rs#L1197-L1216)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [proxies.rs:1-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L300)
+- [pipeline.rs:1197-1216](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1197-L1216)
 
 ### Profile-Specific Output Generation
 Profiles overlay another pipeline configuration onto sources. Sections marked as *set* replace corresponding source sections; sections marked as *defaults* reset a source section to built-in defaults; unset sections inherit source behavior. The editor makes this tri-state explicit in forms and emits only non-default fields, keeping persisted documents compact.
 
-This matters because the profile determines the final user-facing output—such as region-aware naming, extra sorting, or stricter health/status exposure—without rewriting the source-level ingestion rules.
+This matters because the profile determines the final user-facing output, such as region-aware naming, extra sorting, or stricter health/status exposure, without rewriting the source-level ingestion rules.
 
 **Section sources**
-- [pipeline_editor.rs:120-180](file://crates/fumox-server/src/admin/pipeline_editor.rs#L120-L180)
-- [pipeline_editor.rs:315-420](file://crates/fumox-server/src/admin/pipeline_editor.rs#L315-L420)
+- [pipeline_editor.rs:120-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L120-L180)
+- [pipeline_editor.rs:315-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L315-L420)
 
 ### Admin Panel Visual Pipeline Editor
 The visual editor provides:
@@ -514,17 +514,17 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [handlers/pipeline.rs:23-80](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L23-L80)
-- [pipeline_editor.rs:315-420](file://crates/fumox-server/src/admin/pipeline_editor.rs#L315-L420)
-- [_preview.html:1-23](file://crates/fumox-server/templates/pipeline/_preview.html#L1-L23)
-- [_widget.html:1-120](file://crates/fumox-server/templates/pipeline/_widget.html#L1-L120)
+- [handlers/pipeline.rs:23-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L23-L80)
+- [pipeline_editor.rs:315-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L315-L420)
+- [_preview.html:1-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_preview.html#L1-L23)
+- [_widget.html:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_widget.html#L1-L120)
 
 **Section sources**
-- [handlers/pipeline.rs:1-140](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L140)
-- [pipeline_editor.rs:1-80](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L80)
-- [pipeline_editor.rs:180-420](file://crates/fumox-server/src/admin/pipeline_editor.rs#L180-L420)
-- [_preview.html:1-23](file://crates/fumox-server/templates/pipeline/_preview.html#L1-L23)
-- [_widget.html:1-160](file://crates/fumox-server/templates/pipeline/_widget.html#L1-L160)
+- [handlers/pipeline.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L140)
+- [pipeline_editor.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L80)
+- [pipeline_editor.rs:180-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L180-L420)
+- [_preview.html:1-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_preview.html#L1-L23)
+- [_widget.html:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_widget.html#L1-L160)
 
 ### Practical Pipeline Examples
 Below are concrete recipes expressed as intended configuration outcomes rather than raw code snippets:
@@ -554,9 +554,9 @@ Below are concrete recipes expressed as intended configuration outcomes rather t
    - Supply bare or `AS`-prefixed AS numbers in the drop rule list.
 
 **Section sources**
-- [pipeline.rs:529-570](file://crates/fumox-server/src/pipeline.rs#L529-L570)
-- [pipeline.rs:722-820](file://crates/fumox-server/src/pipeline.rs#L722-L820)
-- [pipeline_editor.rs:180-275](file://crates/fumox-server/src/admin/pipeline_editor.rs#L180-L275)
+- [pipeline.rs:529-570](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L529-L570)
+- [pipeline.rs:722-820](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L722-L820)
+- [pipeline_editor.rs:180-275](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L180-L275)
 
 ## Dependency Analysis
 The pipeline module depends on several core services:
@@ -576,15 +576,15 @@ graph LR
 ```
 
 **Diagram sources**
-- [pipeline.rs:100-140](file://crates/fumox-server/src/pipeline.rs#L100-L140)
-- [pipeline.rs:1047-1118](file://crates/fumox-server/src/pipeline.rs#L1047-L1118)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [models.rs:12-60](file://crates/fumox-core/src/models.rs#L12-L60)
+- [pipeline.rs:100-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L100-L140)
+- [pipeline.rs:1047-1118](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1047-L1118)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [models.rs:12-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L60)
 
 **Section sources**
-- [pipeline.rs:601-720](file://crates/fumox-server/src/pipeline.rs#L601-L720)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [proxies.rs:1-300](file://crates/fumox-core/src/repo/proxies.rs#L1-L300)
+- [pipeline.rs:601-720](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L601-L720)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [proxies.rs:1-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L300)
 
 ## Performance Considerations
 
@@ -609,11 +609,11 @@ graph LR
 - ASN lookup completion is lazy: geo lookups are triggered only when ASN-related filters or drop rules require it.
 
 **Section sources**
-- [pipeline_editor.rs:15-25](file://crates/fumox-server/src/admin/pipeline_editor.rs#L15-L25)
-- [pipeline.rs:722-820](file://crates/fumox-server/src/pipeline.rs#L722-L820)
-- [pipeline.rs:820-947](file://crates/fumox-server/src/pipeline.rs#L820-L947)
-- [pipeline.rs:1216-1287](file://crates/fumox-server/src/pipeline.rs#L1216-L1287)
-- [proxies.rs:250-300](file://crates/fumox-core/src/repo/proxies.rs#L250-L300)
+- [pipeline_editor.rs:15-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L15-L25)
+- [pipeline.rs:722-820](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L722-L820)
+- [pipeline.rs:820-947](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L820-L947)
+- [pipeline.rs:1216-1287](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1216-L1287)
+- [proxies.rs:250-300](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L250-L300)
 
 ## Troubleshooting Guide
 
@@ -638,12 +638,12 @@ graph LR
 6. After applying, inspect the source fetch log and proxy listing to confirm expected drops, renamed labels, and output ordering.
 
 **Section sources**
-- [_preview.html:1-23](file://crates/fumox-server/templates/pipeline/_preview.html#L1-L23)
-- [pipeline.rs:722-820](file://crates/fumox-server/src/pipeline.rs#L722-L820)
-- [handlers/pipeline.rs:23-80](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L23-L80)
+- [_preview.html:1-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_preview.html#L1-L23)
+- [pipeline.rs:722-820](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L722-L820)
+- [handlers/pipeline.rs:23-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L23-L80)
 
 ## Conclusion
-Fumox pipelines provide a strict, typed, and composable mechanism for turning heterogeneous proxy feeds into clean, repeatable subscriptions. The most robust operator workflow is:
+Fumox pipelines provide a strict, typed, and composable mechanism for turning heterogeneous proxy feeds into clean, repeatable subscriptions. The typical operator workflow is:
 
 1. Define source-level ingestion rules that control what persists, especially drop rules for unwanted ASNs or unsafe inputs.
 2. Define profile-level output rules for naming, routing, filtering, sorting, and export bounds.

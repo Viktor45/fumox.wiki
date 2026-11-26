@@ -2,10 +2,10 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [config/app.toml](file://config/app.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [config/app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
 </cite>
 
 ## Table of Contents
@@ -46,11 +46,11 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:120-170](file://USERGUIDE.md#L120-L170)
+- [USERGUIDE.md:120-170](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L120-L170)
 
 **Section sources**
-- [README.md:1-22](file://README.md#L1-L22)
-- [USERGUIDE.md:28-118](file://USERGUIDE.md#L28-L118)
+- [README.md:1-22](https://github.com/viktor45/fumox/blob/main/README.md#L1-L22)
+- [USERGUIDE.md:28-118](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L28-L118)
 
 ## Prerequisites
 You only need one of:
@@ -61,7 +61,7 @@ You only need one of:
 There is no SQLite development library required by the Rust build; sqlx compiles the bundled SQLite amalgamation, and there is no separate frontend build step.
 
 **Section sources**
-- [USERGUIDE.md:606-641](file://USERGUIDE.md#L606-L641)
+- [USERGUIDE.md:606-641](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L606-L641)
 
 ## Deployment with Docker Compose
 The shipped `docker-compose.yml` runs three services:
@@ -91,10 +91,10 @@ What the compose file configures automatically:
 - The admin panel binds to `127.0.0.1:8081`.
 
 **Section sources**
-- [docker-compose.yml:1-96](file://docker-compose.yml#L1-L96)
-- [docker-compose.yml:158-200](file://docker-compose.yml#L158-L200)
-- [docker-compose.yml:201-272](file://docker-compose.yml#L201-L272)
-- [USERGUIDE.md:201-250](file://USERGUIDE.md#L201-L250)
+- [docker-compose.yml:1-96](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L96)
+- [docker-compose.yml:158-200](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L158-L200)
+- [docker-compose.yml:201-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L272)
+- [USERGUIDE.md:201-250](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L201-L250)
 
 ### Build From Local Source (Optional)
 If you prefer local builds:
@@ -109,8 +109,8 @@ docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
 This replaces the pinned images with locally compiled versions of the server and the meow wrapper.
 
 **Section sources**
-- [docker-compose.yml:1-9](file://docker-compose.yml#L1-L9)
-- [USERGUIDE.md:201-225](file://USERGUIDE.md#L201-L225)
+- [docker-compose.yml:1-9](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L9)
+- [USERGUIDE.md:201-225](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L201-L225)
 
 ## Initial Configuration
 The main configuration file is `config/app.toml`. Every key has a default, so you do not need to copy the whole file unless you want to customize behavior. The environment overrides TOML values through `FUMOX_SECTION__KEY`.
@@ -145,11 +145,11 @@ Example variables you will typically put in `.env`:
 | `FUMOX_ADMIN__SECURE_COOKIES` | Whether the admin session cookie uses `Secure` |
 
 **Section sources**
-- [config/app.toml:1-40](file://config/app.toml#L1-L40)
-- [config/app.toml:176-208](file://config/app.toml#L176-L208)
-- [config/app.toml:408-432](file://config/app.toml#L408-L432)
-- [README.md:40-76](file://README.md#L40-L76)
-- [USERGUIDE.md:226-250](file://USERGUIDE.md#L226-L250)
+- [config/app.toml:1-40](https://github.com/viktor45/fumox/blob/main/config/app.toml#L1-L40)
+- [config/app.toml:176-208](https://github.com/viktor45/fumox/blob/main/config/app.toml#L176-L208)
+- [config/app.toml:408-432](https://github.com/viktor45/fumox/blob/main/config/app.toml#L408-L432)
+- [README.md:40-76](https://github.com/viktor45/fumox/blob/main/README.md#L40-L76)
+- [USERGUIDE.md:226-250](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L226-L250)
 
 ## Adding Your First Source and Profile
 After the stack is running:
@@ -174,7 +174,7 @@ After the stack is running:
 A profile creates its own endpoint under `/sub/{id}`. That endpoint is what your client polls.
 
 **Section sources**
-- [USERGUIDE.md:507-574](file://USERGUIDE.md#L507-L574)
+- [USERGUIDE.md:507-574](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L507-L574)
 
 ## Verifying Your Subscription
 Once the profile has fetched at least one source, try opening its subscription URL in a browser or a tool like `curl`:
@@ -198,7 +198,7 @@ If nothing appears yet:
 - For T2 (`ready` status), ensure `meow` is healthy and the `FUMOX_MEOW__API_TOKEN` values match between `probe` and `meow`.
 
 **Section sources**
-- [USERGUIDE.md:226-250](file://USERGUIDE.md#L226-L250)
+- [USERGUIDE.md:226-250](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L226-L250)
 
 ## Basic Flow: Sources → Fumox → Subscriptions
 
@@ -226,10 +226,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:120-170](file://USERGUIDE.md#L120-L170)
-- [docker-compose.yml:51-104](file://docker-compose.yml#L51-L104)
-- [docker-compose.yml:158-200](file://docker-compose.yml#L158-L200)
-- [docker-compose.yml:226-243](file://docker-compose.yml#L226-L243)
+- [USERGUIDE.md:120-170](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L120-L170)
+- [docker-compose.yml:51-104](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L51-L104)
+- [docker-compose.yml:158-200](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L158-L200)
+- [docker-compose.yml:226-243](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L226-L243)
 
 ## Key Concepts
 | Term | Meaning |
@@ -256,10 +256,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:148-170](file://USERGUIDE.md#L148-L170)
+- [USERGUIDE.md:148-170](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L148-L170)
 
 **Section sources**
-- [USERGUIDE.md:120-170](file://USERGUIDE.md#L120-L170)
+- [USERGUIDE.md:120-170](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L120-L170)
 
 ## Common First-Run Issues
 
@@ -278,9 +278,9 @@ Relevant compose behavior:
 - The admin listener is loopback-only by default.
 
 **Section sources**
-- [docker-compose.yml:70-85](file://docker-compose.yml#L70-L85)
-- [config/app.toml:408-432](file://config/app.toml#L408-L432)
-- [USERGUIDE.md:226-250](file://USERGUIDE.md#L226-L250)
+- [docker-compose.yml:70-85](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L70-L85)
+- [config/app.toml:408-432](https://github.com/viktor45/fumox/blob/main/config/app.toml#L408-L432)
+- [USERGUIDE.md:226-250](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L226-L250)
 
 ### Missing MaxMind Geo Databases
 Symptoms:
@@ -306,8 +306,8 @@ Database details:
 - `GeoLite2-Country.mmdb` is not read by the server.
 
 **Section sources**
-- [README.md:23-47](file://README.md#L23-L47)
-- [config/app.toml:201-279](file://config/app.toml#L201-L279)
+- [README.md:23-47](https://github.com/viktor45/fumox/blob/main/README.md#L23-L47)
+- [config/app.toml:201-279](https://github.com/viktor45/fumox/blob/main/config/app.toml#L201-L279)
 
 ### Network Connectivity Problems
 
@@ -325,10 +325,10 @@ Database details:
 - Ensure `FUMOX_MEOW__API_TOKEN` is identical for `probe`, `meow`, and the meow-related environment handling in compose.
 
 **Section sources**
-- [config/app.toml:89-138](file://config/app.toml#L89-L138)
-- [docker-compose.yml:178-189](file://docker-compose.yml#L178-L189)
-- [docker-compose.yml:226-243](file://docker-compose.yml#L226-L243)
-- [USERGUIDE.md:226-250](file://USERGUIDE.md#L226-L250)
+- [config/app.toml:89-138](https://github.com/viktor45/fumox/blob/main/config/app.toml#L89-L138)
+- [docker-compose.yml:178-189](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L178-L189)
+- [docker-compose.yml:226-243](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L226-L243)
+- [USERGUIDE.md:226-250](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L226-L250)
 
 ### Database Busy Errors With Two Processes
 Symptoms:
@@ -341,7 +341,7 @@ Fix:
 - Use the provided default `busy_timeout_ms = 30000`. Do not delete the key unless you know you are running a single-process setup.
 
 **Section sources**
-- [config/app.toml:140-175](file://config/app.toml#L140-L175)
+- [config/app.toml:140-175](https://github.com/viktor45/fumox/blob/main/config/app.toml#L140-L175)
 
 ## Next Steps
 Once your first subscription works, consider:
@@ -354,5 +354,5 @@ Once your first subscription works, consider:
 - Reading the rest of the [User Guide](https://github.com/Viktor45/fumox/blob/main/USERGUIDE.md) for deeper coverage of pipelines, health checks, geo enrichment, and production hardening.
 
 **Section sources**
-- [README.md:101-122](file://README.md#L101-L122)
-- [USERGUIDE.md:1-25](file://USERGUIDE.md#L1-L25)
+- [README.md:101-122](https://github.com/viktor45/fumox/blob/main/README.md#L101-L122)
+- [USERGUIDE.md:1-25](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1-L25)

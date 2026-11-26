@@ -2,24 +2,24 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [Cargo.toml](file://Cargo.toml)
-- [crates/fumox-core/src/lib.rs](file://crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/models.rs](file://crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/parsers/mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
-- [crates/fumox-core/src/parsers/ss.rs](file://crates/fumox-core/src/parsers/ss.rs)
-- [crates/fumox-core/src/parsers/uri.rs](file://crates/fumox-core/src/parsers/uri.rs)
-- [crates/fumox-core/src/parsers/vmess.rs](file://crates/fumox-core/src/parsers/vmesh.rs)
-- [crates/fumox-core/src/formats/mod.rs](file://crates/fumox-core/src/formats/mod.rs)
-- [crates/fumox-core/src/geo.rs](file://crates/fumox-core/src/geo.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [crates/fumox-server/src/scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
-- [crates/fumox-server/src/admin/mod.rs](file://crates/fumox-server/src/admin/mod.rs)
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [crates/fumox-core/src/parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [crates/fumox-core/src/parsers/ss.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs)
+- [crates/fumox-core/src/parsers/uri.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs)
+- [crates/fumox-core/src/parsers/vmess.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs)
+- [crates/fumox-core/src/formats/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
+- [crates/fumox-core/src/geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-server/src/fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [crates/fumox-server/src/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [crates/fumox-server/src/admin/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
 </cite>
 
 ## Table of Contents
@@ -45,9 +45,9 @@ Fumox is a subscription-oriented proxy relay built as a Rust workspace with thre
 The project reads TOML configuration from `[...].toml`, supports environment-variable overrides such as `FUMOX_ADMIN__TOKEN=secret`, and runs the subscription and admin listeners via `cargo run -p fumox-server` or through the provided Docker Compose stack. GeoLite2 `.mmdb` databases are optional enrichment files downloaded at startup; without them, geo features degrade to a warning rather than failing.
 
 **Section sources**
-- [README.md:1-90](file://README.md#L1-L90)
-- [Cargo.toml:1-15](file://Cargo.toml#L1-L15)
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
+- [README.md:1-90](https://github.com/viktor45/fumox/blob/main/README.md#L1-L90)
+- [Cargo.toml:1-15](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L15)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
 
 ## Project Structure
 ```mermaid
@@ -65,14 +65,14 @@ graph TB
 The workspace declares `crates/fumox-core`, `crates/fumox-server`, and `crates/fumox-probe`. The server depends on the core crate but the probe also uses core models and repositories, keeping wire representations and status schemes consistent across processes.
 
 **Diagram sources**
-- [Cargo.toml:1-9](file://Cargo.toml#L1-L9)
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [crates/fumox-server/src/main.rs:1-30](file://crates/fumox-server/src/main.rs#L1-L30)
-- [crates/fumox-probe/src/main.rs:1-25](file://crates/fumox-probe/src/main.rs#L1-L25)
+- [Cargo.toml:1-9](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L9)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [crates/fumox-server/src/main.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L30)
+- [crates/fumox-probe/src/main.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L25)
 
 **Section sources**
-- [Cargo.toml:1-15](file://Cargo.toml#L1-L15)
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
+- [Cargo.toml:1-15](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L15)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
 
 ## Feature Index
 This section lists implemented capabilities, their purpose, primary module locations, and common configuration or usage pointers. Each feature maps to a child section for deeper analysis.
@@ -95,16 +95,16 @@ This section lists implemented capabilities, their purpose, primary module locat
 | Public export endpoints for healthy or verified-ready proxies | Serves large filtered snapshots for clients that want only proven-good candidates | `alive_export.rs`, `serve.rs` | URLs are `/export/alive/{token}` and `/export/ready/{token}` |
 
 **Section sources**
-- [crates/fumox-core/src/parsers/mod.rs:1-40](file://crates/fumox-core/src/parsers/mod.rs#L1-L40)
-- [crates/fumox-core/src/models.rs:1-40](file://crates/fumox-core/src/models.rs#L1-L40)
-- [crates/fumox-core/src/formats/mod.rs:1-25](file://crates/fumox-core/src/formats/mod.rs#L1-L25)
-- [crates/fumox-server/src/pipeline.rs:1-25](file://crates/fumox-server/src/pipeline.rs#L1-L25)
-- [crates/fumox-server/src/fetcher.rs:1-30](file://crates/fumox-server/src/fetcher.rs#L1-L30)
-- [crates/fumox-server/src/scheduler.rs:1-35](file://crates/fumox-server/src/scheduler.rs#L1-L35)
-- [crates/fumox-server/src/serve.rs:1-20](file://crates/fumox-server/src/serve.rs#L1-L20)
-- [crates/fumox-server/src/admin/mod.rs:1-25](file://crates/fumox-server/src/admin/mod.rs#L1-L25)
-- [crates/fumox-server/src/events.rs:1-20](file://crates/fumox-server/src/events.rs#L1-L20)
-- [crates/fumox-probe/src/main.rs:1-25](file://crates/fumox-probe/src/main.rs#L1-L25)
+- [crates/fumox-core/src/parsers/mod.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L40)
+- [crates/fumox-core/src/models.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L40)
+- [crates/fumox-core/src/formats/mod.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L25)
+- [crates/fumox-server/src/pipeline.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L25)
+- [crates/fumox-server/src/fetcher.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L30)
+- [crates/fumox-server/src/scheduler.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L35)
+- [crates/fumox-server/src/serve.rs:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L20)
+- [crates/fumox-server/src/admin/mod.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L25)
+- [crates/fumox-server/src/events.rs:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L20)
+- [crates/fumox-probe/src/main.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L25)
 
 ## Architecture Overview
 At runtime, the server boots configuration, opens the SQLite pool, applies migrations, spawns the scheduler, initializes caches and GeoLite2 resolution, builds the public subscription router and admin panel, and drains connections on shutdown. The probe runs independently and updates proxy states in the same database.
@@ -136,12 +136,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:40-140](file://crates/fumox-server/src/main.rs#L40-L140)
-- [crates/fumox-server/src/scheduler.rs:1-50](file://crates/fumox-server/src/scheduler.rs#L1-L50)
-- [crates/fumox-server/src/fetcher.rs:1-40](file://crates/fumox-server/src/fetcher.rs#L1-L40)
-- [crates/fumox-core/src/parsers/mod.rs:1-35](file://crates/fumox-core/src/parsers/mod.rs#L1-L35)
-- [crates/fumox-server/src/events.rs:1-40](file://crates/fumox-server/src/events.rs#L1-L40)
-- [crates/fumox-probe/src/main.rs:1-40](file://crates/fumox-probe/src/main.rs#L1-L40)
+- [crates/fumox-server/src/main.rs:40-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L40-L140)
+- [crates/fumox-server/src/scheduler.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L50)
+- [crates/fumox-server/src/fetcher.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L40)
+- [crates/fumox-core/src/parsers/mod.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L35)
+- [crates/fumox-server/src/events.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L40)
+- [crates/fumox-probe/src/main.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L40)
 
 ## Detailed Component Analysis
 
@@ -186,23 +186,23 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/parsers/mod.rs:41-120](file://crates/fumox-core/src/parsers/mod.rs#L41-L120)
-- [crates/fumox-core/src/parsers/ss.rs:1-40](file://crates/fumox-core/src/parsers/ss.rs#L1-L40)
-- [crates/fumox-core/src/parsers/uri.rs:1-40](file://crates/fumox-core/src/parsers/uri.rs#L1-L40)
-- [crates/fumox-core/src/parsers/vmesh.rs:1-40](file://crates/fumox-core/src/parsers/vmesh.rs#L1-L40)
+- [crates/fumox-core/src/parsers/mod.rs:41-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L41-L120)
+- [crates/fumox-core/src/parsers/ss.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L1-L40)
+- [crates/fumox-core/src/parsers/uri.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L1-L40)
+- [crates/fumox-core/src/parsers/vmesh.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L1-L40)
 
 Common usage pointers:
 
-- If a line contains invalid credentials, bad ports, too many parameters, or unsupported field layouts, inspect its error kind — payload, missing field, invalid field, or over-cap.
+- If a line contains invalid credentials, bad ports, too many parameters, or unsupported field layouts, inspect its error kind: payload, missing field, invalid field, or over-cap.
 - Do not assume every protocol can be represented in every output format; structured encoders silently skip incompatible schemes while reporting counts.
 - Shadowsocks and vmess entries normalize encoding, but other URI families preserve raw parameter spelling wherever possible.
 
 **Section sources**
-- [crates/fumox-core/src/parsers/mod.rs:1-120](file://crates/fumox-core/src/parsers/mod.rs#L1-L120)
-- [crates/fumox-core/src/parsers/ss.rs:1-60](file://crates/fumox-core/src/parsers/ss.rs#L1-L60)
-- [crates/fumox-core/src/parsers/uri.rs:1-120](file://crates/fumox-core/src/parsers/uri.rs#L1-L120)
-- [crates/fumox-core/src/parsers/vmesh.rs:1-100](file://crates/fumox-core/src/parsers/vmesh.rs#L1-L100)
-- [crates/fumox-core/src/formats/mod.rs:1-30](file://crates/fumox-core/src/formats/mod.rs#L1-L30)
+- [crates/fumox-core/src/parsers/mod.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L120)
+- [crates/fumox-core/src/parsers/ss.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L1-L60)
+- [crates/fumox-core/src/parsers/uri.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L1-L120)
+- [crates/fumox-core/src/parsers/vmesh.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L1-L100)
+- [crates/fumox-core/src/formats/mod.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L30)
 
 ### Output Formatting and Profile Rendering
 Output formatting turns normalized `ProxyEntry` rows into what subscribers actually consume. Plain subscription responses use the profile's configured output format directly. For structured outputs, the encoder first filters out protocols that cannot be expressed, then deduplicates displayed names before delegating to format-specific serializers.
@@ -214,7 +214,7 @@ Important concepts:
 - Network-related keys such as `type`, `network`, and vmess alter ID are normalized between Clash and sing-box outputs so they remain coherent with deduplication logic.
 
 **Section sources**
-- [crates/fumox-core/src/formats/mod.rs:1-140](file://crates/fumox-core/src/formats/mod.rs#L1-L140)
+- [crates/fumox-core/src/formats/mod.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L140)
 
 ### Source Management and Background Fetching
 Sources represent remote or local feed URLs that feed the system. The fetcher implements secure HTTP download with URL-length caps, redirect limits, response-size caps, exponential backoff, and reattempt gating. Its failure classifications map directly into the journal vocabulary: network, HTTP server, HTTP client, or response too large.
@@ -237,8 +237,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/fetcher.rs:1-90](file://crates/fumox-server/src/fetcher.rs#L1-L90)
-- [crates/fumox-server/src/scheduler.rs:35-120](file://crates/fumox-server/src/scheduler.rs#L35-L120)
+- [crates/fumox-server/src/fetcher.rs:1-90](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L90)
+- [crates/fumox-server/src/scheduler.rs:35-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L35-L120)
 
 Configuration and operational notes:
 
@@ -250,25 +250,25 @@ Configuration and operational notes:
 - Retention sweeps keep historical fetch and probe journals from growing without bound.
 
 **Section sources**
-- [crates/fumox-server/src/fetcher.rs:1-160](file://crates/fumox-server/src/fetcher.rs#L1-L160)
-- [crates/fumox-server/src/scheduler.rs:1-200](file://crates/fumox-server/src/scheduler.rs#L1-L200)
-- [crates/fumox-core/src/models.rs:120-170](file://crates/fumox-core/src/models.rs#L120-L170)
+- [crates/fumox-server/src/fetcher.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L160)
+- [crates/fumox-server/src/scheduler.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L200)
+- [crates/fumox-core/src/models.rs:120-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L120-L170)
 
 ### Processing Pipelines
 A pipeline defines how sources and profiles shape the final subscription. It validates strictly at save time, ensuring schema stability for both ingestion and serving.
 
 Pipeline stage order:
 
-1. Parse — already happens during ingestion.
-2. Filter — protocol, ASN, Cloudflare trace, location, warp state, and insecure-TLS toggles.
-3. Drop — remove rows completely rather than hiding them.
-4. Rename — apply display-name templates.
-5. Geo-enrich — add and compose geographic information into metadata used downstream.
-6. Health-filter — exclude rows by health status defensively.
-7. Merge and deduplicate — combine multiple source contributions using fingerprints and policy.
-8. Sort — deterministic ordering.
-9. Limit — cap final row count before encoding.
-10. Encode — produce the subscribed document.
+1. Parse: already happens during ingestion.
+2. Filter: protocol, ASN, Cloudflare trace, location, warp state, and insecure-TLS toggles.
+3. Drop: remove rows completely rather than hiding them.
+4. Rename: apply display-name templates.
+5. Geo-enrich: add and compose geographic information into metadata used downstream.
+6. Health-filter: exclude rows by health status defensively.
+7. Merge and deduplicate: combine multiple source contributions using fingerprints and policy.
+8. Sort: deterministic ordering.
+9. Limit: cap final row count before encoding.
+10. Encode: produce the subscribed document.
 
 Operational guidance:
 
@@ -277,7 +277,7 @@ Operational guidance:
 - The served output size is governed by `limit`, separate from ingestion storage decisions.
 
 **Section sources**
-- [crates/fumox-server/src/pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
+- [crates/fumox-server/src/pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
 
 ### Two-Stage Health Checking via T1 and meow-rs
 The probe separates liveness from tunnel correctness:
@@ -308,12 +308,12 @@ Important behaviors:
 - All lifecycle state, including quarantine schedules, persists in SQLite so the daemon survives restarts.
 
 **Diagram sources**
-- [crates/fumox-core/src/models.rs:40-120](file://crates/fumox-core/src/models.rs#L40-L120)
-- [crates/fumox-probe/src/main.rs:1-120](file://crates/fumox-probe/src/main.rs#L1-L120)
+- [crates/fumox-core/src/models.rs:40-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L40-L120)
+- [crates/fumox-probe/src/main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L120)
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:40-120](file://crates/fumox-core/src/models.rs#L40-L120)
-- [crates/fumox-probe/src/main.rs:1-200](file://crates/fumox-probe/src/main.rs#L1-L200)
+- [crates/fumox-core/src/models.rs:40-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L40-L120)
+- [crates/fumox-probe/src/main.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L200)
 
 ### GeoLite2 Enrichment
 Geo enrichment connects a proxy host to MaxMind GeoLite2 City and ASN databases. It resolves domains through the shared SSRF resolver, vetting addresses before lookup, and caches facts per host to avoid repeating expensive DNS and file reads.
@@ -331,9 +331,9 @@ Configuration tips:
 - The container volume default mounts a shared geo directory, so files dropped into the image-default path may not be read unless overridden correctly.
 
 **Section sources**
-- [README.md:35-78](file://README.md#L35-L78)
-- [crates/fumox-core/src/geo.rs:1-60](file://crates/fumox-core/src/geo.rs#L1-L60)
-- [crates/fumox-core/src/geo.rs:60-140](file://crates/fumox-core/src/geo.rs#L60-L140)
+- [README.md:35-78](https://github.com/viktor45/fumox/blob/main/README.md#L35-L78)
+- [crates/fumox-core/src/geo.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L60)
+- [crates/fumox-core/src/geo.rs:60-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L60-L140)
 
 ### Admin Panel Authentication and Interfaces
 The admin panel provides a separate loopback listener, SSR templates, localization, theme handling, CSRF validation, and per-IP login and admin rate limiters. Access requires an admin token; if it is empty or explicitly disabled, the router stays alive but answers 404 for admin requests.
@@ -346,9 +346,9 @@ Security essentials:
 - Live configuration changes update the in-process view without restarting, while frozen security-sensitive values such as HMAC keys and rate limiters require care.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:100-170](file://crates/fumox-server/src/main.rs#L100-L170)
-- [crates/fumox-server/src/admin/mod.rs:1-140](file://crates/fumox-server/src/admin/mod.rs#L1-L140)
-- [README.md:62-90](file://README.md#L62-L90)
+- [crates/fumox-server/src/main.rs:100-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L100-L170)
+- [crates/fumox-server/src/admin/mod.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L140)
+- [README.md:62-90](https://github.com/viktor45/fumox/blob/main/README.md#L62-L90)
 
 ### Real-Time Event Streaming
 The admin panel subscribes to fetch lifecycle events pushed by the scheduler. Events include queued, started, done, and failed notifications carrying identifiers, outcomes, error buckets, timing, and proxy counts.
@@ -359,7 +359,7 @@ Design note:
 - The broadcast channel has limited buffering; dropped events are tolerated because page loads and polls refresh the authoritative state.
 
 **Section sources**
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
 
 ### Settings Editing
 Settings editing reads the resolved config path, detects writability, exposes the current merged configuration through the admin UI, and writes edited TOML while preserving structure. It refreshes `AdminState::live_config` after successful saves so subsequent pages and API accessors see the updated values immediately.
@@ -371,7 +371,7 @@ Usage pointers:
 - Creating a defaults-initialized file is offered when the original file is absent but writable.
 
 **Section sources**
-- [crates/fumox-server/src/admin/mod.rs:140-250](file://crates/fumox-server/src/admin/mod.rs#L140-L250)
+- [crates/fumox-server/src/admin/mod.rs:140-250](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L140-L250)
 
 ### Import/Export Tools
 Import functions accept structured payloads and route them through Fumox ingestion paths. Export functionality covers both admin-driven bulk export and the public capability-token endpoints described below.
@@ -382,7 +382,7 @@ Operational notes:
 - Rotating the token in the admin panel changes the effective URL for existing clients only after they revisit or use a new link.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:115-140](file://crates/fumox-server/src/main.rs#L115-L140)
+- [crates/fumox-server/src/main.rs:115-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L115-L140)
 
 ### Public Export Endpoints for Healthy or Verified-Ready Proxies
 Two public endpoints provide filtered snapshots for external consumers:
@@ -400,8 +400,8 @@ Important guidance:
 - Rotate the token through the admin panel when you need to invalidate previously published export links.
 
 **Section sources**
-- [crates/fumox-server/src/serve.rs:1-60](file://crates/fumox-server/src/serve.rs#L1-L60)
-- [crates/fumox-server/src/main.rs:115-140](file://crates/fumox-server/src/main.rs#L115-L140)
+- [crates/fumox-server/src/serve.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L60)
+- [crates/fumox-server/src/main.rs:115-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L115-L140)
 
 ## Dependency Analysis
 ```mermaid
@@ -432,11 +432,11 @@ Potential risks:
 - Overly aggressive forced-refresh activity can hit scheduler channel capacity; sends use bounded send semantics so excess clicks are dropped.
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:60-180](file://crates/fumox-server/src/main.rs#L60-L180)
-- [crates/fumox-server/src/serve.rs:1-80](file://crates/fumox-server/src/serve.rs#L1-L80)
-- [crates/fumox-server/src/scheduler.rs:1-70](file://crates/fumox-server/src/scheduler.rs#L1-L70)
-- [crates/fumox-server/src/events.rs:1-40](file://crates/fumox-server/src/events.rs#L1-L40)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-server/src/main.rs:60-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L60-L180)
+- [crates/fumox-server/src/serve.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L80)
+- [crates/fumox-server/src/scheduler.rs:1-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L70)
+- [crates/fumox-server/src/events.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L40)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
 
 ## Performance Considerations
 - Parser and serializer caps prevent malicious feeds from allocating unlimited memory or database rows.
@@ -464,13 +464,13 @@ When diagnosing a feature failure, begin by isolating which stage the data fails
 | Proxy stays `unknown` | Tunnel-only protocols, probe cycle cadence, meow-rs availability | `tuic`/`mieru`, outage of meow-rs, quarantine/unverified path |
 
 **Section sources**
-- [crates/fumox-server/src/fetcher.rs:40-140](file://crates/fumox-server/src/fetcher.rs#L40-L140)
-- [crates/fumox-server/src/scheduler.rs:150-250](file://crates/fumox-server/src/scheduler.rs#L150-L250)
-- [crates/fumox-core/src/geo.rs:1-40](file://crates/fumox-core/src/geo.rs#L1-L40)
-- [README.md:62-90](file://README.md#L62-L90)
-- [crates/fumox-core/src/models.rs:80-120](file://crates/fumox-core/src/models.rs#L80-L120)
+- [crates/fumox-server/src/fetcher.rs:40-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L40-L140)
+- [crates/fumox-server/src/scheduler.rs:150-250](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L150-L250)
+- [crates/fumox-core/src/geo.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L40)
+- [README.md:62-90](https://github.com/viktor45/fumox/blob/main/README.md#L62-L90)
+- [crates/fumox-core/src/models.rs:80-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L120)
 
 ## Conclusion
-Fumox composes ingestion, normalization, pipeline shaping, enrichment, periodic health checking, and multi-format output around a small shared model surface. The strongest practical boundary to understand is that a proxy's stored identity and wire form are normalized into `ProxyEntry`, then transformed independently during ingestion and again during serving. Source feeds are guarded against abuse, health states evolve across two well-defined stages, and the admin panel exposes most lifecycle controls with safe defaults—especially when deployed behind a properly configured reverse proxy.
+Fumox composes ingestion, normalization, pipeline shaping, enrichment, periodic health checking, and multi-format output around a small shared model surface. The strongest practical boundary to understand is that a proxy's stored identity and wire form are normalized into `ProxyEntry`, then transformed independently during ingestion and again during serving. Source feeds are guarded against abuse, health states evolve across two well-defined stages, and the admin panel exposes most lifecycle controls with safe defaults, especially when deployed behind a properly configured reverse proxy.
 
 For deeper investigation, start from the user guide or README for deployment and configuration context, then drill into the relevant feature module listed in the table. The codebase keeps protocol parsing, output serialization, background scheduling, health checking, and administration in clearly separated files, making it possible to reason about inbound feed issues separately from outbound subscriber behavior and operator-facing administration.

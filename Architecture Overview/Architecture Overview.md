@@ -2,28 +2,28 @@
 
 <cite>
 **Referenced Files in This Document**
-- [Cargo.toml](file://Cargo.toml)
-- [README.md](file://README.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
-- [docker/quadlet/fumox-pod.yaml](file://docker/quadlet/fumox-pod.yaml)
-- [crates/fumox-core/Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [crates/fumox-probe/Cargo.toml](file://crates/fumox-probe/Cargo.toml)
-- [crates/fumox-core/src/lib.rs](file://crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/models.rs](file://crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
-- [crates/fumox-server/src/ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [crates/fumox-server/src/pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [crates/fumox-server/src/geo_backfill.rs](file://crates/fumox-server/src/geo_backfill.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [crates/fumox-probe/src/t1.rs](file://crates/fumox-probe/src/t1.rs)
-- [crates/fumox-probe/src/clash.rs](file://crates/fumox-probe/src/clash.rs)
-- [crates/fumox-probe/src/meow.rs](file://crates/fumox-probe/src/meow.rs)
-- [crates/fumox-probe/src/speed.rs](file://crates/fumox-probe/src/speed.rs)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [docker/quadlet/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
+- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [crates/fumox-probe/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
+- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [crates/fumox-core/src/repo/proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
+- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [crates/fumox-server/src/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [crates/fumox-server/src/geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [crates/fumox-probe/src/t1.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs)
+- [crates/fumox-probe/src/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs)
+- [crates/fumox-probe/src/meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
+- [crates/fumox-probe/src/speed.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs)
 </cite>
 
 ## Table of Contents
@@ -69,10 +69,10 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-9](file://Cargo.toml#L1-L9)
-- [crates/fumox-core/Cargo.toml:1-57](file://crates/fumox-core/Cargo.toml#L1-L57)
-- [crates/fumox-server/Cargo.toml:1-45](file://crates/fumox-server/Cargo.toml#L1-L45)
-- [crates/fumox-probe/Cargo.toml:1-33](file://crates/fumox-probe/Cargo.toml#L1-L33)
+- [Cargo.toml:1-9](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L9)
+- [crates/fumox-core/Cargo.toml:1-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
+- [crates/fumox-server/Cargo.toml:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
+- [crates/fumox-probe/Cargo.toml:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
 
 ## Project Structure
 
@@ -96,7 +96,7 @@ graph TB
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-9](file://Cargo.toml#L1-L9)
+- [Cargo.toml:1-9](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L9)
 
 ### Crate Responsibilities
 
@@ -109,10 +109,10 @@ graph TB
 The root Docker and deployment artifacts provide images, quadlet definitions, Kubernetes manifests, and optional Nginx and meow-rs service helpers, but Fumox itself is a pure Rust binary without an embedded web framework beyond Axum.
 
 **Section sources**
-- [Cargo.toml:1-141](file://Cargo.toml#L1-L141)
-- [crates/fumox-core/Cargo.toml:1-57](file://crates/fumox-core/Cargo.toml#L1-L57)
-- [crates/fumox-server/Cargo.toml:1-45](file://crates/fumox-server/Cargo.toml#L1-L45)
-- [crates/fumox-probe/Cargo.toml:1-33](file://crates/fumox-probe/Cargo.toml#L1-L33)
+- [Cargo.toml:1-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L141)
+- [crates/fumox-core/Cargo.toml:1-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
+- [crates/fumox-server/Cargo.toml:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
+- [crates/fumox-probe/Cargo.toml:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
 
 ## Core Components
 
@@ -178,20 +178,20 @@ classDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/lib.rs:3-25](file://crates/fumox-core/src/lib.rs#L3-L25)
-- [crates/fumox-core/src/models.rs:1-200](file://crates/fumox-core/src/models.rs#L1-L200)
-- [crates/fumox-core/src/repo/proxies.rs:1-150](file://crates/fumox-core/src/repo/proxies.rs#L1-L150)
+- [crates/fumox-core/src/lib.rs:3-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L25)
+- [crates/fumox-core/src/models.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L200)
+- [crates/fumox-core/src/repo/proxies.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L150)
 
 **Section sources**
-- [crates/fumox-core/src/lib.rs:3-25](file://crates/fumox-core/src/lib.rs#L3-L25)
-- [crates/fumox-core/Cargo.toml:1-57](file://crates/fumox-core/Cargo.toml#L1-L57)
+- [crates/fumox-core/src/lib.rs:3-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L25)
+- [crates/fumox-core/Cargo.toml:1-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
 
 ### Subscription Models and Health Lifecycle
 
 The `models` module centralizes two important concepts:
 
-1. **Scheme selection** — A single canonical list maps wire spellings like `vless`, `vmess`, `trojan`, `ss`, `hysteria2`, `tuic`, `mieru`, `socks5`, `naive`, `snell`, and `anytls` into an enum. Some schemes have aliases; TUIC and Mieru are explicitly marked non-probable because they are UDP-only and bypass T2 validation, remaining permanently classified as unknown by health filtering.
-2. **Proxy lifecycle** — Five statuses form the state machine:
+1. **Scheme selection**: a single canonical list maps wire spellings like `vless`, `vmess`, `trojan`, `ss`, `hysteria2`, `tuic`, `mieru`, `socks5`, `naive`, `snell`, and `anytls` into an enum. Some schemes have aliases; TUIC and Mieru are explicitly marked non-probable because they are UDP-only and bypass T2 validation, remaining permanently classified as unknown by health filtering.
+2. **Proxy lifecycle**: five statuses form the state machine:
    - `unknown`: initial or reset.
    - `alive`: T1 passed; waiting for confirmed T2.
    - `ready`: T1 alive and last T2 success within the configured freshness window.
@@ -214,14 +214,14 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/models.rs:60-150](file://crates/fumox-core/src/models.rs#L60-L150)
-- [crates/fumox-core/src/repo/proxies.rs:1-60](file://crates/fumox-core/src/repo/proxies.rs#L1-L60)
+- [crates/fumox-core/src/models.rs:60-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L60-L150)
+- [crates/fumox-core/src/repo/proxies.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L60)
 
 The full set of fields in `ProxyRow` extends these base states with timing, failure counters, speed measurements, egress metadata, GeoIP facts, and backfill tracking. Importantly, most mutable proxy fields are updated during source reconciliation, whereas lifecycle ownership remains with the probe process and the repository helper methods that apply fail ladder transitions.
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:1-200](file://crates/fumox-core/src/models.rs#L1-L200)
-- [crates/fumox-core/src/repo/proxies.rs:1-150](file://crates/fumox-core/src/repo/proxies.rs#L1-L150)
+- [crates/fumox-core/src/models.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L200)
+- [crates/fumox-core/src/repo/proxies.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L150)
 
 ## Architecture Overview
 
@@ -255,9 +255,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:1-200](file://crates/fumox-server/src/main.rs#L1-L200)
-- [crates/fumox-server/src/events.rs:1-200](file://crates/fumox-server/src/events.rs#L1-L200)
-- [crates/fumox-probe/src/main.rs:1-150](file://crates/fumox-probe/src/main.rs#L1-L150)
+- [crates/fumox-server/src/main.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L200)
+- [crates/fumox-server/src/events.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L200)
+- [crates/fumox-probe/src/main.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L150)
 
 ### High-Level Deployment Model
 
@@ -286,9 +286,9 @@ flowchart TB
 ```
 
 **Diagram sources**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/quadlet/fumox-pod.yaml](file://docker/quadlet/fumox-pod.yaml)
-- [crates/fumox-server/src/main.rs:100-200](file://crates/fumox-server/src/main.rs#L100-L200)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/quadlet/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
+- [crates/fumox-server/src/main.rs:100-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L100-L200)
 
 ### Technology Stack Decisions
 
@@ -306,7 +306,7 @@ flowchart TB
 | Observability | tracing + tracing-subscriber | Structured logging initialized early with filter levels per component. |
 
 **Section sources**
-- [Cargo.toml:10-141](file://Cargo.toml#L10-L141)
+- [Cargo.toml:10-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L10-L141)
 
 ## Detailed Component Analysis
 
@@ -339,7 +339,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:1-200](file://crates/fumox-server/src/main.rs#L1-L200)
+- [crates/fumox-server/src/main.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L200)
 
 The server keeps several coordination channels:
 
@@ -348,7 +348,7 @@ The server keeps several coordination channels:
 - Scheduler-owned state tracking in-flight source names and concurrency limits.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:1-200](file://crates/fumox-server/src/main.rs#L1-L200)
+- [crates/fumox-server/src/main.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L200)
 
 ### Repository Pattern
 
@@ -373,12 +373,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/repo/proxies.rs:1-150](file://crates/fumox-core/src/repo/proxies.rs#L1-L150)
+- [crates/fumox-core/src/repo/proxies.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L150)
 
 This pattern gives the server predictable semantics for data ingestion and keeps lifecycle mutation separate from normalization.
 
 **Section sources**
-- [crates/fumox-core/src/repo/proxies.rs:1-150](file://crates/fumox-core/src/repo/proxies.rs#L1-L150)
+- [crates/fumox-core/src/repo/proxies.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L150)
 
 ### Event Bus and Administrative API
 
@@ -406,14 +406,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
-- [crates/fumox-server/src/main.rs:80-200](file://crates/fumox-server/src/main.rs#L80-L200)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
+- [crates/fumox-server/src/main.rs:80-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L80-L200)
 
 The exact handlers for import/export, logs, pipeline, probe inspection, profiles, proxies, settings, and sources reside under `src/admin/handlers/` and render or operate on core models through shared repositories.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:120-200](file://crates/fumox-server/src/main.rs#L120-L200)
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
+- [crates/fumox-server/src/main.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L120-L200)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
 
 ### Processing Pipelines
 
@@ -435,15 +435,15 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [crates/fumox-server/src/pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [crates/fumox-core/src/ingest.rs](file://crates/fumox-core/src/ingest.rs)
+- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [crates/fumox-server/src/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [crates/fumox-core/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
 
 Pipeline editing is exposed through the admin panel alongside previews, row renaming, dropping rows, and output rendering for Clash and sing-box-compatible subscriptions.
 
 **Section sources**
-- [crates/fumox-server/src/ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [crates/fumox-server/src/pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
+- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [crates/fumox-server/src/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
 
 ### Geolocation Backfill
 
@@ -463,16 +463,16 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/geo.rs](file://crates/fumox-core/src/geo.rs)
-- [crates/fumox-core/src/repo/proxies.rs:20-70](file://crates/fumox-core/src/repo/proxies.rs#L20-L70)
-- [crates/fumox-server/src/geo_backfill.rs](file://crates/fumox-server/src/geo_backfill.rs)
-- [crates/fumox-server/src/geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
+- [crates/fumox-core/src/geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [crates/fumox-core/src/repo/proxies.rs:20-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L20-L70)
+- [crates/fumox-server/src/geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
+- [crates/fumox-server/src/geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
 
 When an IP lookup fails transiently, the repository stores `None` geo facts without overwriting previously stored data, preserving resilience against DNS or GeoIP outages.
 
 **Section sources**
-- [crates/fumox-core/src/repo/proxies.rs:20-70](file://crates/fumox-core/src/repo/proxies.rs#L20-L70)
-- [crates/fumox-server/src/geo_backfill.rs](file://crates/fumox-server/src/geo_backfill.rs)
+- [crates/fumox-core/src/repo/proxies.rs:20-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L20-L70)
+- [crates/fumox-server/src/geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
 
 ### Health Check Daemons: T1 and T2
 
@@ -494,7 +494,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-150](file://crates/fumox-probe/src/main.rs#L1-L150)
+- [crates/fumox-probe/src/main.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L150)
 
 #### T1 Pass
 
@@ -529,18 +529,18 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-150](file://crates/fumox-probe/src/main.rs#L1-L150)
+- [crates/fumox-probe/src/main.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L150)
 
 #### Speed Measurements
 
 Speed measurement streams response bytes incrementally and aggregates throughput metrics without storing payloads on disk. These values populate `speed_mbps`, `speed_at`, and associated egress trace fields.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-150](file://crates/fumox-probe/src/main.rs#L1-L150)
-- [crates/fumox-probe/src/t1.rs](file://crates/fumox-probe/src/t1.rs)
-- [crates/fumox-probe/src/meow.rs](file://crates/fumox-probe/src/meow.rs)
-- [crates/fumox-probe/src/speed.rs](file://crates/fumox-probe/src/speed.rs)
-- [crates/fumox-probe/src/clash.rs](file://crates/fumox-probe/src/clash.rs)
+- [crates/fumox-probe/src/main.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L150)
+- [crates/fumox-probe/src/t1.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs)
+- [crates/fumox-probe/src/meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
+- [crates/fumox-probe/src/speed.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs)
+- [crates/fumox-probe/src/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs)
 
 ### Source Ingestion Flow
 
@@ -566,11 +566,11 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [crates/fumox-server/src/ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [crates/fumox-core/src/parsers/](file://crates/fumox-core/src/parsers/mod.rs)
-- [crates/fumox-core/src/formats/](file://crates/fumox-core/src/formats/mod.rs)
+- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [crates/fumox-server/src/fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [crates/fumox-core/src/parsers/](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [crates/fumox-core/src/formats/](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
 
 ## Dependency Analysis
 
@@ -592,10 +592,10 @@ graph LR
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-9](file://Cargo.toml#L1-L9)
-- [crates/fumox-core/Cargo.toml:33-57](file://crates/fumox-core/Cargo.toml#L33-L57)
-- [crates/fumox-server/Cargo.toml:8-45](file://crates/fumox-server/Cargo.toml#L8-L45)
-- [crates/fumox-probe/Cargo.toml:8-33](file://crates/fumox-probe/Cargo.toml#L8-L33)
+- [Cargo.toml:1-9](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L9)
+- [crates/fumox-core/Cargo.toml:33-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L33-L57)
+- [crates/fumox-server/Cargo.toml:8-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L8-L45)
+- [crates/fumox-probe/Cargo.toml:8-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L8-L33)
 
 ### Cross-Crate Boundary Rules
 
@@ -635,14 +635,14 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/lib.rs:3-25](file://crates/fumox-core/src/lib.rs#L3-L25)
+- [crates/fumox-core/src/lib.rs:3-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L25)
 
 **Section sources**
-- [Cargo.toml:1-141](file://Cargo.toml#L1-L141)
-- [crates/fumox-core/Cargo.toml:1-57](file://crates/fumox-core/Cargo.toml#L1-L57)
-- [crates/fumox-server/Cargo.toml:1-45](file://crates/fumox-server/Cargo.toml#L1-L45)
-- [crates/fumox-probe/Cargo.toml:1-33](file://crates/fumox-probe/Cargo.toml#L1-L33)
-- [crates/fumox-core/src/lib.rs:3-25](file://crates/fumox-core/src/lib.rs#L3-L25)
+- [Cargo.toml:1-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L141)
+- [crates/fumox-core/Cargo.toml:1-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
+- [crates/fumox-server/Cargo.toml:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
+- [crates/fumox-probe/Cargo.toml:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
+- [crates/fumox-core/src/lib.rs:3-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L25)
 
 ## Performance Considerations
 
@@ -688,7 +688,7 @@ Common diagnostic paths include:
 The health-check mode connects to the database early and returns a plain health status, making it suitable for container orchestrators.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:20-120](file://crates/fumox-server/src/main.rs#L20-L120)
+- [crates/fumox-server/src/main.rs:20-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L20-L120)
 
 ### Source Ingestion Problems
 
@@ -703,9 +703,9 @@ Symptoms include empty subscriptions, stale proxies, or missing GeoIP data. Chec
 Use the admin pipeline preview and fetch logs to inspect intermediate transformations and raw line visibility before secrets are redacted by the debug formatter.
 
 **Section sources**
-- [crates/fumox-core/src/repo/proxies.rs:1-150](file://crates/fumox-core/src/repo/proxies.rs#L1-L150)
-- [crates/fumox-server/src/ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [crates/fumox-server/src/redact.rs](file://crates/fumox-server/src/redact.rs)
+- [crates/fumox-core/src/repo/proxies.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L150)
+- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [crates/fumox-server/src/redact.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/redact.rs)
 
 ### Unexpected Proxy Lifecycle State
 
@@ -729,12 +729,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/models.rs:120-180](file://crates/fumox-core/src/models.rs#L120-L180)
-- [crates/fumox-core/src/repo/proxies.rs:1-60](file://crates/fumox-core/src/repo/proxies.rs#L1-L60)
+- [crates/fumox-core/src/models.rs:120-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L120-L180)
+- [crates/fumox-core/src/repo/proxies.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L60)
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:60-180](file://crates/fumox-core/src/models.rs#L60-L180)
-- [crates/fumox-core/src/repo/proxies.rs:1-60](file://crates/fumox-core/src/repo/proxies.rs#L1-L60)
+- [crates/fumox-core/src/models.rs:60-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L60-L180)
+- [crates/fumox-core/src/repo/proxies.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L60)
 
 ### meow-rs Availability Issues
 
@@ -747,7 +747,7 @@ The probe recognizes short-lived unavailability separately from total engine out
 If all tunnel checks become unreliable despite healthy transports, inspect the batch unavailability tracking, last successful `/version` or liveness indicator, and the scheduled backoff period.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-150](file://crates/fumox-probe/src/main.rs#L1-L150)
+- [crates/fumox-probe/src/main.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L150)
 
 ## Conclusion
 

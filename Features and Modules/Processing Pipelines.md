@@ -2,13 +2,13 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [handlers/pipeline.rs](file://crates/fumox-server/src/admin/handlers/pipeline.rs)
-- [pipeline_editor.rs](file://crates/fumox-server/src/admin/pipeline_editor.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [ingest.rs](file://crates/fumox-core/src/ingest.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [handlers/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs)
+- [pipeline_editor.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
 </cite>
 
 ## Table of Contents
@@ -34,9 +34,9 @@ At a high level:
 - **The server** parses data through ingestion rules, runs the merged pipeline per source, merges results globally, deduplicates by fingerprint, sorts, applies the final count cap, and encodes the requested subscription format.
 
 **Section sources**
-- [README.md:1-60](file://README.md#L1-L60)
-- [USERGUIDE.md:1-120](file://USERGUIDE.md#L1-L120)
-- [models.rs:1-210](file://crates/fumox-core/src/models.rs#L1-L210)
+- [README.md:1-60](https://github.com/viktor45/fumox/blob/main/README.md#L1-L60)
+- [USERGUIDE.md:1-120](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1-L120)
+- [models.rs:1-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L210)
 
 ## Project Structure
 The processing pipeline lives across several crates and modules:
@@ -62,16 +62,16 @@ graph TB
 ```
 
 **Diagram sources**
-- [README.md:20-60](file://README.md#L20-L60)
-- [USERGUIDE.md:80-130](file://USERGUIDE.md#L80-L130)
-- [pipeline.rs:944-1008](file://crates/fumox-server/src/pipeline.rs#L944-L1008)
-- [pipeline.rs:1289-1303](file://crates/fumox-server/src/pipeline.rs#L1289-L1303)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [README.md:20-60](https://github.com/viktor45/fumox/blob/main/README.md#L20-L60)
+- [USERGUIDE.md:80-130](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L80-L130)
+- [pipeline.rs:944-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L944-L1008)
+- [pipeline.rs:1289-1303](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1289-L1303)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 **Section sources**
-- [pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
-- [pipeline_editor.rs:1-60](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L60)
-- [handlers/pipeline.rs:1-35](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L35)
+- [pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
+- [pipeline_editor.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L60)
+- [handlers/pipeline.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L35)
 
 ## Core Components
 
@@ -148,19 +148,19 @@ classDiagram
 ```
 
 **Diagram sources**
-- [pipeline.rs:988-1008](file://crates/fumox-server/src/pipeline.rs#L988-L1008)
-- [pipeline.rs:1289-1357](file://crates/fumox-server/src/pipeline.rs#L1289-L1357)
-- [pipeline.rs:40-62](file://crates/fumox-server/src/pipeline.rs#L40-L62)
-- [pipeline.rs:88-105](file://crates/fumox-server/src/pipeline.rs#L88-L105)
-- [pipeline.rs:106-131](file://crates/fumox-server/src/pipeline.rs#L106-L131)
-- [pipeline.rs:375-460](file://crates/fumox-server/src/pipeline.rs#L375-L460)
+- [pipeline.rs:988-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L988-L1008)
+- [pipeline.rs:1289-1357](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1289-L1357)
+- [pipeline.rs:40-62](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L40-L62)
+- [pipeline.rs:88-105](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L88-L105)
+- [pipeline.rs:106-131](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L106-L131)
+- [pipeline.rs:375-460](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L375-L460)
 
 **Section sources**
-- [pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
-- [pipeline.rs:682-732](file://crates/fumox-server/src/pipeline.rs#L682-L732)
-- [pipeline.rs:750-875](file://crates/fumox-server/src/pipeline.rs#L750-L875)
-- [models.rs:12-40](file://crates/fumox-core/src/models.rs#L12-L40)
-- [models.rs:201-340](file://crates/fumox-core/src/models.rs#L201-L340)
+- [pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
+- [pipeline.rs:682-732](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L682-L732)
+- [pipeline.rs:750-875](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L750-L875)
+- [models.rs:12-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L40)
+- [models.rs:201-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L201-L340)
 
 ## Architecture Overview
 The processing flow has two closely related paths: ingestion and request serving.
@@ -187,10 +187,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:80-130](file://USERGUIDE.md#L80-L130)
-- [pipeline.rs:982-1008](file://crates/fumox-server/src/pipeline.rs#L982-L1008)
-- [pipeline.rs:1289-1303](file://crates/fumox-server/src/pipeline.rs#L1289-L1303)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [USERGUIDE.md:80-130](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L80-L130)
+- [pipeline.rs:982-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L982-L1008)
+- [pipeline.rs:1289-1303](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1289-L1303)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 ## Detailed Component Analysis
 
@@ -227,10 +227,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:982-1008](file://crates/fumox-server/src/pipeline.rs#L982-L1008)
-- [pipeline.rs:1011-1090](file://crates/fumox-server/src/pipeline.rs#L1011-L1090)
-- [pipeline.rs:1289-1303](file://crates/fumox-server/src/pipeline.rs#L1289-L1303)
-- [pipeline.rs:1305-1357](file://crates/fumox-server/src/pipeline.rs#L1305-L1357)
+- [pipeline.rs:982-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L982-L1008)
+- [pipeline.rs:1011-1090](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1011-L1090)
+- [pipeline.rs:1289-1303](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1289-L1303)
+- [pipeline.rs:1305-1357](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1305-L1357)
 
 #### Where empty inputs are handled
 Empty or null pipeline values resolve to the default pass-through pipeline rather than failing. An empty object `{}` has the same effect: it means “pass through and deduplicate by fingerprint.” Unknown top-level keys still fail validation.
@@ -243,10 +243,10 @@ There are two important concepts:
 2. **Source dry run**: The admin panel also exposes a source-level dry run that shows what was fetched and parsed, how many were kept, skipped, or errored. Dry-run output focuses on fetching/validation results for a single source, while pipeline preview focuses on rule compilation and the generated pipeline JSON.
 
 **Section sources**
-- [pipeline.rs:944-1008](file://crates/fumox-server/src/pipeline.rs#L944-L1008)
-- [pipeline.rs:1289-1357](file://crates/fumox-server/src/pipeline.rs#L1289-L1357)
-- [handlers/pipeline.rs:1-35](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L35)
-- [USERGUIDE.md:1112-1200](file://USERGUIDE.md#L1112-L1200)
+- [pipeline.rs:944-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L944-L1008)
+- [pipeline.rs:1289-1357](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1289-L1357)
+- [handlers/pipeline.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L35)
+- [USERGUIDE.md:1112-1200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1112-L1200)
 
 ### Profile-level and source-level pipeline composition
 A pipeline is versioned JSON stored on both source and profile objects. The profile’s pipeline overrides matching top-level sections of the source’s pipeline. This gives two levels of control:
@@ -267,13 +267,13 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [pipeline.rs:1-15](file://crates/fumox-server/src/pipeline.rs#L1-L15)
-- [pipeline.rs:40-62](file://crates/fumox-server/src/pipeline.rs#L40-L62)
-- [USERGUIDE.md:1114-1117](file://USERGUIDE.md#L1114-L1117)
+- [pipeline.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L15)
+- [pipeline.rs:40-62](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L40-L62)
+- [USERGUIDE.md:1114-1117](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1114-L1117)
 
 **Section sources**
-- [pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
-- [USERGUIDE.md:1114-1117](file://USERGUIDE.md#L1114-L1117)
+- [pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
+- [USERGUIDE.md:1114-1117](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1114-L1117)
 
 ### Pipeline editor in the admin panel
 The admin panel does not treat pipeline JSON as freeform text all the time. Instead, it builds a typed form state and renders:
@@ -312,16 +312,16 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [handlers/pipeline.rs:20-35](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L20-L35)
-- [handlers/pipeline.rs:40-116](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L40-L116)
-- [handlers/pipeline.rs:120-200](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L120-L200)
-- [pipeline_editor.rs:1-60](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L60)
-- [pipeline.rs:730-750](file://crates/fumox-server/src/pipeline.rs#L730-L750)
+- [handlers/pipeline.rs:20-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L20-L35)
+- [handlers/pipeline.rs:40-116](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L40-L116)
+- [handlers/pipeline.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L120-L200)
+- [pipeline_editor.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L60)
+- [pipeline.rs:730-750](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L730-L750)
 
 **Section sources**
-- [handlers/pipeline.rs:1-200](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L200)
-- [pipeline_editor.rs:1-120](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L120)
-- [USERGUIDE.md:1180-1200](file://USERGUIDE.md#L1180-L1200)
+- [handlers/pipeline.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L200)
+- [pipeline_editor.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L120)
+- [USERGUIDE.md:1180-1200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1180-L1200)
 
 ## Pipeline Configuration Reference
 
@@ -347,12 +347,12 @@ Notes about common semantics:
 - `health.exclude_statuses` usually starts with `quarantine` and `removed`; changing it affects which statuses reach the subscription.
 
 **Section sources**
-- [pipeline.rs:88-105](file://crates/fumox-server/src/pipeline.rs#L88-L105)
-- [pipeline.rs:159-200](file://crates/fumox-server/src/pipeline.rs#L159-L200)
-- [pipeline.rs:300-375](file://crates/fumox-server/src/pipeline.rs#L300-L375)
-- [pipeline.rs:375-460](file://crates/fumox-server/src/pipeline.rs#L375-L460)
-- [pipeline.rs:875-944](file://crates/fumox-server/src/pipeline.rs#L875-L944)
-- [USERGUIDE.md:1114-1190](file://USERGUIDE.md#L1114-L1190)
+- [pipeline.rs:88-105](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L88-L105)
+- [pipeline.rs:159-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L159-L200)
+- [pipeline.rs:300-375](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L300-L375)
+- [pipeline.rs:375-460](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L375-L460)
+- [pipeline.rs:875-944](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L875-L944)
+- [USERGUIDE.md:1114-1190](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1114-L1190)
 
 ### Rule precedence and interaction examples
 
@@ -375,8 +375,8 @@ Use `sort.by: speed` together with `limit.count`. With `desc: false`, fastest en
 Use `sort.by: source` to prefer original feed order. Use `sort.desc: true` to invert that order.
 
 **Section sources**
-- [pipeline.rs:982-1008](file://crates/fumox-server/src/pipeline.rs#L982-L1008)
-- [pipeline.rs:1289-1357](file://crates/fumox-server/src/pipeline.rs#L1289-L1357)
+- [pipeline.rs:982-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L982-L1008)
+- [pipeline.rs:1289-1357](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1289-L1357)
 
 ## Dependency Analysis
 
@@ -392,10 +392,10 @@ graph LR
 ```
 
 **Diagram sources**
-- [models.rs:12-40](file://crates/fumox-core/src/models.rs#L12-L40)
-- [pipeline.rs:1-25](file://crates/fumox-server/src/pipeline.rs#L1-L25)
-- [pipeline_editor.rs:1-40](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L40)
-- [handlers/pipeline.rs:1-20](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L20)
+- [models.rs:12-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L40)
+- [pipeline.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L25)
+- [pipeline_editor.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L40)
+- [handlers/pipeline.rs:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L20)
 
 Coupling highlights:
 - `CompiledPipeline` depends on normalized `ProxyEntry` fields, `Scheme`, `ProxyStatus`, regex compilation, and geo resolution.
@@ -408,9 +408,9 @@ Cohesion notes:
 - Admin HTTP routes stay small and focused on request/response routing.
 
 **Section sources**
-- [pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
-- [pipeline_editor.rs:1-40](file://crates/fumox-server/src/admin/pipeline_editor.rs#L1-L40)
-- [handlers/pipeline.rs:1-20](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L20)
+- [pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
+- [pipeline_editor.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L1-L40)
+- [handlers/pipeline.rs:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L20)
 
 ## Performance Considerations
 
@@ -430,11 +430,11 @@ Deduplication uses a hash set keyed by fingerprint, making duplicate detection e
 `limit.count` truncates the final list after dedup and sort, preventing very large subscription payloads when a small curated set is sufficient.
 
 **Section sources**
-- [pipeline.rs:39-62](file://crates/fumox-server/src/pipeline.rs#L39-L62)
-- [pipeline.rs:204-252](file://crates/fumox-server/src/pipeline.rs#L204-L252)
-- [pipeline.rs:1305-1357](file://crates/fumox-server/src/pipeline.rs#L1305-L1357)
-- [pipeline.rs:1360-1375](file://crates/fumox-server/src/pipeline.rs#L1360-L1375)
-- [pipeline_editor.rs:20-35](file://crates/fumox-server/src/admin/pipeline_editor.rs#L20-L35)
+- [pipeline.rs:39-62](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L39-L62)
+- [pipeline.rs:204-252](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L204-L252)
+- [pipeline.rs:1305-1357](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1305-L1357)
+- [pipeline.rs:1360-1375](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1360-L1375)
+- [pipeline_editor.rs:20-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs#L20-L35)
 
 ## Troubleshooting Guide
 
@@ -485,17 +485,17 @@ Country and egress filters are confirmatory: a missing fact is rejected by allow
 - Empty profile/country lists → no geographic selection unless configured otherwise.
 
 **Section sources**
-- [handlers/pipeline.rs:20-35](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L20-L35)
-- [pipeline.rs:730-750](file://crates/fumox-server/src/pipeline.rs#L730-L750)
-- [pipeline.rs:204-252](file://crates/fumox-server/src/pipeline.rs#L204-L252)
-- [pipeline.rs:944-1008](file://crates/fumox-server/src/pipeline.rs#L944-L1008)
-- [USERGUIDE.md:1180-1200](file://USERGUIDE.md#L1180-L1200)
+- [handlers/pipeline.rs:20-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L20-L35)
+- [pipeline.rs:730-750](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L730-L750)
+- [pipeline.rs:204-252](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L204-L252)
+- [pipeline.rs:944-1008](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L944-L1008)
+- [USERGUIDE.md:1180-1200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1180-L1200)
 
 ## Conclusion
 Fumox’s pipeline separates data ownership from presentation. Sources determine what feeds enter the system; profiles determine how those feeds are composed, filtered, and presented. Because the pipeline is versioned, strictly validated, and edited through both a typed admin builder and raw JSON fallback, administrators can compose safe defaults and per-profile overrides without losing control over unusual configurations.
 
 For most users, the practical mental model is:
 1. Keep shared filtering and discard rules close to the source when they describe what that feed contains.
-2. Put client-specific choices—countries, node names, ordering, and final counts—at the profile.
+2. Put client-specific choices, including countries, node names, ordering, and final counts, at the profile.
 3. Validate through the pipeline preview and source dry run before publishing.
 4. Watch geo, performance-sensitive filters, and large result sets carefully to avoid excessive lookups, heavy regexes, or unexpectedly empty outputs.

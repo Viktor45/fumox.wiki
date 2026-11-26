@@ -2,18 +2,18 @@
 
 <cite>
 **Referenced Files in This Document**
-- [Cargo.toml](file://Cargo.toml)
-- [Cargo.lock](file://Cargo.lock)
-- [crates/fumox-core/Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [crates/fumox-probe/Cargo.toml](file://crates/fumox-probe/Cargo.toml)
-- [crates/fumox-core/src/lib.rs](file://crates/fumox-core/src/lib.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [scripts/container-smoke.sh](file://scripts/container-smoke.sh)
-- [scripts/tests/smoke-up.test.sh](file://scripts/tests/smoke-up.test.sh)
-- [crates/fumox-core/tests/fixtures/singbox-config.json](file://crates/fumox-core/tests/fixtures/singbox-config.json)
-- [crates/fumox-core/tests/fixtures/singbox-share.json](file://crates/fumox-core/tests/fixtures/singbox-share.json)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
+- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [crates/fumox-probe/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
+- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
+- [scripts/tests/smoke-up.test.sh](https://github.com/viktor45/fumox/blob/main/scripts/tests/smoke-up.test.sh)
+- [crates/fumox-core/tests/fixtures/singbox-config.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json)
+- [crates/fumox-core/tests/fixtures/singbox-share.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json)
 </cite>
 
 ## Table of Contents
@@ -45,13 +45,13 @@ graph TB
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-6](file://Cargo.toml#L1-L6)
-- [crates/fumox-core/Cargo.toml:14-20](file://crates/fumox-core/Cargo.toml#L14-L20)
-- [crates/fumox-server/Cargo.toml:12-18](file://crates/fumox-server/Cargo.toml#L12-L18)
-- [crates/fumox-probe/Cargo.toml:12-20](file://crates/fumox-probe/Cargo.toml#L12-L20)
+- [Cargo.toml:1-6](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L6)
+- [crates/fumox-core/Cargo.toml:14-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L14-L20)
+- [crates/fumox-server/Cargo.toml:12-18](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L12-L18)
+- [crates/fumox-probe/Cargo.toml:12-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L12-L20)
 
 **Section sources**
-- [Cargo.toml:1-141](file://Cargo.toml#L1-L141)
+- [Cargo.toml:1-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L141)
 
 ## Project Structure
 At the repository root, `Cargo.toml` declares the workspace and its three members. Common package metadata such as version, edition, target Rust version, license, and cross-crate dependency versions are defined once at the workspace level; individual crate manifests opt into these values instead of repeating them.
@@ -72,7 +72,7 @@ graph LR
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-6](file://Cargo.toml#L1-L6)
+- [Cargo.toml:1-6](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L6)
 
 Key observations:
 - The workspace uses resolver `"2"`, Edition 2024, and Rust 1.98 for all members unless overridden.
@@ -80,9 +80,9 @@ Key observations:
 - `fumox-core` exposes an optional `test-util` feature to compile test helper code (for example `Source::fixture`) without pulling it into production builds. Both `fumox-server` and `fumox-probe` use this feature only in `dev-dependencies`.
 
 **Section sources**
-- [Cargo.toml:1-20](file://Cargo.toml#L1-L20)
-- [Cargo.toml:121-141](file://Cargo.toml#L121-L141)
-- [crates/fumox-core/Cargo.toml:1-26](file://crates/fumox-core/Cargo.toml#L1-L26)
+- [Cargo.toml:1-20](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L20)
+- [Cargo.toml:121-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L121-L141)
+- [crates/fumox-core/Cargo.toml:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L26)
 
 ## Core Components
 
@@ -123,8 +123,8 @@ classDiagram
 The crate also packages a custom binary called `repair_migration_checksums`, whose source resides under `examples/`. This is important for local builds: targeted test execution against that integration test does not require a prior manual build because Cargo builds bin targets before compiling the tests that rely on them.
 
 **Section sources**
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [crates/fumox-core/Cargo.toml:1-26](file://crates/fumox-core/Cargo.toml#L1-L26)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [crates/fumox-core/Cargo.toml:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L26)
 
 ### fumox-server: Axum HTTP service and admin panel
 `fumox-server` is a `main` application. Its entry point parses CLI arguments, loads merged configuration from TOML plus environment variables, initializes tracing, connects to and migrates SQLite, starts background source fetch and scheduling tasks, and binds:
@@ -158,11 +158,11 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:1-100](file://crates/fumox-server/src/main.rs#L1-L100)
+- [crates/fumox-server/src/main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L100)
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:1-100](file://crates/fumox-server/src/main.rs#L1-L100)
-- [crates/fumox-server/Cargo.toml:1-25](file://crates/fumox-server/Cargo.toml#L1-L25)
+- [crates/fumox-server/src/main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L100)
+- [crates/fumox-server/Cargo.toml:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L25)
 
 ### fumox-probe: standalone health-check process
 `fumox-probe` implements a restart-safe probe cycle:
@@ -187,11 +187,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-100](file://crates/fumox-probe/src/main.rs#L1-L100)
+- [crates/fumox-probe/src/main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L100)
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-100](file://crates/fumox-probe/src/main.rs#L1-L100)
-- [crates/fumox-probe/Cargo.toml:1-25](file://crates/fumox-probe/Cargo.toml#L1-L25)
+- [crates/fumox-probe/src/main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L100)
+- [crates/fumox-probe/Cargo.toml:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L25)
 
 ## Architecture Overview
 The runtime architecture separates responsibilities cleanly across processes and one shared library:
@@ -232,8 +232,8 @@ graph TB
 The dependency direction is deliberately one-way: server and probe both depend on core, but core does not depend on either. This makes core a stable integration contract between two independently schedulable services sharing the same storage format.
 
 **Section sources**
-- [crates/fumox-server/Cargo.toml:12-18](file://crates/fumox-server/Cargo.toml#L12-L18)
-- [crates/fumox-probe/Cargo.toml:12-20](file://crates/fumox-probe/Cargo.toml#L12-L20)
+- [crates/fumox-server/Cargo.toml:12-18](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L12-L18)
+- [crates/fumox-probe/Cargo.toml:12-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L12-L20)
 
 ## Detailed Component Analysis
 
@@ -259,12 +259,12 @@ graph LR
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-6](file://Cargo.toml#L1-L6)
-- [crates/fumox-core/Cargo.toml:14-20](file://crates/fumox-core/Cargo.toml#L14-L20)
+- [Cargo.toml:1-6](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L6)
+- [crates/fumox-core/Cargo.toml:14-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L14-L20)
 
 **Section sources**
-- [Cargo.toml:1-6](file://Cargo.toml#L1-L6)
-- [crates/fumox-core/Cargo.toml:14-20](file://crates/fumox-core/Cargo.toml#L14-L20)
+- [Cargo.toml:1-6](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L6)
+- [crates/fumox-core/Cargo.toml:14-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L14-L20)
 
 ### Internal crate dependencies and debugging
 Because smoke tests need to verify every executable that reaches production, they must exercise more than just unit paths inside libraries. Specifically:
@@ -286,8 +286,8 @@ Cross-crate debugging usually involves:
 4. Reproducing deterministically from `Cargo.lock` so transient failures due to changed transitive dependencies are ruled out first.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:1-100](file://crates/fumox-server/src/main.rs#L1-L100)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-server/src/main.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L100)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
 
 ### Test organization and shared fixtures
 The project follows conventional Rust test placement:
@@ -309,13 +309,13 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-core/tests/fixtures/singbox-config.json](file://crates/fumox-core/tests/fixtures/singbox-config.json)
-- [crates/fumox-core/tests/fixtures/singbox-share.json](file://crates/fumox-core/tests/fixtures/singbox-share.json)
+- [crates/fumox-core/tests/fixtures/singbox-config.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json)
+- [crates/fumox-core/tests/fixtures/singbox-share.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json)
 
 **Section sources**
-- [crates/fumox-core/tests/fixtures/singbox-config.json](file://crates/fumox-core/tests/fixtures/singbox-config.json)
-- [crates/fumox-core/tests/fixtures/singbox-share.json](file://crates/fumox-core/tests/fixtures/singbox-share.json)
-- [crates/fumox-core/Cargo.toml:12-20](file://crates/fumox-core/Cargo.toml#L12-L20)
+- [crates/fumox-core/tests/fixtures/singbox-config.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json)
+- [crates/fumox-core/tests/fixtures/singbox-share.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json)
+- [crates/fumox-core/Cargo.toml:12-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L12-L20)
 
 ### Docker and smoke integration
 The repository ships container-oriented smoke testing:
@@ -326,9 +326,9 @@ The repository ships container-oriented smoke testing:
 These scripts drive real containers, making them appropriate for CI smoke testing rather than ordinary `cargo test` execution.
 
 **Section sources**
-- [scripts/container-smoke.sh:1-30](file://scripts/container-smoke.sh#L1-L30)
-- [scripts/container-smoke.sh:60-128](file://scripts/container-smoke.sh#L60-L128)
-- [scripts/tests/smoke-up.test.sh:1-30](file://scripts/tests/smoke-up.test.sh#L1-L30)
+- [scripts/container-smoke.sh:1-30](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L30)
+- [scripts/container-smoke.sh:60-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L60-L128)
+- [scripts/tests/smoke-up.test.sh:1-30](https://github.com/viktor45/fumox/blob/main/scripts/tests/smoke-up.test.sh#L1-L30)
 
 ## Dependency Analysis
 
@@ -371,12 +371,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Cargo.toml:21-120](file://Cargo.toml#L21-L120)
-- [Cargo.lock](file://Cargo.lock)
+- [Cargo.toml:21-120](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L21-L120)
+- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
 
 **Section sources**
-- [Cargo.toml:21-120](file://Cargo.toml#L21-L120)
-- [Cargo.lock](file://Cargo.lock)
+- [Cargo.toml:21-120](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L21-L120)
+- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
 
 ## Performance Considerations
 - The workspace release profile enables thin LTO and binary stripping. These settings improve the size and potentially the runtime performance of every produced binary, including both server and probe builds.
@@ -412,11 +412,11 @@ Its source lives under `examples/`, but `autoexamples` is disabled because Cargo
 The shell-based smoke scripts may require `docker` or `podman`, `curl`, and `lsof`. The container smoke script creates temporary directories under `target/container-smoke` and expects the repository root to be mounted or accessible. The script test for `smoke-up.sh` substitutes all external tools, making it suitable for environments without active container engines.
 
 **Section sources**
-- [crates/fumox-probe/Cargo.toml:26-33](file://crates/fumox-probe/Cargo.toml#L26-L33)
-- [crates/fumox-server/Cargo.toml:36-45](file://crates/fumox-server/Cargo.toml#L36-L45)
-- [crates/fumox-core/Cargo.toml:1-20](file://crates/fumox-core/Cargo.toml#L1-L20)
-- [scripts/container-smoke.sh:1-25](file://scripts/container-smoke.sh#L1-L25)
-- [scripts/tests/smoke-up.test.sh:1-20](file://scripts/tests/smoke-up.test.sh#L1-L20)
+- [crates/fumox-probe/Cargo.toml:26-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L26-L33)
+- [crates/fumox-server/Cargo.toml:36-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L36-L45)
+- [crates/fumox-core/Cargo.toml:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L20)
+- [scripts/container-smoke.sh:1-25](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L25)
+- [scripts/tests/smoke-up.test.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/tests/smoke-up.test.sh#L1-L20)
 
 ## Conclusion
 Fumox is a focused three-crate workspace: a shared domain library at the center, an HTTP server and admin panel on one side, and a health-check probe on the other. This layout gives clean boundaries, encourages reusable persistence and parsing logic, and allows developers to build, test, and debug each binary independently.

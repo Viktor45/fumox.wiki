@@ -2,20 +2,20 @@
 
 <cite>
 **Referenced Files in This Document**
-- [Cargo.toml](file://Cargo.toml)
-- [crates/fumox-core/Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [crates/fumox-probe/Cargo.toml](file://crates/fumox-probe/Cargo.toml)
-- [crates/fumox-core/src/lib.rs](file://crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/bootstrap.rs](file://crates/fumox-core/src/bootstrap.rs)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/models.rs](file://crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/mod.rs](file://crates/fumox-core/src/repo/mod.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
-- [crates/fumox-server/src/admin/mod.rs](file://crates/fumox-server/src/admin/mod.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [crates/fumox-probe/src/meow.rs](file://crates/fumox-probe/src/meow.rs)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [crates/fumox-probe/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
+- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [crates/fumox-core/src/bootstrap.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [crates/fumox-core/src/repo/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [crates/fumox-server/src/admin/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [crates/fumox-probe/src/meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
 </cite>
 
 ## Table of Contents
@@ -68,11 +68,11 @@ graph TB
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-11](file://Cargo.toml#L1-L11)
-- [Cargo.toml:16-20](file://Cargo.toml#L16-L20)
-- [Cargo.toml:37-37](file://Cargo.toml#L37-L37)
-- [crates/fumox-server/Cargo.toml:1-12](file://crates/fumox-server/Cargo.toml#L1-L12)
-- [crates/fumox-probe/Cargo.toml:1-12](file://crates/fumox-probe/Cargo.toml#L1-L12)
+- [Cargo.toml:1-11](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L11)
+- [Cargo.toml:16-20](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L16-L20)
+- [Cargo.toml:37-37](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L37-L37)
+- [crates/fumox-server/Cargo.toml:1-12](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L12)
+- [crates/fumox-probe/Cargo.toml:1-12](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L12)
 
 ### Workspace-wide settings summary
 
@@ -87,9 +87,9 @@ graph TB
 | External dependencies | Centralized under `[workspace.dependencies]` | Prevents conflicting feature sets between crates. |
 
 **Section sources**
-- [Cargo.toml:1-11](file://Cargo.toml#L1-L11)
-- [Cargo.toml:13-20](file://Cargo.toml#L13-L20)
-- [Cargo.toml:140-141](file://Cargo.toml#L140-L141)
+- [Cargo.toml:1-11](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L11)
+- [Cargo.toml:13-20](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L13-L20)
+- [Cargo.toml:140-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L140-L141)
 
 ## Fumox Core: Shared Domain Library
 
@@ -132,9 +132,9 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/lib.rs:3-26](file://crates/fumox-core/src/lib.rs#L3-L26)
-- [crates/fumox-core/src/models.rs:9-100](file://crates/fumox-core/src/models.rs#L9-L100)
-- [crates/fumox-core/src/repo/mod.rs:1-15](file://crates/fumox-core/src/repo/mod.rs#L1-L15)
+- [crates/fumox-core/src/lib.rs:3-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L26)
+- [crates/fumox-core/src/models.rs:9-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L9-L100)
+- [crates/fumox-core/src/repo/mod.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs#L1-L15)
 
 ### Configuration model
 
@@ -180,13 +180,13 @@ classDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/config.rs:40-88](file://crates/fumox-core/src/config.rs#L40-L88)
+- [crates/fumox-core/src/config.rs:40-88](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L40-L88)
 
 **Section sources**
-- [crates/fumox-core/src/lib.rs:3-26](file://crates/fumox-core/src/lib.rs#L3-L26)
-- [crates/fumox-core/src/config.rs:4-110](file://crates/fumox-core/src/config.rs#L4-L110)
-- [crates/fumox-core/src/models.rs:4-25](file://crates/fumox-core/src/models.rs#L4-L25)
-- [crates/fumox-core/src/repo/mod.rs:1-15](file://crates/fumox-core/src/repo/mod.rs#L1-L15)
+- [crates/fumox-core/src/lib.rs:3-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L26)
+- [crates/fumox-core/src/config.rs:4-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L4-L110)
+- [crates/fumox-core/src/models.rs:4-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L4-L25)
+- [crates/fumox-core/src/repo/mod.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs#L1-L15)
 
 ## Fumox Server: HTTP Runtime and Admin Panel
 
@@ -229,9 +229,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:3-85](file://crates/fumox-server/src/main.rs#L3-L85)
-- [crates/fumox-server/src/main.rs:86-180](file://crates/fumox-server/src/main.rs#L86-L180)
-- [crates/fumox-core/src/bootstrap.rs:10-55](file://crates/fumox-core/src/bootstrap.rs#L10-L55)
+- [crates/fumox-server/src/main.rs:3-85](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L3-L85)
+- [crates/fumox-server/src/main.rs:86-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L86-L180)
+- [crates/fumox-core/src/bootstrap.rs:10-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L10-L55)
 
 ### Public subscription route responsibilities
 
@@ -270,14 +270,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/serve.rs:1-30](file://crates/fumox-server/src/serve.rs#L1-L30)
-- [crates/fumox-core/src/repo/mod.rs:1-15](file://crates/fumox-core/src/repo/mod.rs#L1-L15)
+- [crates/fumox-server/src/serve.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L30)
+- [crates/fumox-core/src/repo/mod.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs#L1-L15)
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:3-85](file://crates/fumox-server/src/main.rs#L3-L85)
-- [crates/fumox-server/src/main.rs:86-180](file://crates/fumox-server/src/main.rs#L86-L180)
-- [crates/fumox-server/src/serve.rs:1-35](file://crates/fumox-server/src/serve.rs#L1-L35)
-- [crates/fumox-server/src/admin/mod.rs:3-40](file://crates/fumox-server/src/admin/mod.rs#L3-L40)
+- [crates/fumox-server/src/main.rs:3-85](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L3-L85)
+- [crates/fumox-server/src/main.rs:86-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L86-L180)
+- [crates/fumox-server/src/serve.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L35)
+- [crates/fumox-server/src/admin/mod.rs:3-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L3-L40)
 
 ## Fumox Probe: Health-Check Daemon
 
@@ -298,7 +298,7 @@ The main module uses `fumox_core` types directly:
 | `fumox_core::models::ProxyEntry, Scheme, now_ts` | Uses the same scheme enumeration and timestamp function as other crates. |
 | `fumox_core::repo::probe, proxies, retention, meta_get, meta_set` | Writes probe outcomes and updates persistent lifecycle state. |
 
-The meow integration is intentionally isolated in its own module. It talks to an external controller over HTTP but remains part of the probe binary — not part of the shared library — because HTTP interaction with an external component is part of probe-specific lifecycle logic. Still, it reads configuration and returns protocol-safe verdicts through `fumox_core` types.
+The meow integration is intentionally isolated in its own module. It talks to an external controller over HTTP but remains part of the probe binary, not part of the shared library, because HTTP interaction with an external component is part of probe-specific lifecycle logic. Still, it reads configuration and returns protocol-safe verdicts through `fumox_core` types.
 
 ```mermaid
 flowchart TD
@@ -317,13 +317,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-25](file://crates/fumox-probe/src/main.rs#L1-L25)
-- [crates/fumox-probe/src/meow.rs:1-25](file://crates/fumox-probe/src/meow.rs#L1-L25)
+- [crates/fumox-probe/src/main.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L25)
+- [crates/fumox-probe/src/meow.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L25)
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-35](file://crates/fumox-probe/src/main.rs#L1-L35)
-- [crates/fumox-probe/src/meow.rs:1-25](file://crates/fumox-probe/src/meow.rs#L1-L25)
-- [crates/fumox-probe/Cargo.toml:1-33](file://crates/fumox-probe/Cargo.toml#L1-L33)
+- [crates/fumox-probe/src/main.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L35)
+- [crates/fumox-probe/src/meow.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L25)
+- [crates/fumox-probe/Cargo.toml:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
 
 ## Workspace Dependency Direction
 
@@ -351,9 +351,9 @@ This dependency direction was chosen for clear architectural separation:
 This arrangement also helps tests: internal test utilities (such as the optional `test-util` feature in `fumox-core`) can be enabled by consumer crates without pulling production HTTP dependencies into the core build.
 
 **Section sources**
-- [crates/fumox-core/Cargo.toml:10-21](file://crates/fumox-core/Cargo.toml#L10-L21)
-- [crates/fumox-server/Cargo.toml:1-27](file://crates/fumox-server/Cargo.toml#L1-L27)
-- [crates/fumox-probe/Cargo.toml:1-27](file://crates/fumox-probe/Cargo.toml#L1-L27)
+- [crates/fumox-core/Cargo.toml:10-21](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L10-L21)
+- [crates/fumox-server/Cargo.toml:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L27)
+- [crates/fumox-probe/Cargo.toml:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L27)
 
 ## Developer Modification Guide
 
@@ -376,9 +376,9 @@ Common places to inspect:
 - Shared fixtures used by integration tests.
 
 **Section sources**
-- [crates/fumox-core/src/lib.rs:8-22](file://crates/fumox-core/src/lib.rs#L8-L22)
-- [crates/fumox-core/src/models.rs:9-25](file://crates/fumox-core/src/models.rs#L9-L25)
-- [crates/fumox-core/Cargo.toml:1-57](file://crates/fumox-core/Cargo.toml#L1-L57)
+- [crates/fumox-core/src/lib.rs:8-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L8-L22)
+- [crates/fumox-core/src/models.rs:9-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L9-L25)
+- [crates/fumox-core/Cargo.toml:1-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
 
 ### Adding a new HTTP endpoint
 
@@ -394,9 +394,9 @@ Modify `fumox-server`, but keep business logic thin.
 If the route renders an admin page, add the Askama template under the corresponding admin template directory. If it serves data in a format already represented in `fumox-core`, reuse that format serializer rather than duplicating output logic.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:86-180](file://crates/fumox-server/src/main.rs#L86-L180)
-- [crates/fumox-server/src/serve.rs:1-30](file://crates/fumox-server/src/serve.rs#L1-L30)
-- [crates/fumox-server/src/admin/mod.rs:3-40](file://crates/fumox-server/src/admin/mod.rs#L3-L40)
+- [crates/fumox-server/src/main.rs:86-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L86-L180)
+- [crates/fumox-server/src/serve.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L30)
+- [crates/fumox-server/src/admin/mod.rs:3-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L3-L40)
 
 ### Changing health-check logic
 
@@ -405,15 +405,15 @@ Modify `fumox-probe`, and reach into `fumox-core` only through established inter
 The probe owns the retry/backoff policy, the batch budget, quarantine-ladder decisions, and communication with meow-rs. When a change affects how outcomes are classified:
 
 1. Decide whether the fault belongs to the proxy or to the engine.
-2. Keep that distinction explicit — it controls whether the proxy's failure counter increases.
+2. Keep that distinction explicit: it controls whether the proxy's failure counter increases.
 3. Persist results through `fumox_core::repo`.
 4. Do not move the batch schedule or T1/T2 control flow into `fumox-core`.
 5. Use the shared domain types so probes and server reporting stay aligned.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-35](file://crates/fumox-probe/src/main.rs#L1-L35)
-- [crates/fumox-probe/src/meow.rs:1-25](file://crates/fumox-probe/src/meow.rs#L1-L25)
-- [crates/fumox-core/src/repo/mod.rs:1-15](file://crates/fumox-core/src/repo/mod.rs#L1-L15)
+- [crates/fumox-probe/src/main.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L35)
+- [crates/fumox-probe/src/meow.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L25)
+- [crates/fumox-core/src/repo/mod.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs#L1-L15)
 
 ### Adding a database field
 
@@ -422,13 +422,13 @@ Modify `fumox-core`:
 1. Add the database migration under `fumox-core/migrations`.
 2. Update the relevant repository query if it participates in persistence or selection.
 3. Extend the matching model if the field appears in domain-facing structs.
-4. Ensure both binaries continue compiling — this is exactly why the dependency points one way.
+4. Ensure both binaries continue compiling: this is exactly why the dependency points one way.
 
 Never add a migration file into `fumox-server` or `fumox-probe`; the schema is the single owner of persistence state.
 
 **Section sources**
-- [crates/fumox-core/src/db.rs](file://crates/fumox-core/src/db.rs)
-- [crates/fumox-core/src/repo/mod.rs:1-15](file://crates/fumox-core/src/repo/mod.rs#L1-L15)
+- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [crates/fumox-core/src/repo/mod.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs#L1-L15)
 
 ### Changing configuration schema
 
@@ -443,8 +443,8 @@ Because the server and probe read the same `AppConfig`, any new setting needs:
 - Documentation if the setting is operator-visible, since `--print-config` exposes effective values.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:4-88](file://crates/fumox-core/src/config.rs#L4-L88)
-- [crates/fumox-core/src/bootstrap.rs:22-55](file://crates/fumox-core/src/bootstrap.rs#L22-L55)
+- [crates/fumox-core/src/config.rs:4-88](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L4-L88)
+- [crates/fumox-core/src/bootstrap.rs:22-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L22-L55)
 
 ## Architecture Diagrams
 
@@ -497,10 +497,10 @@ graph LR
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/lib.rs:3-26](file://crates/fumox-core/src/lib.rs#L3-L26)
-- [crates/fumox-core/src/bootstrap.rs:10-25](file://crates/fumox-core/src/bootstrap.rs#L10-L25)
-- [crates/fumox-server/Cargo.toml:14-16](file://crates/fumox-server/Cargo.toml#L14-L16)
-- [crates/fumox-probe/Cargo.toml:14-16](file://crates/fumox-probe/Cargo.toml#L14-L16)
+- [crates/fumox-core/src/lib.rs:3-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L3-L26)
+- [crates/fumox-core/src/bootstrap.rs:10-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L10-L25)
+- [crates/fumox-server/Cargo.toml:14-16](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L14-L16)
+- [crates/fumox-probe/Cargo.toml:14-16](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L14-L16)
 
 ### Request lifecycle sequence
 
@@ -524,9 +524,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/mod.rs:41-80](file://crates/fumox-server/src/admin/mod.rs#L41-L80)
-- [crates/fumox-core/src/repo/mod.rs:1-15](file://crates/fumox-core/src/repo/mod.rs#L1-L15)
-- [crates/fumox-core/src/models.rs:9-25](file://crates/fumox-core/src/models.rs#L9-L25)
+- [crates/fumox-server/src/admin/mod.rs:41-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L41-L80)
+- [crates/fumox-core/src/repo/mod.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs#L1-L15)
+- [crates/fumox-core/src/models.rs:9-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L9-L25)
 
 ## Performance and Deployment Considerations
 
@@ -557,10 +557,10 @@ These traits make the workspace safer to deploy but also mean that database, sch
 | New setting does not take effect | Configuration loader | Verify section separator and unknown-key rejection behavior. |
 
 **Section sources**
-- [crates/fumox-core/src/bootstrap.rs:10-55](file://crates/fumox-core/src/bootstrap.rs#L10-L55)
-- [crates/fumox-core/src/config.rs:4-110](file://crates/fumox-core/src/config.rs#L4-L110)
-- [crates/fumox-server/src/main.rs:30-55](file://crates/fumox-server/src/main.rs#L30-L55)
-- [crates/fumox-probe/src/main.rs:15-45](file://crates/fumox-probe/src/main.rs#L15-L45)
+- [crates/fumox-core/src/bootstrap.rs:10-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs#L10-L55)
+- [crates/fumox-core/src/config.rs:4-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L4-L110)
+- [crates/fumox-server/src/main.rs:30-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L30-L55)
+- [crates/fumox-probe/src/main.rs:15-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L15-L45)
 
 ## Conclusion
 

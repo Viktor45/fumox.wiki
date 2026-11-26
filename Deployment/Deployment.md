@@ -2,34 +2,34 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [Dockerfile](file://Dockerfile)
-- [docker/README.md](file://docker/README.md)
-- [docker/nginx/nginx.conf](file://docker/nginx/nginx.conf)
-- [docker/nginx/templates/default.conf.template](file://docker/nginx/templates/default.conf.template)
-- [docker/nginx/resolver-compose.conf](file://docker/nginx/resolver-compose.conf)
-- [docker/nginx/resolver-podman.conf](file://docker/nginx/resolver-podman.conf)
-- [docker/meow/config.yaml.template](file://docker/meow/config.yaml.template)
-- [docker/meow/Dockerfile](file://docker/meow/Dockerfile)
-- [docker/quadlet/fumox.pod](file://docker/quadlet/fumox.pod)
-- [docker/quadlet/fumox-worker.pod](file://docker/quadlet/fumox-worker.pod)
-- [docker/quadlet/fumox.env.example](file://docker/quadlet/fumox.env.example)
-- [docker/quadlet/fumox-admin.env.example](file://docker/quadlet/fumox-admin.env.example)
-- [docker/quadlet/fumox-server.container](file://docker/quadlet/fumox-server.container)
-- [docker/quadlet/fumox-probe.container](file://docker/quadlet/fumox-probe.container)
-- [docker/quadlet/fumox-meow.container](file://docker/quadlet/fumox-meow.container)
-- [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
-- [docker/quadlet/fumox-meow.volume](file://docker/quadlet/fumox-meow.volume)
-- [docker/kube/fumox-pod.yaml](file://docker/kube/fumox-pod.yaml)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [scripts/smoke-up.sh](file://scripts/smoke-up.sh)
-- [scripts/container-smoke.sh](file://scripts/container-smoke.sh)
-- [scripts/nginx-smoke.sh](file://scripts/nginx-smoke.sh)
-- [scripts/kube-coldstart-smoke.sh](file://scripts/kube-coldstart-smoke.sh)
-- [scripts/meow-controller-smoke.sh](file://scripts/meow-controller-smoke.sh)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [Dockerfile](https://github.com/viktor45/fumox/blob/main/Dockerfile)
+- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
+- [docker/nginx/nginx.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf)
+- [docker/nginx/templates/default.conf.template](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template)
+- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
+- [docker/nginx/resolver-podman.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf)
+- [docker/meow/config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
+- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
+- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
+- [docker/quadlet/fumox-worker.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod)
+- [docker/quadlet/fumox.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example)
+- [docker/quadlet/fumox-admin.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example)
+- [docker/quadlet/fumox-server.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container)
+- [docker/quadlet/fumox-probe.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container)
+- [docker/quadlet/fumox-meow.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container)
+- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
+- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
+- [docker/quadlet/fumox-meow.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume)
+- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
+- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
+- [scripts/nginx-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh)
+- [scripts/kube-coldstart-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh)
+- [scripts/meow-controller-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh)
 </cite>
 
 ## Table of Contents
@@ -71,9 +71,9 @@ graph TB
 ```
 
 **Diagram sources**
-- [docker-compose.yml:28-61](file://docker-compose.yml#L28-L61)
-- [docker-compose.yml:201-272](file://docker-compose.yml#L201-L272)
-- [crates/fumox-server/src/main.rs:66-172](file://crates/fumox-server/src/main.rs#L66-L172)
+- [docker-compose.yml:28-61](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L28-L61)
+- [docker-compose.yml:201-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L272)
+- [crates/fumox-server/src/main.rs:66-172](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L66-L172)
 
 No additional source analysis is required for this overview beyond the files already cited above.
 
@@ -81,7 +81,7 @@ No additional source analysis is required for this overview beyond the files alr
 
 | Environment | Recommended file(s) | Best for |
 |---|---|---|
-| Docker Compose | [`docker-compose.yml`](file://docker-compose.yml) | Local machines, CI, and straightforward host orchestration. Works with `docker compose`, `podman-compose`, and `podman compose`. |
+| Docker Compose | [`docker-compose.yml`](https://github.com/viktor45/fumox/blob/main/docker-compose.yml) | Local machines, CI, and straightforward host orchestration. Works with `docker compose`, `podman-compose`, and `podman compose`. |
 | Podman systemd | `docker/quadlet/*.container`, `*.volume`, `*.pod` | Native Linux deployments managed by `systemctl --user`. |
 | Kubernetes-style | `docker/kube/fumox-pod.yaml` + `docker/kube/fumox.kube` | Operators who prefer Pod manifests or want `podman kube play`. |
 | Nginx front | `docker/nginx/*` | HTTPS termination, HSTS, ACME challenges, masked export-token logging. |
@@ -91,9 +91,9 @@ No additional source analysis is required for this overview beyond the files alr
 The default stack pins images by digest rather than mutable tags. The README’s Quick Start uses the prebuilt GHCR images first, while `docker-compose.build.yml` (not listed here because its location is defined by compose include semantics) replaces them with locally compiled binaries when `--build` is passed.
 
 **Section sources**
-- [README.md:9-43](file://README.md#L9-L43)
-- [docker/README.md:1-18](file://docker/README.md#L1-L18)
-- [docker-compose.yml:28-53](file://docker-compose.yml#L28-L53)
+- [README.md:9-43](https://github.com/viktor45/fumox/blob/main/README.md#L9-L43)
+- [docker/README.md:1-18](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L18)
+- [docker-compose.yml:28-53](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L28-L53)
 
 ## Docker Compose Orchestration
 
@@ -101,9 +101,9 @@ The default stack pins images by digest rather than mutable tags. The README’s
 
 Compose starts one server, one probe, and one meow-rs instance:
 
-- **server** — The main Fumox application behind tini. It exposes the public subscription port and loopback-only admin panel. Its built-in healthcheck calls `fumox-server --health-check`, which runs schema migrations before binding listeners so a healthy response means the database schema is current.
-- **probe** — Starts after both the server and meow services report ready. It connects to meow-rs on the dedicated `meow` network at `meow:9090`, renders `meow.yaml` into `/shared/meow/meow.yaml`, and updates proxy status in the shared SQLite volume.
-- **meow** — Renders its bootstrap configuration template into a tmpfs, binds an unauthenticated-by-design-but-secret-gated REST API, and keeps the generated config exchange volume group-writable so the probe and kernel can share it regardless of which created it first.
+- **server**: the main Fumox application behind tini. It exposes the public subscription port and loopback-only admin panel. Its built-in healthcheck calls `fumox-server --health-check`, which runs schema migrations before binding listeners so a healthy response means the database schema is current.
+- **probe**: starts after both the server and meow services report ready. It connects to meow-rs on the dedicated `meow` network at `meow:9090`, renders `meow.yaml` into `/shared/meow/meow.yaml`, and updates proxy status in the shared SQLite volume.
+- **meow**: renders its bootstrap configuration template into a tmpfs, binds an unauthenticated-by-design-but-secret-gated REST API, and keeps the generated config exchange volume group-writable so the probe and kernel can share it regardless of which created it first.
 
 ```mermaid
 sequenceDiagram
@@ -122,9 +122,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [docker-compose.yml:97-180](file://docker-compose.yml#L97-L180)
-- [docker-compose.yml:201-272](file://docker-compose.yml#L201-L272)
-- [crates/fumox-server/src/main.rs:93-113](file://crates/fumox-server/src/main.rs#L93-L113)
+- [docker-compose.yml:97-180](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L97-L180)
+- [docker-compose.yml:201-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L272)
+- [crates/fumox-server/src/main.rs:93-113](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L93-L113)
 
 ### Required Volumes
 
@@ -138,10 +138,10 @@ sequenceDiagram
 Named volumes avoid mixing project-scoped data. The smoke script deliberately avoids making the host bind-mounted config writable during testing so the disposable stand cannot overwrite the main deployment's `app.toml`.
 
 **Section sources**
-- [docker-compose.yml:28-53](file://docker-compose.yml#L28-L53)
-- [docker-compose.yml:104-110](file://docker-compose.yml#L104-L110)
-- [docker-compose.yml:229-272](file://docker-compose.yml#L229-L272)
-- [scripts/smoke-up.sh:1-54](file://scripts/smoke-up.sh#L1-L54)
+- [docker-compose.yml:28-53](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L28-L53)
+- [docker-compose.yml:104-110](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L104-L110)
+- [docker-compose.yml:229-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L229-L272)
+- [scripts/smoke-up.sh:1-54](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L54)
 
 ### Environment Variables
 
@@ -166,10 +166,10 @@ Compose explicitly supplies the following critical variables:
 Do not add MaxMind databases to `./config`. Because the image defaults `FUMOX_DATABASE__PATH=/app/data/fumox.db` and sets `FUMOX_ADMIN__BIND=0.0.0.0:8081`, the important runtime paths are already covered by the volumes. The environment overrides anything `[geo].db_dir` in `app.toml` would otherwise provide.
 
 **Section sources**
-- [docker-compose.yml:75-110](file://docker-compose.yml#L75-L110)
-- [docker-compose.yml:136-179](file://docker-compose.yml#L136-L179)
-- [docker-compose.yml:229-255](file://docker-compose.yml#L229-L255)
-- [Dockerfile:201-239](file://Dockerfile#L201-L239)
+- [docker-compose.yml:75-110](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L75-L110)
+- [docker-compose.yml:136-179](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L136-L179)
+- [docker-compose.yml:229-255](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L229-L255)
+- [Dockerfile:201-239](https://github.com/viktor45/fumox/blob/main/Dockerfile#L201-L239)
 
 ## Networks and the meow-rs Health Checker
 
@@ -200,15 +200,15 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker-compose.yml:201-272](file://docker-compose.yml#L201-L272)
-- [docker/meow/Dockerfile:119-143](file://docker/meow/Dockerfile#L119-L143)
-- [docker/meow/config.yaml.template:1-43](file://docker/meow/config.yaml.template#L1-L43)
+- [docker-compose.yml:201-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L272)
+- [docker/meow/Dockerfile:119-143](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile#L119-L143)
+- [docker/meow/config.yaml.template:1-43](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template#L1-L43)
 
 **Section sources**
-- [docker-compose.yml:136-179](file://docker-compose.yml#L136-L179)
-- [docker-compose.yml:237-272](file://docker-compose.yml#L237-L272)
-- [scripts/meow-controller-smoke.sh:34-66](file://scripts/meow-controller-smoke.sh#L34-L66)
-- [docker/meow/config.yaml.template:35-47](file://docker/meow/config.yaml.template#L35-L47)
+- [docker-compose.yml:136-179](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L136-L179)
+- [docker-compose.yml:237-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L237-L272)
+- [scripts/meow-controller-smoke.sh:34-66](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L34-L66)
+- [docker/meow/config.yaml.template:35-47](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template#L35-L47)
 
 ## Production Hardening with Nginx Reverse Proxy
 
@@ -252,14 +252,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [docker/nginx/nginx.conf:1-47](file://docker/nginx/nginx.conf#L1-L47)
-- [docker/nginx/templates/default.conf.template:1-45](file://docker/nginx/templates/default.conf.template#L1-L45)
+- [docker/nginx/nginx.conf:1-47](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L1-L47)
+- [docker/nginx/templates/default.conf.template:1-45](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L1-L45)
 
 **Section sources**
-- [docker/nginx/nginx.conf:1-106](file://docker/nginx/nginx.conf#L1-L106)
-- [docker/nginx/templates/default.conf.template:1-147](file://docker/nginx/templates/default.conf.template#L1-L147)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
+- [docker/nginx/nginx.conf:1-106](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L1-L106)
+- [docker/nginx/templates/default.conf.template:1-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L1-L147)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
 
 ### SSL Termination Guidance
 
@@ -286,10 +286,10 @@ Required host-side settings:
 The canonical domain must appear on both `[server].allowed_hosts` and `[admin].allowed_hosts`.
 
 **Section sources**
-- [README.md:45-97](file://README.md#L45-L97)
-- [docker/nginx/templates/default.conf.template:36-147](file://docker/nginx/templates/default.conf.template#L36-L147)
-- [docker/README.md:272-341](file://docker/README.md#L272-L341)
-- [scripts/nginx-smoke.sh:60-149](file://scripts/nginx-smoke.sh#L60-L149)
+- [README.md:45-97](https://github.com/viktor45/fumox/blob/main/README.md#L45-L97)
+- [docker/nginx/templates/default.conf.template:36-147](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L36-L147)
+- [docker/README.md:272-341](https://github.com/viktor45/fumox/blob/main/docker/README.md#L272-L341)
+- [scripts/nginx-smoke.sh:60-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L60-L149)
 
 ## Podman systemd Quadlet Units
 
@@ -340,25 +340,25 @@ graph TB
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox.pod:1-35](file://docker/quadlet/fumox.pod#L1-L35)
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
-- [docker/quadlet/fumox-server.container:1-101](file://docker/quadlet/fumox-server.container#L1-L101)
-- [docker/quadlet/fumox-probe.container:1-76](file://docker/quadlet/fumox-probe.container#L1-L76)
-- [docker/quadlet/fumox-meow.container:1-69](file://docker/quadlet/fumox-meow.container#L1-L69)
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox.pod:1-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L1-L35)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox-server.container:1-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L1-L101)
+- [docker/quadlet/fumox-probe.container:1-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L76)
+- [docker/quadlet/fumox-meow.container:1-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L69)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
 
 **Section sources**
-- [docker/README.md:1-193](file://docker/README.md#L1-L193)
-- [docker/quadlet/fumox.pod:1-35](file://docker/quadlet/fumox.pod#L1-L35)
-- [docker/quadlet/fumox-worker.pod:1-26](file://docker/quadlet/fumox-worker.pod#L1-L26)
-- [docker/quadlet/fumox-admin.env.example:1-35](file://docker/quadlet/fumox-admin.env.example#L1-L35)
-- [docker/quadlet/fumox.env.example:1-52](file://docker/quadlet/fumox.env.example#L1-L52)
-- [docker/quadlet/fumox-server.container:1-101](file://docker/quadlet/fumox-server.container#L1-L101)
-- [docker/quadlet/fumox-probe.container:1-76](file://docker/quadlet/fumox-probe.container#L1-L76)
-- [docker/quadlet/fumox-meow.container:1-69](file://docker/quadlet/fumox-meow.container#L1-L69)
-- [docker/README.md:455-461](file://docker/README.md#L455-L461)
+- [docker/README.md:1-193](https://github.com/viktor45/fumox/blob/main/docker/README.md#L1-L193)
+- [docker/quadlet/fumox.pod:1-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L1-L35)
+- [docker/quadlet/fumox-worker.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L26)
+- [docker/quadlet/fumox-admin.env.example:1-35](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example#L1-L35)
+- [docker/quadlet/fumox.env.example:1-52](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example#L1-L52)
+- [docker/quadlet/fumox-server.container:1-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L1-L101)
+- [docker/quadlet/fumox-probe.container:1-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L1-L76)
+- [docker/quadlet/fumox-meow.container:1-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L1-L69)
+- [docker/README.md:455-461](https://github.com/viktor45/fumox/blob/main/docker/README.md#L455-L461)
 
 ## Kubernetes-Compatible Manifests
 
@@ -385,13 +385,13 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [docker/kube/fumox-pod.yaml:1-136](file://docker/kube/fumox-pod.yaml#L1-L136)
-- [scripts/kube-coldstart-smoke.sh:77-136](file://scripts/kube-coldstart-smoke.sh#L77-L136)
+- [docker/kube/fumox-pod.yaml:1-136](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L136)
+- [scripts/kube-coldstart-smoke.sh:77-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L77-L136)
 
 **Section sources**
-- [docker/kube/fumox-pod.yaml:1-200](file://docker/kube/fumox-pod.yaml#L1-L200)
-- [docker/README.md:201-266](file://docker/README.md#L201-L266)
-- [scripts/kube-coldstart-smoke.sh:1-66](file://scripts/kube-coldstart-smoke.sh#L1-L66)
+- [docker/kube/fumox-pod.yaml:1-200](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L200)
+- [docker/README.md:201-266](https://github.com/viktor45/fumox/blob/main/docker/README.md#L201-L266)
+- [scripts/kube-coldstart-smoke.sh:1-66](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L66)
 
 ## Single-Binary Runtime
 
@@ -415,10 +415,10 @@ A bare-machine deployment still needs:
 The user guide notes that most successful subscription responses come from in-memory caches, so single-binary instances should size memory for cached profiles and query state rather than assuming every response touches disk.
 
 **Section sources**
-- [README.md:27-43](file://README.md#L27-L43)
-- [Dockerfile:201-239](file://Dockerfile#L201-L239)
-- [USERGUIDE.md:266-341](file://USERGUIDE.md#L266-L341)
-- [crates/fumox-server/src/main.rs:66-172](file://crates/fumox-server/src/main.rs#L66-L172)
+- [README.md:27-43](https://github.com/viktor45/fumox/blob/main/README.md#L27-L43)
+- [Dockerfile:201-239](https://github.com/viktor45/fumox/blob/main/Dockerfile#L201-L239)
+- [USERGUIDE.md:266-341](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L266-L341)
+- [crates/fumox-server/src/main.rs:66-172](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L66-L172)
 
 ## Startup Validation Through Smoke Scripts
 
@@ -426,7 +426,7 @@ The repository includes five smoke scripts, each scoped to a deployment aspect. 
 
 ### Full Smoke Stack
 
-[`scripts/smoke-up.sh`](file://scripts/smoke-up.sh) brings up an isolated compose project (`fumox-smoke`) using:
+[`scripts/smoke-up.sh`](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh) brings up an isolated compose project (`fumox-smoke`) using:
 
 - One generated random `FUMOX_ADMIN__TOKEN`.
 - One generated random `FUMOX_MEOW__API_TOKEN`.
@@ -439,7 +439,7 @@ It detects `docker`, `podman`, and `podman-compose`, validates port availability
 
 ### Container Image Sanity Check
 
-[`scripts/container-smoke.sh`](file://scripts/container-smoke.sh) boots a standalone `fumox-server` container and verifies:
+[`scripts/container-smoke.sh`](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh) boots a standalone `fumox-server` container and verifies:
 
 1. The data directory exists and is owned by uid 999.
 2. `/healthz` answers within the timeout.
@@ -450,7 +450,7 @@ This fourth case protects against misconfigured deployments where the container 
 
 ### Nginx Frontend Check
 
-[`scripts/nginx-smoke.sh`](file://scripts/nginx-smoke.sh) runs the nginx image with self-signed certificates and verifies:
+[`scripts/nginx-smoke.sh`](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh) runs the nginx image with self-signed certificates and verifies:
 
 - `nginx -t` passes.
 - Port 80 accepts requests.
@@ -462,7 +462,7 @@ This fourth case protects against misconfigured deployments where the container 
 
 ### Kubernetes Cold Start Check
 
-[`scripts/kube-coldstart-smoke.sh`](file://scripts/kube-coldstart-smoke.sh) validates the manifest flow end-to-end:
+[`scripts/kube-coldstart-smoke.sh`](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh) validates the manifest flow end-to-end:
 
 - Creates fresh isolated volumes for data, geo, and meow configuration.
 - Prepares owner/group permissions.
@@ -473,7 +473,7 @@ This fourth case protects against misconfigured deployments where the container 
 
 ### meow Controller Authentication Check
 
-[`scripts/meow-controller-smoke.sh`](file://scripts/meow-controller-smoke.sh) validates the kernel’s security contract:
+[`scripts/meow-controller-smoke.sh`](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh) validates the kernel’s security contract:
 
 - Refuses to start without `FUMOX_MEOW__API_TOKEN`.
 - Rejects requests without Authorization.
@@ -504,18 +504,18 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [scripts/smoke-up.sh:1-110](file://scripts/smoke-up.sh#L1-L110)
-- [scripts/container-smoke.sh:1-128](file://scripts/container-smoke.sh#L1-L128)
-- [scripts/nginx-smoke.sh:1-149](file://scripts/nginx-smoke.sh#L1-L149)
-- [scripts/kube-coldstart-smoke.sh:1-136](file://scripts/kube-coldstart-smoke.sh#L1-L136)
-- [scripts/meow-controller-smoke.sh:1-120](file://scripts/meow-controller-smoke.sh#L1-L120)
+- [scripts/smoke-up.sh:1-110](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L110)
+- [scripts/container-smoke.sh:1-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L128)
+- [scripts/nginx-smoke.sh:1-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L1-L149)
+- [scripts/kube-coldstart-smoke.sh:1-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L136)
+- [scripts/meow-controller-smoke.sh:1-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L120)
 
 **Section sources**
-- [scripts/smoke-up.sh:1-200](file://scripts/smoke-up.sh#L1-L200)
-- [scripts/container-smoke.sh:1-128](file://scripts/container-smoke.sh#L1-L128)
-- [scripts/nginx-smoke.sh:1-149](file://scripts/nginx-smoke.sh#L1-L149)
-- [scripts/kube-coldstart-smoke.sh:1-136](file://scripts/kube-coldstart-smoke.sh#L1-L136)
-- [scripts/meow-controller-smoke.sh:1-120](file://scripts/meow-controller-smoke.sh#L1-L120)
+- [scripts/smoke-up.sh:1-200](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L200)
+- [scripts/container-smoke.sh:1-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L128)
+- [scripts/nginx-smoke.sh:1-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L1-L149)
+- [scripts/kube-coldstart-smoke.sh:1-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L136)
+- [scripts/meow-controller-smoke.sh:1-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L120)
 
 ## Troubleshooting
 
@@ -539,12 +539,12 @@ flowchart TD
 Re-run the container image smoke script to verify whether the data mount behaves as intended.
 
 **Section sources**
-- [Dockerfile:151-181](file://Dockerfile#L151-L181)
-- [Dockerfile:201-220](file://Dockerfile#L201-L220)
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
-- [scripts/container-smoke.sh:17-50](file://scripts/container-smoke.sh#L17-L50)
-- [scripts/kube-coldstart-smoke.sh:48-76](file://scripts/kube-coldstart-smoke.sh#L48-L76)
+- [Dockerfile:151-181](https://github.com/viktor45/fumox/blob/main/Dockerfile#L151-L181)
+- [Dockerfile:201-220](https://github.com/viktor45/fumox/blob/main/Dockerfile#L201-L220)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
+- [scripts/container-smoke.sh:17-50](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L17-L50)
+- [scripts/kube-coldstart-smoke.sh:48-76](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L48-L76)
 
 ### Missing or Expired GeoLite2 Databases
 
@@ -561,10 +561,10 @@ Re-run the container image smoke script to verify whether the data mount behaves
 - To stop automatic downloads and supply your own license path instead, override `[geo].db_dir` in TOML and avoid the environment override.
 
 **Section sources**
-- [README.md:45-65](file://README.md#L45-L65)
-- [docker-compose.yml:75-110](file://docker-compose.yml#L75-L110)
-- [docker/quadlet/fumox-server.container:44-53](file://docker/quadlet/fumox-server.container#L44-L53)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
+- [README.md:45-65](https://github.com/viktor45/fumox/blob/main/README.md#L45-L65)
+- [docker-compose.yml:75-110](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L75-L110)
+- [docker/quadlet/fumox-server.container:44-53](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L44-L53)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
 
 ### DNS Resolution Failures After Reverse Proxy Change
 
@@ -588,15 +588,15 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
-- [docker/nginx/nginx.conf:69-91](file://docker/nginx/nginx.conf#L69-L91)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
+- [docker/nginx/nginx.conf:69-91](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L69-L91)
 
 **Section sources**
-- [docker/nginx/nginx.conf:69-91](file://docker/nginx/nginx.conf#L69-L91)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
-- [docker/nginx/resolver-podman.conf:1-5](file://docker/nginx/resolver-podman.conf#L1-L5)
-- [docker/README.md:299-341](file://docker/README.md#L299-L341)
+- [docker/nginx/nginx.conf:69-91](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L69-L91)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/resolver-podman.conf:1-5](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf#L1-L5)
+- [docker/README.md:299-341](https://github.com/viktor45/fumox/blob/main/docker/README.md#L299-L341)
 
 ### Port Conflicts
 
@@ -610,8 +610,8 @@ flowchart TD
 - The smoke script scans `lsof` and `/proc/net/tcp{,6}` and refuses unsafe project names to avoid destroying unrelated compose data.
 
 **Section sources**
-- [scripts/smoke-up.sh:93-140](file://scripts/smoke-up.sh#L93-L140)
-- [docker-compose.yml:108-110](file://docker-compose.yml#L108-L110)
+- [scripts/smoke-up.sh:93-140](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L93-L140)
+- [docker-compose.yml:108-110](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L108-L110)
 
 ### Unauthenticated meow Controller
 
@@ -627,10 +627,10 @@ flowchart TD
 - Validate through the controller smoke script.
 
 **Section sources**
-- [docker/meow/config.yaml.template:35-47](file://docker/meow/config.yaml.template#L35-L47)
-- [docker/meow/Dockerfile:91-106](file://docker/meow/Dockerfile#L91-L106)
-- [scripts/meow-controller-smoke.sh:34-120](file://scripts/meow-controller-smoke.sh#L34-L120)
-- [docker-compose.yml:136-179](file://docker-compose.yml#L136-L179)
+- [docker/meow/config.yaml.template:35-47](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template#L35-L47)
+- [docker/meow/Dockerfile:91-106](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile#L91-L106)
+- [scripts/meow-controller-smoke.sh:34-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L34-L120)
+- [docker-compose.yml:136-179](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L136-L179)
 
 ### Admin Panel Redirect Loop Over Plain HTTP
 
@@ -645,9 +645,9 @@ flowchart TD
 - Remember that rotating the admin token flips the cookie security setting and invalidates active sessions.
 
 **Section sources**
-- [README.md:81-96](file://README.md#L81-L96)
-- [docker-compose.yml:88-94](file://docker-compose.yml#L88-L94)
-- [docker/README.md:139-167](file://docker/README.md#L139-L167)
+- [README.md:81-96](https://github.com/viktor45/fumox/blob/main/README.md#L81-L96)
+- [docker-compose.yml:88-94](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L88-L94)
+- [docker/README.md:139-167](https://github.com/viktor45/fumox/blob/main/docker/README.md#L139-L167)
 
 ### Migration Race or Locked Database
 
@@ -662,9 +662,9 @@ flowchart TD
 - Back up the database before upgrading versions because migrations run inline with the running process.
 
 **Section sources**
-- [docker-compose.yml:111-179](file://docker-compose.yml#L111-L179)
-- [docker/README.md:209-239](file://docker/README.md#L209-L239)
-- [docker/README.md:401-432](file://docker/README.md#L401-L432)
+- [docker-compose.yml:111-179](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L111-L179)
+- [docker/README.md:209-239](https://github.com/viktor45/fumox/blob/main/docker/README.md#L209-L239)
+- [docker/README.md:401-432](https://github.com/viktor45/fumox/blob/main/docker/README.md#L401-L432)
 
 ## Performance and Scaling Considerations
 
@@ -706,19 +706,19 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:156-210](file://USERGUIDE.md#L156-L210)
-- [crates/fumox-server/src/main.rs:140-172](file://crates/fumox-server/src/main.rs#L140-L172)
+- [USERGUIDE.md:156-210](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L156-L210)
+- [crates/fumox-server/src/main.rs:140-172](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L140-L172)
 
 **Section sources**
-- [docker-compose.yml:186-198](file://docker-compose.yml#L186-L198)
-- [docker-compose.yml:257-272](file://docker-compose.yml#L257-L272)
-- [docker/quadlet/fumox-server.container:85-101](file://docker/quadlet/fumox-server.container#L85-L101)
-- [docker/quadlet/fumox-probe.container:61-76](file://docker/quadlet/fumox-probe.container#L61-L76)
-- [docker/quadlet/fumox-meow.container:60-69](file://docker/quadlet/fumox-meow.container#L60-L69)
-- [docker/kube/fumox-pod.yaml:83-136](file://docker/kube/fumox-pod.yaml#L83-L136)
-- [USERGUIDE.md:156-210](file://USERGUIDE.md#L156-L210)
-- [docker/nginx/nginx.conf:74-91](file://docker/nginx/nginx.conf#L74-L91)
-- [docker/meow/config.yaml.template:49-118](file://docker/meow/config.yaml.template#L49-L118)
+- [docker-compose.yml:186-198](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L186-L198)
+- [docker-compose.yml:257-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L257-L272)
+- [docker/quadlet/fumox-server.container:85-101](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container#L85-L101)
+- [docker/quadlet/fumox-probe.container:61-76](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container#L61-L76)
+- [docker/quadlet/fumox-meow.container:60-69](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container#L60-L69)
+- [docker/kube/fumox-pod.yaml:83-136](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L83-L136)
+- [USERGUIDE.md:156-210](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L156-L210)
+- [docker/nginx/nginx.conf:74-91](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf#L74-L91)
+- [docker/meow/config.yaml.template:49-118](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template#L49-L118)
 
 ### Scaling Guidance
 

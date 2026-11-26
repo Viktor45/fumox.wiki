@@ -2,13 +2,13 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [README.md](file://README.md)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
-- [security.rs](file://crates/fumox-server/src/security.rs)
-- [host_gate.rs](file://crates/fumox-server/src/host_gate.rs)
-- [alive_export.rs](file://crates/fumox-server/src/alive_export.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [auth.rs](file://crates/fumox-server/src/admin/auth.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [security.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs)
+- [host_gate.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs)
+- [alive_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
 </cite>
 
 ## Table of Contents
@@ -37,8 +37,8 @@ Fumox exposes three HTTP concerns:
 The public listener is intended for unauthenticated subscription consumers and capability-token consumers. The admin listener handles signed-in operators and must be restricted to trusted infrastructure, typically loopback or an internal proxy.
 
 **Section sources**
-- [main.rs:1-120](file://crates/fumox-server/src/main.rs#L1-L120)
-- [README.md:1-122](file://README.md#L1-L122)
+- [main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L120)
+- [README.md:1-122](https://github.com/viktor45/fumox/blob/main/README.md#L1-L122)
 
 ## Public API Surface
 
@@ -64,8 +64,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:171-203](file://crates/fumox-server/src/serve.rs#L171-L203)
-- [alive_export.rs:1-55](file://crates/fumox-server/src/alive_export.rs#L1-L55)
+- [serve.rs:171-203](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L171-L203)
+- [alive_export.rs:1-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L1-L55)
 
 ### Subscription vs. Form Content Types
 
@@ -74,9 +74,9 @@ flowchart TD
 - Error responses produced by middleware and error pages generally use `text/plain; charset=utf-8`; rendered HTML pages use `text/html; charset=utf-8`; capability-export links return application-specific content types declared by their renderers.
 
 **Section sources**
-- [serve.rs:1-15](file://crates/fumox-server/src/serve.rs#L1-L15)
-- [auth.rs:200-220](file://crates/fumox-server/src/admin/auth.rs#L200-L220)
-- [alive_export.rs:1-40](file://crates/fumox-server/src/alive_export.rs#L1-L40)
+- [serve.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L15)
+- [auth.rs:200-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L200-L220)
+- [alive_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L1-L40)
 
 ## Request Conventions
 
@@ -90,7 +90,7 @@ flowchart TD
 | Rate limiting | Every request counts against the public window; failed secret checks additionally count against the stricter auth-failure window. |
 | Host validation | Applied if `[server].allowed_hosts` is configured. |
 | Time-sensitive headers | Use `If-None-Match` / cache keys where applicable; stale subscriptions are indicated by `X-Fumox-Stale`. |
-| 4xx handling | Treat as client-side failures — do not retry indefinitely. Investigate secrets, hosts, and input instead. |
+| 4xx handling | Treat as client-side failures; do not retry indefinitely. Investigate secrets, hosts, and input instead. |
 | 429 handling | Wait at least `Retry-After` seconds before retrying; apply backoff for repeated failures. |
 | 503 on public `/healthz` | Usually means database/migration/service problems; inspect logs and status rather than immediately retried without backoff. |
 
@@ -110,12 +110,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:263-333](file://crates/fumox-server/src/serve.rs#L263-L333)
-- [security.rs:120-200](file://crates/fumox-server/src/security.rs#L120-L200)
+- [serve.rs:263-333](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L263-L333)
+- [security.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L120-L200)
 
 **Section sources**
-- [serve.rs:171-203](file://crates/fumox-server/src/serve.rs#L171-L203)
-- [serve.rs:263-333](file://crates/fumox-server/src/serve.rs#L263-L333)
+- [serve.rs:171-203](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L171-L203)
+- [serve.rs:263-333](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L263-L333)
 
 ## Host Allowlisting and Trusted Client IPs
 
@@ -152,12 +152,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [host_gate.rs:48-120](file://crates/fumox-server/src/host_gate.rs#L48-L120)
-- [host_gate.rs:160-240](file://crates/fumox-server/src/host_gate.rs#L160-L240)
+- [host_gate.rs:48-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L48-L120)
+- [host_gate.rs:160-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L160-L240)
 
 **Section sources**
-- [host_gate.rs:1-80](file://crates/fumox-server/src/host_gate.rs#L1-L80)
-- [host_gate.rs:160-340](file://crates/fumox-server/src/host_gate.rs#L160-L340)
+- [host_gate.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L1-L80)
+- [host_gate.rs:160-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L160-L340)
 
 ### Trusted Forward Headers and Client-Key Resolution
 
@@ -199,13 +199,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [security.rs:120-200](file://crates/fumox-server/src/security.rs#L120-L200)
-- [security.rs:200-340](file://crates/fumox-server/src/security.rs#L200-L340)
+- [security.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L120-L200)
+- [security.rs:200-340](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L200-L340)
 
 **Section sources**
-- [security.rs:120-200](file://crates/fumox-server/src/security.rs#L120-L200)
-- [security.rs:200-360](file://crates/fumox-server/src/security.rs#L200-L360)
-- [config.rs:772-846](file://crates/fumox-core/src/config.rs#L772-L846)
+- [security.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L120-L200)
+- [security.rs:200-360](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L200-L360)
+- [config.rs:772-846](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L772-L846)
 
 ## Rate Limiting
 
@@ -236,14 +236,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:120-170](file://crates/fumox-server/src/serve.rs#L120-L170)
-- [serve.rs:263-333](file://crates/fumox-server/src/serve.rs#L263-L333)
+- [serve.rs:120-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L120-L170)
+- [serve.rs:263-333](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L263-L333)
 
 **Section sources**
-- [serve.rs:120-170](file://crates/fumox-server/src/serve.rs#L120-L170)
-- [serve.rs:263-333](file://crates/fumox-server/src/serve.rs#L263-L333)
-- [security.rs:452-614](file://crates/fumox-server/src/security.rs#L452-L614)
-- [config.rs:819-868](file://crates/fumox-core/src/config.rs#L819-L868)
+- [serve.rs:120-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L120-L170)
+- [serve.rs:263-333](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L263-L333)
+- [security.rs:452-614](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L452-L614)
+- [config.rs:819-868](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L819-L868)
 
 ### Admin Panel Rate Limits
 
@@ -260,8 +260,8 @@ Cross-site requests are explicitly rejected without counting against these windo
 Every `429` response from the admin panel carries `Retry-After`, indicating seconds until the window closes.
 
 **Section sources**
-- [auth.rs:352-445](file://crates/fumox-server/src/admin/auth.rs#L352-L445)
-- [config.rs:1251-1285](file://crates/fumox-core/src/config.rs#L1251-L1285)
+- [auth.rs:352-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L352-L445)
+- [config.rs:1251-1285](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1251-L1285)
 
 ## Authentication Models
 
@@ -306,8 +306,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [auth.rs:680-780](file://crates/fumox-server/src/admin/auth.rs#L680-L780)
-- [auth.rs:840-920](file://crates/fumox-server/src/admin/auth.rs#L840-L920)
+- [auth.rs:680-780](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L680-L780)
+- [auth.rs:840-920](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L840-L920)
 
 #### Admin Authentication Failure Cases
 
@@ -322,11 +322,11 @@ sequenceDiagram
 | Cross-site context positively detected | `403 Forbidden` without counting the limiter |
 
 **Section sources**
-- [auth.rs:1-160](file://crates/fumox-server/src/admin/auth.rs#L1-L160)
-- [auth.rs:200-280](file://crates/fumox-server/src/admin/auth.rs#L200-L280)
-- [auth.rs:352-445](file://crates/fumox-server/src/admin/auth.rs#L352-L445)
-- [auth.rs:680-780](file://crates/fumox-server/src/admin/auth.rs#L680-L780)
-- [auth.rs:840-920](file://crates/fumox-server/src/admin/auth.rs#L840-L920)
+- [auth.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L160)
+- [auth.rs:200-280](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L200-L280)
+- [auth.rs:352-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L352-L445)
+- [auth.rs:680-780](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L680-L780)
+- [auth.rs:840-920](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L840-L920)
 
 ### Public Secret Validation
 
@@ -342,8 +342,8 @@ Export capability tokens are generated on first startup, persisted under a known
 Comparison across both public and admin boundaries goes through a constant-time equality helper, including cookie verification and CSRF validation.
 
 **Section sources**
-- [alive_export.rs:1-120](file://crates/fumox-server/src/alive_export.rs#L1-L120)
-- [security.rs:13-25](file://crates/fumox-server/src/security.rs#L13-L25)
+- [alive_export.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L1-L120)
+- [security.rs:13-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L13-L25)
 
 ## Error Reference
 
@@ -379,13 +379,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:263-333](file://crates/fumox-server/src/serve.rs#L263-L333)
-- [auth.rs:352-445](file://crates/fumox-server/src/admin/auth.rs#L352-L445)
+- [serve.rs:263-333](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L263-L333)
+- [auth.rs:352-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L352-L445)
 
 **Section sources**
-- [serve.rs:263-333](file://crates/fumox-server/src/serve.rs#L263-L333)
-- [auth.rs:352-445](file://crates/fumox-server/src/admin/auth.rs#L352-L445)
-- [alive_export.rs:352-420](file://crates/fumox-server/src/alive_export.rs#L352-L420)
+- [serve.rs:263-333](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L263-L333)
+- [auth.rs:352-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L352-L445)
+- [alive_export.rs:352-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs#L352-L420)
 
 ## Robust Client Behavior
 
@@ -430,11 +430,11 @@ A practical client loop should combine several safeguards:
 7. Update exported capability tokens when the operator rotates them from the admin UI.
 
 **Section sources**
-- [serve.rs:1-15](file://crates/fumox-server/src/serve.rs#L1-L15)
-- [serve.rs:1174-1248](file://crates/fumox-server/src/serve.rs#L1174-L1248)
-- [security.rs:320-420](file://crates/fumox-server/src/security.rs#L320-L420)
-- [auth.rs:352-445](file://crates/fumox-server/src/admin/auth.rs#L352-L445)
-- [auth.rs:840-920](file://crates/fumox-server/src/admin/auth.rs#L840-L920)
+- [serve.rs:1-15](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L15)
+- [serve.rs:1174-1248](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1174-L1248)
+- [security.rs:320-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/security.rs#L320-L420)
+- [auth.rs:352-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L352-L445)
+- [auth.rs:840-920](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L840-L920)
 
 ## Command-Line Examples
 
@@ -507,10 +507,10 @@ curl -i \
 - CSRF-protected POSTs require the `_csrf` hidden form value bound to the current session cookie.
 
 **Section sources**
-- [serve.rs:171-203](file://crates/fumox-server/src/serve.rs#L171-L203)
-- [serve.rs:1762-1770](file://crates/fumox-server/src/serve.rs#L1762-L1770)
-- [auth.rs:680-780](file://crates/fumox-server/src/admin/auth.rs#L680-L780)
-- [auth.rs:200-220](file://crates/fumox-server/src/admin/auth.rs#L200-L220)
+- [serve.rs:171-203](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L171-L203)
+- [serve.rs:1762-1770](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1762-L1770)
+- [auth.rs:680-780](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L680-L780)
+- [auth.rs:200-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L200-L220)
 
 ## Appendix: Configuration Mapping
 
@@ -539,7 +539,7 @@ Environment-variable conventions:
 - List-valued environment entries use JSON-array syntax, not comma-separated strings.
 
 **Section sources**
-- [config.rs:1-60](file://crates/fumox-core/src/config.rs#L1-L60)
-- [config.rs:819-868](file://crates/fumox-core/src/config.rs#L819-L868)
-- [config.rs:1251-1285](file://crates/fumox-core/src/config.rs#L1251-L1285)
-- [README.md:1-122](file://README.md#L1-L122)
+- [config.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L60)
+- [config.rs:819-868](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L819-L868)
+- [config.rs:1251-1285](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1251-L1285)
+- [README.md:1-122](https://github.com/viktor45/fumox/blob/main/README.md#L1-L122)

@@ -2,21 +2,21 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/logging.rs](file://crates/fumox-core/src/logging.rs)
-- [crates/fumox-core/src/models.rs](file://crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/fetch_log.rs](file://crates/fumox-core/src/repo/fetch_log.rs)
-- [crates/fumox-core/src/repo/proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [crates/fumox-core/src/repo/sources.rs](file://crates/fumox-core/src/repo/sources.rs)
-- [crates/fumox-core/src/geo.rs](file://crates/fumox-core/src/geo.rs)
-- [crates/fumox-server/src/scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
-- [crates/fumox-server/src/ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
-- [crates/fumox-server/src/admin/handlers/logs.rs](file://crates/fumox-server/src/admin/handlers/logs.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-core/src/logging.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs)
+- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [crates/fumox-core/src/repo/fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
+- [crates/fumox-core/src/repo/proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [crates/fumox-core/src/repo/sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
+- [crates/fumox-core/src/geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
+- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [crates/fumox-server/src/admin/handlers/logs.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
 </cite>
 
 ## Table of Contents
@@ -39,8 +39,8 @@ This guide explains how to diagnose and troubleshoot Fumox at the operational le
 Fumox is organized as a server, a health-check daemon, a shared core library, and an external meow-rs tunnel engine used only by the probe. The database is SQLite running in WAL mode and is the single source of truth across components. The public listener exposes subscription endpoints and a healthcheck; the admin listener exposes the web interface and events stream.
 
 **Section sources**
-- [README.md:1-122](file://README.md#L1-L122)
-- [USERGUIDE.md:124-200](file://USERGUIDE.md#L124-L200)
+- [README.md:1-122](https://github.com/viktor45/fumox/blob/main/README.md#L1-L122)
+- [USERGUIDE.md:124-200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L124-L200)
 
 ## System Architecture for Diagnostics
 At diagnostic time, distinguish three execution paths:
@@ -68,10 +68,10 @@ flowchart TB
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:124-200](file://USERGUIDE.md#L124-L200)
-- [crates/fumox-server/src/scheduler.rs:1-40](file://crates/fumox-server/src/scheduler.rs#L1-L40)
-- [crates/fumox-server/src/serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
-- [crates/fumox-probe/src/main.rs:1-30](file://crates/fumox-probe/src/main.rs#L1-L30)
+- [USERGUIDE.md:124-200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L124-L200)
+- [crates/fumox-server/src/scheduler.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L40)
+- [crates/fumox-server/src/serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
+- [crates/fumox-probe/src/main.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L30)
 
 ### How the Pieces Relate to Debugging
 - **Schedule drift**: The scheduler checks enabled sources every 30 seconds, then applies TTL and failure backoff. If a source never succeeds, its retry delay grows from about 60 seconds up to one hour. A “refresh now” request is deduplicated per source with a minimum five-second interval.
@@ -79,10 +79,10 @@ flowchart TB
 - **Probe throughput**: The probe budgets each cycle to 75% of its configured period, splits work into quarantine, coverage, and tunnel lanes, and caps meow-rs unavailability through a batch guard instead of blaming individual proxies on transient engine failures.
 
 **Section sources**
-- [crates/fumox-server/src/scheduler.rs:1-40](file://crates/fumox-server/src/scheduler.rs#L1-L40)
-- [crates/fumox-server/src/scheduler.rs:180-240](file://crates/fumox-server/src/scheduler.rs#L180-L240)
-- [crates/fumox-probe/src/main.rs:150-220](file://crates/fumox-probe/src/main.rs#L150-L220)
-- [crates/fumox-probe/src/main.rs:240-310](file://crates/fumox-probe/src/main.rs#L240-L310)
+- [crates/fumox-server/src/scheduler.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L40)
+- [crates/fumox-server/src/scheduler.rs:180-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L180-L240)
+- [crates/fumox-probe/src/main.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L150-L220)
+- [crates/fumox-probe/src/main.rs:240-310](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L240-L310)
 
 ## Logging Configuration and Structured Output
 
@@ -119,12 +119,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/logging.rs:1-65](file://crates/fumox-core/src/logging.rs#L1-L65)
+- [crates/fumox-core/src/logging.rs:1-65](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs#L1-L65)
 
 **Section sources**
-- [crates/fumox-core/src/logging.rs:1-65](file://crates/fumox-core/src/logging.rs#L1-L65)
-- [crates/fumox-core/src/logging.rs:67-120](file://crates/fumox-core/src/logging.rs#L67-L120)
-- [crates/fumox-core/src/config.rs:1-30](file://crates/fumox-core/src/config.rs#L1-L30)
+- [crates/fumox-core/src/logging.rs:1-65](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs#L1-L65)
+- [crates/fumox-core/src/logging.rs:67-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs#L67-L120)
+- [crates/fumox-core/src/config.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L30)
 
 ## Request Correlation: /sub, /src, Source Fetches, and Probes
 Correlation starts with what you have at hand.
@@ -149,8 +149,8 @@ Subscription and source handlers return different outcomes depending on the unde
 | Incompatible entries skipped | Output plus skip count in `X-Fumox-Skipped` | Pipeline drop rules removed entries; expected if formats change |
 
 **Section sources**
-- [crates/fumox-server/src/serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
-- [crates/fumox-server/src/serve.rs:160-230](file://crates/fumox-server/src/serve.rs#L160-L230)
+- [crates/fumox-server/src/serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
+- [crates/fumox-server/src/serve.rs:160-230](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L160-L230)
 
 ## Inspecting the Admin Panel Log Viewer
 The global fetch log page displays recent entries across all sources, including success or failure, the originating source, error classification, HTTP status when available, body size, number of proxies found, error message, duration, and attempt count.
@@ -178,13 +178,13 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/handlers/logs.rs:1-120](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L120)
-- [crates/fumox-core/src/repo/fetch_log.rs:80-160](file://crates/fumox-core/src/repo/fetch_log.rs#L80-L160)
+- [crates/fumox-server/src/admin/handlers/logs.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L120)
+- [crates/fumox-core/src/repo/fetch_log.rs:80-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L80-L160)
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/logs.rs:1-120](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L120)
-- [crates/fumox-server/src/admin/handlers/logs.rs:120-200](file://crates/fumox-server/src/admin/handlers/logs.rs#L120-L200)
-- [crates/fumox-core/src/repo/fetch_log.rs:1-160](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L160)
+- [crates/fumox-server/src/admin/handlers/logs.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L120)
+- [crates/fumox-server/src/admin/handlers/logs.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L120-L200)
+- [crates/fumox-core/src/repo/fetch_log.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L160)
 
 ## Common Failure Modes
 
@@ -262,11 +262,11 @@ Diagnostics:
 4. Review `proxies.last_t2_failed_at`, `latency_ms`, `speed_mbps`, and trace fields if T2 trace data is available.
 
 **Section sources**
-- [crates/fumox-server/src/ingest.rs:1-120](file://crates/fumox-server/src/ingest.rs#L1-L120)
-- [crates/fumox-server/src/ingest.rs:120-160](file://crates/fumox-server/src/ingest.rs#L120-L160)
-- [crates/fumox-probe/src/main.rs:1-120](file://crates/fumox-probe/src/main.rs#L1-L120)
-- [crates/fumox-probe/src/main.rs:120-200](file://crates/fumox-probe/src/main.rs#L120-L200)
-- [crates/fumox-core/src/repo/proxies.rs:1-120](file://crates/fumox-core/src/repo/proxies.rs#L1-L120)
+- [crates/fumox-server/src/ingest.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L120)
+- [crates/fumox-server/src/ingest.rs:120-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L120-L160)
+- [crates/fumox-probe/src/main.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L120)
+- [crates/fumox-probe/src/main.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L120-L200)
+- [crates/fumox-core/src/repo/proxies.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L120)
 
 ### GeoIP Lookup Misses
 Symptoms:
@@ -286,10 +286,10 @@ Reasons:
 By design, a failing geo lookup does not erase previously stored facts. Transient failures increment an attempt counter but avoid dropping older useful data. The resolver degrades to a no-op with a warning when no database can be opened.
 
 **Section sources**
-- [crates/fumox-core/src/geo.rs:1-60](file://crates/fumox-core/src/geo.rs#L1-L60)
-- [crates/fumox-core/src/geo.rs:80-120](file://crates/fumox-core/src/geo.rs#L80-L120)
-- [crates/fumox-core/src/repo/proxies.rs:20-80](file://crates/fumox-core/src/repo/proxies.rs#L20-L80)
-- [README.md:26-65](file://README.md#L26-L65)
+- [crates/fumox-core/src/geo.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L60)
+- [crates/fumox-core/src/geo.rs:80-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L80-L120)
+- [crates/fumox-core/src/repo/proxies.rs:20-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L20-L80)
+- [README.md:26-65](https://github.com/viktor45/fumox/blob/main/README.md#L26-L65)
 
 ### Schedule Drift
 Symptoms:
@@ -309,8 +309,8 @@ Checks:
 The scheduler treats “never read” journal history differently from “unreadable” journal history. When the journal cannot be read, the source is deliberately held back rather than turned into a fetch storm.
 
 **Section sources**
-- [crates/fumox-server/src/scheduler.rs:1-80](file://crates/fumox-server/src/scheduler.rs#L1-L80)
-- [crates/fumox-server/src/scheduler.rs:200-280](file://crates/fumox-server/src/scheduler.rs#L200-L280)
+- [crates/fumox-server/src/scheduler.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L80)
+- [crates/fumox-server/src/scheduler.rs:200-280](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L200-L280)
 
 ## Direct SQLite Diagnostics
 
@@ -368,11 +368,11 @@ sqlite3 fumox.db \
 | `fetch_log.attempts` | Number of HTTP tries | Retry storms appear as high values and repeated backoffs |
 
 **Section sources**
-- [USERGUIDE.md:124-200](file://USERGUIDE.md#L124-L200)
-- [crates/fumox-core/src/repo/fetch_log.rs:1-120](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
-- [crates/fumox-core/src/repo/sources.rs:1-100](file://crates/fumox-core/src/repo/sources.rs#L1-L100)
-- [crates/fumox-core/src/repo/proxies.rs:60-140](file://crates/fumox-core/src/repo/proxies.rs#L60-L140)
-- [crates/fumox-core/src/models.rs:120-180](file://crates/fumox-core/src/models.rs#L120-L180)
+- [USERGUIDE.md:124-200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L124-L200)
+- [crates/fumox-core/src/repo/fetch_log.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L120)
+- [crates/fumox-core/src/repo/sources.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L100)
+- [crates/fumox-core/src/repo/proxies.rs:60-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L60-L140)
+- [crates/fumox-core/src/models.rs:120-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L120-L180)
 
 ## Concurrency, Throughput, and Cache Diagnostics
 
@@ -411,8 +411,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
-- [crates/fumox-server/src/scheduler.rs:1-40](file://crates/fumox-server/src/scheduler.rs#L1-L40)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/scheduler.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L40)
 
 ### Tracing Slow Path Handlers
 For `/sub` and `/src`:
@@ -443,9 +443,9 @@ Look for:
 - Frequent engine abortion messages around tunnel checks.
 
 **Section sources**
-- [crates/fumox-server/src/serve.rs:40-120](file://crates/fumox-server/src/serve.rs#L40-L120)
-- [crates/fumox-probe/src/main.rs:200-330](file://crates/fumox-probe/src/main.rs#L200-L330)
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/serve.rs:40-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L40-L120)
+- [crates/fumox-probe/src/main.rs:200-330](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L200-L330)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
 
 ### Interpreting Cache Hit Rates
 A healthy subscription loop normally shows high cache hit rates because rendered outputs are cached and refreshed in the background.
@@ -464,8 +464,8 @@ Distinguish cache misses from backend failures:
 - Empty outputs caused by quarantine/removal are valid and indicated by specific warning headers.
 
 **Section sources**
-- [crates/fumox-server/src/serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
-- [crates/fumox-server/src/serve.rs:120-200](file://crates/fumox-server/src/serve.rs#L120-L200)
+- [crates/fumox-server/src/serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
+- [crates/fumox-server/src/serve.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L120-L200)
 
 ## Operational Command Examples
 
@@ -508,8 +508,8 @@ The admin-side event bus publishes fetch events to the SSE endpoint. Operators c
 These help identify whether a fetch was throttled by concurrency limits, actually emitted outbound I/O, completed, or failed.
 
 **Section sources**
-- [crates/fumox-server/src/serve.rs:120-200](file://crates/fumox-server/src/serve.rs#L120-L200)
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/serve.rs:120-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L120-L200)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
 
 ### Reproducing Intermittent Connection Problems
 1. Record the source URL, profile, and exact timestamps.
@@ -532,8 +532,8 @@ Diagnostic questions:
 The resolver and dial path share SSRF checks so that diagnostic lookups and actual network paths behave consistently.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:100-140](file://crates/fumox-core/src/config.rs#L100-L140)
-- [crates/fumox-core/src/geo.rs:10-40](file://crates/fumox-core/src/geo.rs#L10-L40)
+- [crates/fumox-core/src/config.rs:100-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L100-L140)
+- [crates/fumox-core/src/geo.rs:10-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L10-L40)
 
 ### Host Gating
 Host allowlists affect:
@@ -565,9 +565,9 @@ Operational safety recommendations:
 - Keep admin token out of regular logs.
 
 **Section sources**
-- [README.md:48-100](file://README.md#L48-L100)
-- [crates/fumox-server/src/serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
-- [crates/fumox-core/src/repo/proxies.rs:80-160](file://crates/fumox-core/src/repo/proxies.rs#L80-L160)
+- [README.md:48-100](https://github.com/viktor45/fumox/blob/main/README.md#L48-L100)
+- [crates/fumox-server/src/serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
+- [crates/fumox-core/src/repo/proxies.rs:80-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L80-L160)
 
 ## Troubleshooting Decision Flow
 ```mermaid
@@ -589,6 +589,6 @@ flowchart TD
 ```
 
 ## Conclusion
-Effective Fumox diagnostics depends on separating the three layers—subscription render, scheduled ingestion, and health probing—and correlating them through the SQLite-backed journal and event system. Logs reveal how the process decided what to emit; the database reveals what persisted; the admin panel offers a structured window into both; and direct SQLite inspection provides ground truth.
+Effective Fumox diagnostics depends on separating the three layers (subscription render, scheduled ingestion, and health probing) and correlating them through the SQLite-backed journal and event system. Logs reveal how the process decided what to emit; the database reveals what persisted; the admin panel offers a structured window into both; and direct SQLite inspection provides ground truth.
 
 For repeatable troubleshooting, always anchor evidence to identifiers: source IDs, proxy fingerprints, fetch-log keys, profile identifiers, and Unix timestamps. Avoid copying secrets, raw proxy lines, credentials, or full database dumps into logs. Where necessary, redact sensitive fields and prefer focused queries that reproduce the diagnostic question.

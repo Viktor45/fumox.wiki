@@ -2,15 +2,15 @@
 
 <cite>
 **Referenced Files in This Document**
-- [lib.rs](file://crates/fumox-core/src/lib.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [parsers/mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
-- [parsers/uri.rs](file://crates/fumox-core/src/parsers/uri.rs)
-- [parsers/vmess.rs](file://crates/fumox-core/src/parsers/vmess.rs)
-- [parsers/ss.rs](file://crates/fumox-core/src/parsers/ss.rs)
-- [parsers/clash.rs](file://crates/fumox-core/src/parsers/clash.rs)
-- [parsers/singbox.rs](file://crates/fumox-core/src/parsers/singbox.rs)
-- [tls.rs](file://crates/fumox-core/src/tls.rs)
+- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [parsers/uri.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs)
+- [parsers/vmess.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs)
+- [parsers/ss.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs)
+- [parsers/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs)
+- [parsers/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs)
+- [tls.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs)
 </cite>
 
 ## Table of Contents
@@ -63,19 +63,19 @@ graph TB
 ```
 
 **Diagram sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [models.rs:13-97](file://crates/fumox-core/src/models.rs#L13-L97)
-- [parsers/mod.rs:1-84](file://crates/fumox-core/src/parsers/mod.rs#L1-L84)
-- [parsers/uri.rs:17-187](file://crates/fumox-core/src/parsers/uri.rs#L17-L187)
-- [parsers/vmess.rs:1-29](file://crates/fumox-core/src/parsers/vmess.rs#L1-L29)
-- [parsers/ss.rs:1-38](file://crates/fumox-core/src/parsers/ss.rs#L1-L38)
-- [parsers/clash.rs:1-48](file://crates/fumox-core/src/parsers/clash.rs#L1-L48)
-- [parsers/singbox.rs:1-51](file://crates/fumox-core/src/parsers/singbox.rs#L1-L51)
-- [tls.rs:1-30](file://crates/fumox-core/src/tls.rs#L1-L30)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [models.rs:13-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L13-L97)
+- [parsers/mod.rs:1-84](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L84)
+- [parsers/uri.rs:17-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L17-L187)
+- [parsers/vmess.rs:1-29](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L1-L29)
+- [parsers/ss.rs:1-38](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L1-L38)
+- [parsers/clash.rs:1-48](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L1-L48)
+- [parsers/singbox.rs:1-51](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L1-L51)
+- [tls.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs#L1-L30)
 
 **Section sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [parsers/mod.rs:1-84](file://crates/fumox-core/src/parsers/mod.rs#L1-L84)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [parsers/mod.rs:1-84](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L84)
 
 ## Core Components
 
@@ -99,9 +99,9 @@ Fumox models transport protocols with the `Scheme` enumeration. Each variant rep
 `Scheme::is_probeable()` explicitly excludes TUIC and Mieru because they are UDP-only in Fumox’s probe path; rows for those protocols stay permanently classified as `unknown` for health filtering even though they still pass health filters where applicable.
 
 **Section sources**
-- [models.rs:13-97](file://crates/fumox-core/src/models.rs#L13-L97)
-- [models.rs:101-116](file://crates/fumox-core/src/models.rs#L101-L116)
-- [parsers/mod.rs:16-46](file://crates/fumox-core/src/parsers/mod.rs#L16-L46)
+- [models.rs:13-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L13-L97)
+- [models.rs:101-116](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L101-L116)
+- [parsers/mod.rs:16-46](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L16-L46)
 
 ### Status Model
 Proxy health is modeled separately from the protocol definition:
@@ -117,7 +117,7 @@ Proxy health is modeled separately from the protocol definition:
 The important distinction is: **status is lifecycle metadata**, not part of the protocol identity used to build a network connection.
 
 **Section sources**
-- [models.rs:123-219](file://crates/fumox-core/src/models.rs#L123-L219)
+- [models.rs:123-219](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L123-L219)
 
 ### Parameter Model
 A `Param` keeps an ordered key/value pair. This is essential because some URI schemes must round-trip precisely while preserving unknown fields.
@@ -132,8 +132,8 @@ A `Param` keeps an ordered key/value pair. This is essential because some URI sc
 Unknown parameters survive parsing and re-serialization. This preserves compatibility with producer tools that add custom fields.
 
 **Section sources**
-- [models.rs:280-344](file://crates/fumox-core/src/models.rs#L280-L344)
-- [parsers/uri.rs:641-709](file://crates/fumox-core/src/parsers/uri.rs#L641-L709)
+- [models.rs:280-344](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L280-L344)
+- [parsers/uri.rs:641-709](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L641-L709)
 
 ### Central Representation: ProxyEntry
 The `ProxyEntry` is the canonical in-memory proxy record.
@@ -153,8 +153,8 @@ The `ProxyEntry` is the canonical in-memory proxy record.
 The credential field is deliberately excluded from serialization. Raw lines containing credentials should also be considered sensitive outside trusted logs.
 
 **Section sources**
-- [models.rs:393-520](file://crates/fumox-core/src/models.rs#L393-L520)
-- [parsers/mod.rs:64-84](file://crates/fumox-core/src/parsers/mod.rs#L64-L84)
+- [models.rs:393-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L393-L520)
+- [parsers/mod.rs:64-84](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L64-L84)
 
 ### URI-Specific Entry Construction
 For the generic URI-family schemes, the parser builds a `ProxyEntry` directly from decomposed parts:
@@ -169,8 +169,8 @@ For the generic URI-family schemes, the parser builds a `ProxyEntry` directly fr
 SOCKS5 is an exception: it may accept entries without authentication when present in real feeds.
 
 **Section sources**
-- [parsers/uri.rs:403-474](file://crates/fumox-core/src/parsers/uri.rs#L403-L474)
-- [parsers/uri.rs:789-807](file://crates/fumox-core/src/parsers/uri.rs#L789-L807)
+- [parsers/uri.rs:403-474](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L403-L474)
+- [parsers/uri.rs:789-807](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L789-L807)
 
 ## Architecture Overview
 
@@ -205,12 +205,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [parsers/mod.rs:60-107](file://crates/fumox-core/src/parsers/mod.rs#L60-L107)
-- [parsers/clash.rs:173-225](file://crates/fumox-core/src/parsers/clash.rs#L173-L225)
-- [parsers/singbox.rs:186-249](file://crates/fumox-core/src/parsers/singbox.rs#L186-L249)
+- [parsers/mod.rs:60-107](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L60-L107)
+- [parsers/clash.rs:173-225](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L173-L225)
+- [parsers/singbox.rs:186-249](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L186-L249)
 
 **Section sources**
-- [parsers/mod.rs:60-107](file://crates/fumox-core/src/parsers/mod.rs#L60-L107)
+- [parsers/mod.rs:60-107](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L60-L107)
 
 ### Transport vs Format Distinction
 | Input format | What it carries | Conversion rule |
@@ -230,8 +230,8 @@ Subscription **output formats** are generated later from stored `ProxyEntry` rec
 The critical point is that output format selection does not change the underlying `ProxyEntry`; it only affects how the same fields are rendered into a target consumer.
 
 **Section sources**
-- [parsers/clash.rs:1-48](file://crates/fumox-core/src/parsers/clash.rs#L1-L48)
-- [parsers/singbox.rs:1-51](file://crates/fumox-core/src/parsers/singbox.rs#L1-L51)
+- [parsers/clash.rs:1-48](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L1-L48)
+- [parsers/singbox.rs:1-51](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L1-L51)
 
 ## Detailed Component Analysis
 
@@ -290,10 +290,10 @@ classDiagram
 ```
 
 **Diagram sources**
-- [parsers/uri.rs:17-24](file://crates/fumox-core/src/parsers/uri.rs#L17-L24)
-- [parsers/uri.rs:26-185](file://crates/fumox-core/src/parsers/uri.rs#L26-L185)
-- [models.rs:393-467](file://crates/fumox-core/src/models.rs#L393-L467)
-- [models.rs:319-344](file://crates/fumox-core/src/models.rs#L319-L344)
+- [parsers/uri.rs:17-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L17-L24)
+- [parsers/uri.rs:26-185](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L26-L185)
+- [models.rs:393-467](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L393-L467)
+- [models.rs:319-344](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L319-L344)
 
 #### VLESS
 - Required: UUID credential.
@@ -306,8 +306,8 @@ Common pitfalls:
 - Reality configuration requires both the public key and short ID if produced by the toolchain.
 
 **Section sources**
-- [parsers/uri.rs:26-68](file://crates/fumox-core/src/parsers/uri.rs#L26-L68)
-- [parsers/uri.rs:403-474](file://crates/fumox-core/src/parsers/uri.rs#L403-L474)
+- [parsers/uri.rs:26-68](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L26-L68)
+- [parsers/uri.rs:403-474](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L403-L474)
 
 #### VMess
 VMess is structurally different: the transport token is followed by a base64-encoded JSON object, optionally with a redundant fragment.
@@ -345,8 +345,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [parsers/vmess.rs:30-152](file://crates/fumox-core/src/parsers/vmess.rs#L30-L152)
-- [parsers/uri.rs:755-788](file://crates/fumox-core/src/parsers/uri.rs#L755-L788)
+- [parsers/vmess.rs:30-152](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L30-L152)
+- [parsers/uri.rs:755-788](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L755-L788)
 
 Validation rules:
 - Empty payload → malformed.
@@ -356,9 +356,9 @@ Validation rules:
 - Parameter count and size are bounded.
 
 **Section sources**
-- [parsers/vmess.rs:1-37](file://crates/fumox-core/src/parsers/vmess.rs#L1-L37)
-- [parsers/vmess.rs:38-152](file://crates/fumox-core/src/parsers/vmess.rs#L38-L152)
-- [parsers/vmess.rs:154-218](file://crates/fumox-core/src/parsers/vmess.rs#L154-L218)
+- [parsers/vmess.rs:1-37](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L1-L37)
+- [parsers/vmess.rs:38-152](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L38-L152)
+- [parsers/vmess.rs:154-218](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L154-L218)
 
 #### Shadowsocks
 Shadowsocks supports two wire formats:
@@ -394,9 +394,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [parsers/ss.rs:39-83](file://crates/fumox-core/src/parsers/ss.rs#L39-L83)
-- [parsers/ss.rs:85-116](file://crates/fumox-core/src/parsers/ss.rs#L85-L116)
-- [parsers/ss.rs:118-164](file://crates/fumox-core/src/parsers/ss.rs#L118-L164)
+- [parsers/ss.rs:39-83](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L39-L83)
+- [parsers/ss.rs:85-116](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L85-L116)
+- [parsers/ss.rs:118-164](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L118-L164)
 
 Pitfalls:
 - Missing `@` → invalid.
@@ -407,8 +407,8 @@ Pitfalls:
 - Line breaks in credential/host/name are rejected.
 
 **Section sources**
-- [parsers/ss.rs:1-38](file://crates/fumox-core/src/parsers/ss.rs#L1-L38)
-- [parsers/ss.rs:39-164](file://crates/fumox-core/src/parsers/ss.rs#L39-L164)
+- [parsers/ss.rs:1-38](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L1-L38)
+- [parsers/ss.rs:39-164](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L39-L164)
 
 #### Trojan
 - Password-based transport.
@@ -420,8 +420,8 @@ Common issues:
 - TLS options such as server-name indication, ALPN, and certificate verification toggles must match downstream clients.
 
 **Section sources**
-- [parsers/uri.rs:46-68](file://crates/fumox-core/src/parsers/uri.rs#L46-L68)
-- [parsers/uri.rs:789-807](file://crates/fumox-core/src/parsers/uri.rs#L789-L807)
+- [parsers/uri.rs:46-68](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L46-L68)
+- [parsers/uri.rs:789-807](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L789-L807)
 
 #### Hysteria2
 - UDP-based transport.
@@ -430,32 +430,32 @@ Common issues:
 - Does not have native T2 probe support for TUIC/Mieru only; Hysteria2 remains probeable according to `Scheme::is_probeable()`.
 
 **Section sources**
-- [models.rs:39-64](file://crates/fumox-core/src/models.rs#L39-L64)
-- [parsers/uri.rs:70-86](file://crates/fumox-core/src/parsers/uri.rs#L70-L86)
+- [models.rs:39-64](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L39-L64)
+- [parsers/uri.rs:70-86](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L70-L86)
 
 #### TUIC
 - URI-family scheme with connection parameters such as congestion control, server-name indication, ALPN, UDP relay mode, and SNI disablement.
 - Marked non-probeable in Fumox’s health system because it is treated as UDP-only.
 
 **Section sources**
-- [models.rs:83-93](file://crates/fumox-core/src/models.rs#L83-L93)
-- [parsers/uri.rs:88-107](file://crates/fumox-core/src/parsers/uri.rs#L88-L107)
+- [models.rs:83-93](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L83-L93)
+- [parsers/uri.rs:88-107](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L88-L107)
 
 #### Mieru
 - URI-family scheme with minimal transport parameters, notably SNI.
 - Also marked non-probeable.
 
 **Section sources**
-- [models.rs:83-93](file://crates/fumox-core/src/models.rs#L83-L93)
-- [parsers/uri.rs:123-131](file://crates/fumox-core/src/parsers/uri.rs#L123-L131)
+- [models.rs:83-93](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L83-L93)
+- [parsers/uri.rs:123-131](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L123-L131)
 
 #### SOCKS5
 - May exist without authentication in the wild, despite having `username` and `password` as credential fields in Clash-style formats.
 - For general URI-family parsing, missing credential is acceptable when the scheme spec allows it.
 
 **Section sources**
-- [parsers/uri.rs:133-141](file://crates/fumox-core/src/parsers/uri.rs#L133-L141)
-- [parsers/clash.rs:112-121](file://crates/fumox-core/src/parsers/clash.rs#L112-L121)
+- [parsers/uri.rs:133-141](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L133-L141)
+- [parsers/clash.rs:112-121](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L112-L121)
 
 #### Snell
 - Uses a single shared secret as the userinfo-like credential.
@@ -463,14 +463,14 @@ Common issues:
 - Meow-rs rejects incompatible combinations; Fumox keeps the keys and lets the runtime engine enforce them.
 
 **Section sources**
-- [parsers/uri.rs:143-156](file://crates/fumox-core/src/parsers/uri.rs#L143-L156)
+- [parsers/uri.rs:143-156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L143-L156)
 
 #### AnyTLS
 - TLS-shaped protocol whose security behavior mirrors typical TLS-capable transports.
 - Supports SNI, ALPN, fingerprinting, UDP, and TLS-insecurity flags.
 
 **Section sources**
-- [parsers/uri.rs:158-170](file://crates/fumox-core/src/parsers/uri.rs#L158-L170)
+- [parsers/uri.rs:158-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L158-L170)
 
 #### Naïve
 - Recognized specially because `naive+https://` and `naive+quic://` are different scheme identities.
@@ -478,8 +478,8 @@ Common issues:
 - During serialization, the synthetic transport parameter reconstructs the correct URI prefix and is not emitted as a normal query key.
 
 **Section sources**
-- [parsers/mod.rs:80-107](file://crates/fumox-core/src/parsers/mod.rs#L80-L107)
-- [parsers/uri.rs:172-187](file://crates/fumox-core/src/parsers/uri.rs#L172-L187)
+- [parsers/mod.rs:80-107](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L80-L107)
+- [parsers/uri.rs:172-187](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L172-L187)
 
 ### Clash / Mihomo YAML Parser
 Clash subscriptions expose proxies under a `proxies` array. Fumox consumes only that array, ignoring groups and routing rules.
@@ -530,10 +530,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [parsers/clash.rs:173-225](file://crates/fumox-core/src/parsers/clash.rs#L173-L225)
-- [parsers/clash.rs:230-285](file://crates/fumox-core/src/parsers/clash.rs#L230-L285)
-- [parsers/clash.rs:288-387](file://crates/fumox-core/src/parsers/clash.rs#L288-L387)
-- [parsers/clash.rs:389-449](file://crates/fumox-core/src/parsers/clash.rs#L389-L449)
+- [parsers/clash.rs:173-225](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L173-L225)
+- [parsers/clash.rs:230-285](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L230-L285)
+- [parsers/clash.rs:288-387](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L288-L387)
+- [parsers/clash.rs:389-449](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L389-L449)
 
 Common pitfalls:
 - An empty `server` is invalid, not a zero-sized proxy.
@@ -542,9 +542,9 @@ Common pitfalls:
 - A socks5 entry containing only `username` must store the positional empty password slot as `onlyuser:`.
 
 **Section sources**
-- [parsers/clash.rs:1-48](file://crates/fumox-core/src/parsers/clash.rs#L1-L48)
-- [parsers/clash.rs:173-387](file://crates/fumox-core/src/parsers/clash.rs#L173-L387)
-- [parsers/clash.rs:389-449](file://crates/fumox-core/src/parsers/clash.rs#L389-L449)
+- [parsers/clash.rs:1-48](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L1-L48)
+- [parsers/clash.rs:173-387](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L173-L387)
+- [parsers/clash.rs:389-449](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L389-L449)
 
 ### Sing-Box / Xray JSON Parser
 Fumox supports two dialects sharing an `outbounds` array:
@@ -604,10 +604,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [parsers/singbox.rs:186-249](file://crates/fumox-core/src/parsers/singbox.rs#L186-L249)
-- [parsers/singbox.rs:254-297](file://crates/fumox-core/src/parsers/singbox.rs#L254-L297)
-- [parsers/singbox.rs:300-418](file://crates/fumox-core/src/parsers/singbox.rs#L300-L418)
-- [parsers/singbox.rs:420-557](file://crates/fumox-core/src/parsers/singbox.rs#L420-L557)
+- [parsers/singbox.rs:186-249](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L186-L249)
+- [parsers/singbox.rs:254-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L254-L297)
+- [parsers/singbox.rs:300-418](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L300-L418)
+- [parsers/singbox.rs:420-557](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L420-L557)
 
 Common pitfalls:
 - A sing-box SOCKS outbound without `version=5` is unsupported.
@@ -617,9 +617,9 @@ Common pitfalls:
 - Non-object outbound elements are counted as invalid.
 
 **Section sources**
-- [parsers/singbox.rs:1-51](file://crates/fumox-core/src/parsers/singbox.rs#L1-L51)
-- [parsers/singbox.rs:186-418](file://crates/fumox-core/src/parsers/singbox.rs#L186-L418)
-- [parsers/singbox.rs:420-557](file://crates/fumox-core/src/parsers/singbox.rs#L420-L557)
+- [parsers/singbox.rs:1-51](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L1-L51)
+- [parsers/singbox.rs:186-418](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L186-L418)
+- [parsers/singbox.rs:420-557](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L420-L557)
 
 ### Parsing Behavior Summary
 Every URI-family transport follows roughly the same grammar:
@@ -645,9 +645,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [parsers/uri.rs:208-257](file://crates/fumox-core/src/parsers/uri.rs#L208-L257)
-- [parsers/uri.rs:287-350](file://crates/fumox-core/src/parsers/uri.rs#L287-L350)
-- [parsers/uri.rs:641-709](file://crates/fumox-core/src/parsers/uri.rs#L641-L709)
+- [parsers/uri.rs:208-257](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L208-L257)
+- [parsers/uri.rs:287-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L287-L350)
+- [parsers/uri.rs:641-709](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L641-L709)
 
 ### Validation and Limits
 | Limit | Default | Purpose |
@@ -667,11 +667,11 @@ Additional semantic validations:
 - The special insecure-token spellings are normalized consistently.
 
 **Section sources**
-- [parsers/mod.rs:90-107](file://crates/fumox-core/src/parsers/mod.rs#L90-L107)
-- [parsers/uri.rs:350-373](file://crates/fumox-core/src/parsers/uri.rs#L350-L373)
-- [parsers/uri.rs:567-634](file://crates/fumox-core/src/parsers/uri.rs#L567-L634)
-- [parsers/vmess.rs:124-152](file://crates/fumox-core/src/parsers/vmess.rs#L124-L152)
-- [parsers/clash.rs:331-360](file://crates/fumox-core/src/parsers/clash.rs#L331-L360)
+- [parsers/mod.rs:90-107](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L90-L107)
+- [parsers/uri.rs:350-373](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L350-L373)
+- [parsers/uri.rs:567-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L567-L634)
+- [parsers/vmess.rs:124-152](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L124-L152)
+- [parsers/clash.rs:331-360](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L331-L360)
 
 ### Normalized Representations
 There are three useful views of the same proxy:
@@ -695,9 +695,9 @@ Examples of meaning (not literal code):
 All of these converge onto a `ProxyEntry` with `scheme`, `host`, `port`, `credential`, `params`, and display metadata.
 
 **Section sources**
-- [models.rs:393-520](file://crates/fumox-core/src/models.rs#L393-L520)
-- [parsers/vmess.rs:154-218](file://crates/fumox-core/src/parsers/vmess.rs#L154-L218)
-- [parsers/ss.rs:208-259](file://crates/fumox-core/src/parsers/ss.rs#L208-L259)
+- [models.rs:393-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L393-L520)
+- [parsers/vmess.rs:154-218](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L154-L218)
+- [parsers/ss.rs:208-259](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L208-L259)
 
 ## Dependency Analysis
 The core dependency direction is from format-specific parsers into the shared domain model.
@@ -718,8 +718,8 @@ graph LR
 ```
 
 **Diagram sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [parsers/mod.rs:1-29](file://crates/fumox-core/src/parsers/mod.rs#L1-L29)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [parsers/mod.rs:1-29](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L29)
 
 Coupling characteristics:
 
@@ -735,9 +735,9 @@ Potential risks:
 - Insecure parameter detection spans multiple consumers, so the alias list is the single source of truth.
 
 **Section sources**
-- [parsers/mod.rs:1-29](file://crates/fumox-core/src/parsers/mod.rs#L1-L29)
-- [parsers/uri.rs:187-207](file://crates/fumox-core/src/parsers/uri.rs#L187-L207)
-- [models.rs:331-344](file://crates/fumox-core/src/models.rs#L331-L344)
+- [parsers/mod.rs:1-29](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L1-L29)
+- [parsers/uri.rs:187-207](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L187-L207)
+- [models.rs:331-344](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L331-L344)
 
 ## Performance Considerations
 Fumox applies several bounded-cost safeguards to prevent abusive feeds from affecting availability:
@@ -780,8 +780,8 @@ Additionally:
 - REALITY inference should be explicit when desired; relying only on presence of public key can unintentionally enable REALITY-like semantics depending on context.
 
 **Section sources**
-- [models.rs:344-373](file://crates/fumox-core/src/models.rs#L344-L373)
-- [parsers/singbox.rs:530-557](file://crates/fumox-core/src/parsers/singbox.rs#L530-L557)
+- [models.rs:344-373](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L344-L373)
+- [parsers/singbox.rs:530-557](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L530-L557)
 
 ### Hostname Matching and SNI
 SNI is a transport-side negotiation hint in several protocols. It is stored as a parameter and should not be assumed identical to the connection hostname. Operators should ensure:
@@ -801,9 +801,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [models.rs:432-449](file://crates/fumox-core/src/models.rs#L432-L449)
-- [parsers/uri.rs:70-86](file://crates/fumox-core/src/parsers/uri.rs#L70-L86)
-- [parsers/uri.rs:158-170](file://crates/fumox-core/src/parsers/uri.rs#L158-L170)
+- [models.rs:432-449](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L432-L449)
+- [parsers/uri.rs:70-86](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L70-L86)
+- [parsers/uri.rs:158-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L158-L170)
 
 ### TLS Cryptographic Provider Initialization
 Fumox installs `ring` as the default rustls crypto provider to satisfy reqwest built with rustls but without the default provider feature. The initialization is idempotent: if another provider is already installed, Fumox keeps it rather than panicking.
@@ -819,7 +819,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [tls.rs:1-30](file://crates/fumox-core/src/tls.rs#L1-L30)
+- [tls.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs#L1-L30)
 
 ### Geographic and Health Metadata Clarification
 Geographic information and health indicators are metadata about proxies rather than protocol parameters. In the Fumox repository analyzed here:
@@ -832,9 +832,9 @@ Geographic information and health indicators are metadata about proxies rather t
 Operators should not infer country or probeability from URI/query-only fields; use the resolved profiles, probes, and status columns exposed by Fumox’s data API or storage layer.
 
 **Section sources**
-- [models.rs:123-219](file://crates/fumox-core/src/models.rs#L123-L219)
-- [models.rs:579-641](file://crates/fumox-core/src/models.rs#L579-L641)
-- [models.rs:462-520](file://crates/fumox-core/src/models.rs#L462-L520)
+- [models.rs:123-219](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L123-L219)
+- [models.rs:579-641](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L579-L641)
+- [models.rs:462-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L462-L520)
 
 ## Troubleshooting Guide
 
@@ -854,11 +854,11 @@ Operators should not infer country or probeability from URI/query-only fields; u
 | Secret appears in exported data | Accidentally exposing `raw_line` or credential-containing logs | Review serializers and logging scopes; `raw_line` and `credential` are internally secret. |
 
 **Section sources**
-- [parsers/mod.rs:90-107](file://crates/fumox-core/src/parsers/mod.rs#L90-L107)
-- [parsers/uri.rs:287-373](file://crates/fumox-core/src/parsers/uri.rs#L287-L373)
-- [parsers/vmess.rs:30-75](file://crates/fumox-core/src/parsers/vmess.rs#L30-L75)
-- [parsers/ss.rs:85-164](file://crates/fumox-core/src/parsers/ss.rs#L85-L164)
-- [models.rs:83-93](file://crates/fumox-core/src/models.rs#L83-L93)
+- [parsers/mod.rs:90-107](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L90-L107)
+- [parsers/uri.rs:287-373](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L287-L373)
+- [parsers/vmess.rs:30-75](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L30-L75)
+- [parsers/ss.rs:85-164](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L85-L164)
+- [models.rs:83-93](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L83-L93)
 
 ## Conclusion
 Fumox separates three layers:

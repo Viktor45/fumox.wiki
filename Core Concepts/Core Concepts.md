@@ -2,17 +2,17 @@
 
 <cite>
 **Referenced Files in This Document**
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [lib.rs](file://crates/fumox-core/src/lib.rs)
-- [ingest.rs](file://crates/fumox-core/src/ingest.rs)
-- [pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [geo.rs](file://crates/fumox-core/src/geo.rs)
-- [main.rs](file://crates/fumox-probe/src/main.rs)
-- [clash.rs](file://crates/fumox-core/src/formats/clash.rs)
-- [singbox.rs](file://crates/fumox-core/src/formats/singbox.rs)
-- [formats/mod.rs](file://crates/fumox-core/src/formats/mod.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs)
+- [singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs)
+- [formats/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
 </cite>
 
 ## Table of Contents
@@ -50,9 +50,9 @@ graph TB
 [No sources needed since this diagram shows conceptual deployment roles without mapping specific lines]
 
 **Section sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [config.rs:1-40](file://crates/fumox-core/src/config.rs#L1-L40)
-- [main.rs:1-22](file://crates/fumox-probe/src/main.rs#L1-L22)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [config.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L40)
+- [main.rs:1-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L22)
 
 ## Core Components
 At the conceptual level, Fumox turns heterogeneous upstream feeds into dependable, formatted proxies through four core abstractions:
@@ -65,18 +65,18 @@ At the conceptual level, Fumox turns heterogeneous upstream feeds into dependabl
 | Health state | The current confidence level of a proxy | `ProxyStatus` enum plus probe/meow metrics | `[probe]`, `[meow]`, `[retention]` |
 
 **Important distinction:**
-- **Sources versus profiles:** A source defines *ingestion* — where the server downloads an aggregated list and how it is parsed. A profile defines *output* — which sources are combined, which transformations apply, and whether the result is returned as a Clash/Mihomo YAML document, a sing-box JSON document, a plain URI list, or base64-encoded text.
+- **Sources versus profiles:** A source defines *ingestion*: where the server downloads an aggregated list and how it is parsed. A profile defines *output*: which sources are combined, which transformations apply, and whether the result is returned as a Clash/Mihomo YAML document, a sing-box JSON document, a plain URI list, or base64-encoded text.
 - **Transport formats versus subscription formats:** Transport formats describe the individual proxy wire (for example `vless`, `vmess`, `trojan`, `shadowsocks`, `hysteria2`, `tuic`, `socks5`, `naive`, `snell`, `anytls`). Subscription formats describe the whole document produced for clients.
 
 **Section sources**
-- [models.rs:13-115](file://crates/fumox-core/src/models.rs#L13-L115)
-- [models.rs:520-980](file://crates/fumox-core/src/models.rs#L520-L980)
-- [formats/mod.rs:1-25](file://crates/fumox-core/src/formats/mod.rs#L1-L25)
+- [models.rs:13-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L13-L115)
+- [models.rs:520-980](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L520-L980)
+- [formats/mod.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L25)
 
 ## Architecture Overview
 Fumox operates along two parallel tracks:
-1. Ingestion and normalization — downloading sources, parsing entries, deduplicating, filtering, enriching, storing, and exposing them.
-2. Health verification — running reachability checks and tunnel tests, maintaining lifecycle states, and updating recent results.
+1. Ingestion and normalization: downloading sources, parsing entries, deduplicating, filtering, enriching, storing, and exposing them.
+2. Health verification: running reachability checks and tunnel tests, maintaining lifecycle states, and updating recent results.
 
 ```mermaid
 flowchart TD
@@ -95,10 +95,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:1-20](file://crates/fumox-server/src/pipeline.rs#L1-L20)
-- [fetcher.rs:1-25](file://crates/fumox-server/src/fetcher.rs#L1-L25)
-- [main.rs:1-22](file://crates/fumox-probe/src/main.rs#L1-L22)
-- [config.rs:130-180](file://crates/fumox-core/src/config.rs#L130-L180)
+- [pipeline.rs:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L20)
+- [fetcher.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L25)
+- [main.rs:1-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L22)
+- [config.rs:130-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L130-L180)
 
 ## Detailed Component Analysis
 
@@ -128,9 +128,9 @@ Some important behavioral facts about these schemes are defined directly in the 
 | `anytls` | TLS-shaped padding transport | Has explicit native support |
 
 **Section sources**
-- [models.rs:13-115](file://crates/fumox-core/src/models.rs#L13-L115)
-- [clash.rs:1-55](file://crates/fumox-core/src/formats/clash.rs#L1-L55)
-- [singbox.rs:1-55](file://crates/fumox-core/src/formats/singbox.rs#L1-L55)
+- [models.rs:13-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L13-L115)
+- [clash.rs:1-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L1-L55)
+- [singbox.rs:1-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L1-L55)
 
 #### Subscription Output Formats
 Output formats describe the whole document delivered by a profile endpoint:
@@ -177,15 +177,15 @@ classDiagram
 ```
 
 **Diagram sources**
-- [models.rs:260-430](file://crates/fumox-core/src/models.rs#L260-L430)
-- [formats/mod.rs:1-120](file://crates/fumox-core/src/formats/mod.rs#L1-L120)
-- [clash.rs:18-55](file://crates/fumox-core/src/formats/clash.rs#L18-L55)
-- [singbox.rs:18-55](file://crates/fumox-core/src/formats/singbox.rs#L18-L55)
+- [models.rs:260-430](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L260-L430)
+- [formats/mod.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L120)
+- [clash.rs:18-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L18-L55)
+- [singbox.rs:18-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L18-L55)
 
 **Section sources**
-- [formats/mod.rs:1-200](file://crates/fumox-core/src/formats/mod.rs#L1-L200)
-- [clash.rs:1-60](file://crates/fumox-core/src/formats/clash.rs#L1-L60)
-- [singbox.rs:1-80](file://crates/fumox-core/src/formats/singbox.rs#L1-L80)
+- [formats/mod.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L200)
+- [clash.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L1-L60)
+- [singbox.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L1-L80)
 
 ### Sources versus Profiles
 A **source** answers these questions:
@@ -222,13 +222,13 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [models.rs:520-980](file://crates/fumox-core/src/models.rs#L520-L980)
-- [pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
+- [models.rs:520-980](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L520-L980)
+- [pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
 
 **Section sources**
-- [models.rs:520-980](file://crates/fumox-core/src/models.rs#L520-L980)
-- [repo/sources.rs:1-140](file://crates/fumox-core/src/repo/sources.rs#L1-L140)
-- [pipeline.rs:1-120](file://crates/fumox-server/src/pipeline.rs#L1-L120)
+- [models.rs:520-980](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L520-L980)
+- [repo/sources.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L140)
+- [pipeline.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L120)
 
 ### Health States and Verification Pipelines
 A proxy’s health state is not merely “reachable” or “unreachable.” It reflects staged evidence collected over time.
@@ -268,9 +268,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [main.rs:1-22](file://crates/fumox-probe/src/main.rs#L1-L22)
-- [config.rs:430-503](file://crates/fumox-core/src/config.rs#L430-L503)
-- [models.rs:145-188](file://crates/fumox-core/src/models.rs#L145-L188)
+- [main.rs:1-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L22)
+- [config.rs:430-503](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L430-L503)
+- [models.rs:145-188](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L145-L188)
 
 Key concepts:
 - **T1** verifies connectivity using TCP and TLS.
@@ -279,8 +279,8 @@ Key concepts:
 - The probe is designed to be restart-safe: schedules, failure counts, quarantine dates, and queue state persist in SQLite.
 
 **Section sources**
-- [models.rs:145-188](file://crates/fumox-core/src/models.rs#L145-L188)
-- [main.rs:1-180](file://crates/fumox-probe/src/main.rs#L1-L180)
+- [models.rs:145-188](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L145-L188)
+- [main.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L180)
 
 ### Processing Pipelines
 A pipeline is a typed processing configuration that transforms raw, normalized proxy entries. Its order matters deliberately. The documented step sequence is:
@@ -320,11 +320,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [pipeline.rs:1-120](file://crates/fumox-server/src/pipeline.rs#L1-L120)
-- [geo.rs:1-120](file://crates/fumox-core/src/geo.rs#L1-L120)
+- [pipeline.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L120)
+- [geo.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L120)
 
 **Section sources**
-- [pipeline.rs:1-200](file://crates/fumox-server/src/pipeline.rs#L1-L200)
+- [pipeline.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L200)
 
 ### Source Ingestion Scheduling and Fetching
 Ingestion is not a simple pull; it is a governed operation:
@@ -347,12 +347,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:1-160](file://crates/fumox-server/src/fetcher.rs#L1-L160)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [fetcher.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L160)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 **Section sources**
-- [fetcher.rs:1-160](file://crates/fumox-server/src/fetcher.rs#L1-L160)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [fetcher.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L160)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 ### Geo Enrichment
 Geo enrichment adds geolocation and provider context without changing the underlying transport configuration. The enrichment pipeline resolves a host name to an IP using SSRF-aware DNS, looks up the IP in one or more MaxMind databases, and produces structured facts:
@@ -377,10 +377,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo.rs:1-120](file://crates/fumox-core/src/geo.rs#L1-L120)
+- [geo.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L120)
 
 **Section sources**
-- [geo.rs:1-200](file://crates/fumox-core/src/geo.rs#L1-L200)
+- [geo.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L200)
 
 ## Dependency Analysis
 The components are arranged so that high-level services reuse stable core abstractions:
@@ -401,11 +401,11 @@ graph LR
 ```
 
 **Diagram sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [config.rs:40-120](file://crates/fumox-core/src/config.rs#L40-L120)
-- [fetcher.rs:1-60](file://crates/fumox-server/src/fetcher.rs#L1-L60)
-- [pipeline.rs:1-60](file://crates/fumox-server/src/pipeline.rs#L1-L60)
-- [main.rs:1-80](file://crates/fumox-probe/src/main.rs#L1-L80)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [config.rs:40-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L40-L120)
+- [fetcher.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L60)
+- [pipeline.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs#L1-L60)
+- [main.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L80)
 
 Key dependency relationships:
 - `fumox-server` depends on `fumox-core` models, configuration, parsing, geolocation, repository layers, and pipeline logic.
@@ -414,9 +414,9 @@ Key dependency relationships:
 - Configuration validation centralizes safety checks such as DNS timeouts, backoff bounds, rate limits, SSRF constraints, and queue drain capacity.
 
 **Section sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [config.rs:120-220](file://crates/fumox-core/src/config.rs#L120-L220)
-- [formats/mod.rs:1-120](file://crates/fumox-core/src/formats/mod.rs#L1-L120)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [config.rs:120-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L120-L220)
+- [formats/mod.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L120)
 
 ## Performance Considerations
 Several architectural choices make Fumox suitable for large aggregated lists:
@@ -448,10 +448,10 @@ Common problem areas and their conceptual diagnostics:
 | Geo names are incomplete or absent | Missing `.mmdb` file, unresolved hostname, or blocked IP | Check geo configuration and enrichment flow rather than treating it as fatal |
 
 **Section sources**
-- [fetcher.rs:60-160](file://crates/fumox-server/src/fetcher.rs#L60-L160)
-- [formats/mod.rs:30-60](file://crates/fumox-core/src/formats/mod.rs#L30-L60)
-- [main.rs:80-180](file://crates/fumox-probe/src/main.rs#L80-L180)
-- [ingest.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
+- [fetcher.rs:60-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L60-L160)
+- [formats/mod.rs:30-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L30-L60)
+- [main.rs:80-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L80-L180)
+- [ingest.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
 
 ## Conclusion
 Fumox’s core ideas separate concerns cleanly:
@@ -462,4 +462,4 @@ Fumox’s core ideas separate concerns cleanly:
 - **Pipelines** provide typed, validated transformations that protect storage integrity while letting operators customize visibility and presentation.
 - **Geolocation** enriches proxies with meaningful identity information useful for display, filtering, and diagnosis.
 
-Understanding this division makes it easier to diagnose why a proxy appears (or disappears), why it has a particular status, why an output contains fewer entries than expected, and which configuration area — source, profile, pipeline, probe, or format — needs adjustment.
+Understanding this division makes it easier to diagnose why a proxy appears (or disappears), why it has a particular status, why an output contains fewer entries than expected, and which configuration area needs adjustment: source, profile, pipeline, probe, or format.

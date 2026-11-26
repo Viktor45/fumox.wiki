@@ -2,17 +2,17 @@
 
 <cite>
 **Referenced Files in This Document **
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
-- [mod.rs](file://crates/fumox-server/src/admin/mod.rs)
-- [auth.rs](file://crates/fumox-server/src/admin/auth.rs)
-- [security.rs](file://crates/fumox-server/src/admin/security.rs)
-- [flash.rs](file://crates/fumox-server/src/admin/flash.rs)
-- [i18n.rs](file://crates/fumox-server/src/admin/i18n.rs)
-- [theme.rs](file://crates/fumox-server/src/admin/theme.rs)
-- [presentation.rs](file://crates/fumox-server/src/admin/presentation.rs)
-- [en.toml](file://locales/en.toml)
-- [README.md](file://README.md)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
+- [auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
+- [security.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs)
+- [flash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/flash.rs)
+- [i18n.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/i18n.rs)
+- [theme.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/theme.rs)
+- [presentation.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/presentation.rs)
+- [en.toml](https://github.com/viktor45/fumox/blob/main/locales/en.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
 </cite>
 
 ## Table of Contents
@@ -41,9 +41,9 @@ New users should:
 5. Treat every export file, session cookie, and admin endpoint as sensitive administrative material.
 
 **Section sources**
-- [README.md:13-35](file://README.md#L13-L35)
-- [README.md:75-115](file://README.md#L75-L115)
-- [main.rs:176-210](file://crates/fumox-server/src/main.rs#L176-L210)
+- [README.md:13-35](https://github.com/viktor45/fumox/blob/main/README.md#L13-L35)
+- [README.md:75-115](https://github.com/viktor45/fumox/blob/main/README.md#L75-L115)
+- [main.rs:176-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L176-L210)
 
 ## Project Structure
 The admin system lives in the server crate under `crates/fumox-server/src/admin`. The process starts through `main.rs`, constructs shared state, builds public and admin routers, then runs listeners. The admin router is active only when the admin token is non-empty and admin is enabled; otherwise it binds but responds with no matching routes.
@@ -61,9 +61,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [main.rs:119-210](file://crates/fumox-server/src/main.rs#L119-L210)
-- [main.rs:210-350](file://crates/fumox-server/src/main.rs#L210-L350)
-- [mod.rs:736-772](file://crates/fumox-server/src/admin/mod.rs#L736-L772)
+- [main.rs:119-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L119-L210)
+- [main.rs:210-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L210-L350)
+- [mod.rs:736-772](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L736-L772)
 
 The top-level organization is:
 
@@ -81,10 +81,10 @@ The top-level organization is:
 | `static/*` | Vendor CSS and JavaScript bundled without a separate build step |
 
 **Section sources**
-- [mod.rs:1-55](file://crates/fumox-server/src/admin/mod.rs#L1-L55)
-- [mod.rs:736-772](file://crates/fumox-server/src/admin/mod.rs#L736-L772)
-- [security.rs:1-45](file://crates/fumox-server/src/admin/security.rs#L1-L45)
-- [flash.rs:1-50](file://crates/fumox-server/src/admin/flash.rs#L1-L50)
+- [mod.rs:1-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L55)
+- [mod.rs:736-772](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L736-L772)
+- [security.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs#L1-L45)
+- [flash.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/flash.rs#L1-L50)
 
 ## Core Components
 ### Admin State
@@ -107,8 +107,8 @@ Important fields include:
 | `session_ttl()` | Session lifetime taken from live admin configuration |
 
 **Section sources**
-- [mod.rs:17-75](file://crates/fumox-server/src/admin/mod.rs#L17-L75)
-- [mod.rs:241-345](file://crates/fumox-server/src/admin/mod.rs#L241-L345)
+- [mod.rs:17-75](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L17-L75)
+- [mod.rs:241-345](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L241-L345)
 
 ### Routing Pipeline
 Every request into `/admin` passes through an explicit middleware stack:
@@ -137,8 +137,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [mod.rs:736-772](file://crates/fumox-server/src/admin/mod.rs#L736-L772)
-- [security.rs:1-45](file://crates/fumox-server/src/admin/security.rs#L1-L45)
+- [mod.rs:736-772](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L736-L772)
+- [security.rs:1-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs#L1-L45)
 
 ## Architecture Overview
 The server exposes two main surfaces:
@@ -160,10 +160,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [main.rs:176-210](file://crates/fumox-server/src/main.rs#L176-L210)
-- [main.rs:210-350](file://crates/fumox-server/src/main.rs#L210-L350)
-- [serve.rs:160-200](file://crates/fumox-server/src/serve.rs#L160-L200)
-- [mod.rs:736-772](file://crates/fumox-server/src/admin/mod.rs#L736-L772)
+- [main.rs:176-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L176-L210)
+- [main.rs:210-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L210-L350)
+- [serve.rs:160-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L160-L200)
+- [mod.rs:736-772](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L736-L772)
 
 ## Detailed Component Analysis
 
@@ -205,10 +205,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [auth.rs:1-200](file://crates/fumox-server/src/admin/auth.rs#L1-L200)
-- [auth.rs:520-600](file://crates/fumox-server/src/admin/auth.rs#L520-L600)
-- [auth.rs:569-820](file://crates/fumox-server/src/admin/auth.rs#L569-L820)
-- [mod.rs:740-748](file://crates/fumox-server/src/admin/mod.rs#L740-L748)
+- [auth.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L200)
+- [auth.rs:520-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L520-L600)
+- [auth.rs:569-820](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L569-L820)
+- [mod.rs:740-748](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L740-L748)
 
 #### Cookie, Token, and Revocation Mechanics
 The session cookie includes:
@@ -223,9 +223,9 @@ The session cookie includes:
 The revocation epoch is stored under a fixed metadata key. On logout, the server increments this counter; because the effective session key mixes this epoch into the HMAC signing key, old cookies stop verifying. If persisting the epoch fails, the handler still clears the browser cookie but logs that copied cookies may remain valid until timeout.
 
 **Section sources**
-- [auth.rs:1-120](file://crates/fumox-server/src/admin/auth.rs#L1-L120)
-- [auth.rs:200-260](file://crates/fumox-server/src/admin/auth.rs#L200-L260)
-- [auth.rs:520-600](file://crates/fumox-server/src/admin/auth.rs#L520-L600)
+- [auth.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L120)
+- [auth.rs:200-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L200-L260)
+- [auth.rs:520-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L520-L600)
 
 #### CSRF Protection
 Every POST inside the protected admin tree must supply `_csrf` whose value equals the HMAC of the session cookie value and the server-side CSRF key. The CSRF middleware:
@@ -239,8 +239,8 @@ Every POST inside the protected admin tree must supply `_csrf` whose value equal
 This design avoids server-side per-request CSRF state while tying each form’s token to the session cookie currently held by the browser.
 
 **Section sources**
-- [auth.rs:820-960](file://crates/fumox-server/src/admin/auth.rs#L820-L960)
-- [auth.rs:260-320](file://crates/fumox-server/src/admin/auth.rs#L260-L320)
+- [auth.rs:820-960](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L820-L960)
+- [auth.rs:260-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L260-L320)
 
 #### Cross-Site Request Detection
 Cross-site evidence is not assumed merely because the request arrived. Positive signals checked include:
@@ -252,8 +252,8 @@ Cross-site evidence is not assumed merely because the request arrived. Positive 
 A positive cross-site detection results in a 403 without consuming the rate-limit bucket. This prevents an unrelated webpage from exhaustively throttling the operator’s address.
 
 **Section sources**
-- [auth.rs:260-320](file://crates/fumox-server/src/admin/auth.rs#L260-L320)
-- [auth.rs:320-500](file://crates/fumox-server/src/admin/auth.rs#L320-L500)
+- [auth.rs:260-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L260-L320)
+- [auth.rs:320-500](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L320-L500)
 
 #### Client IP Resolution for Rate Limiting
 The effective rate-limit identity is resolved through:
@@ -266,8 +266,8 @@ The effective rate-limit identity is resolved through:
 When the result degrades to a proxy’s shared peer, the implementation warns that many operators share one rate-limit bucket.
 
 **Section sources**
-- [auth.rs:320-360](file://crates/fumox-server/src/admin/auth.rs#L320-L360)
-- [mod.rs:367-414](file://crates/fumox-server/src/admin/mod.rs#L367-L414)
+- [auth.rs:320-360](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L320-L360)
+- [mod.rs:367-414](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L367-L414)
 
 ### Security Guards and Response Hardening
 The response middleware attaches these headers to every admin response:
@@ -283,7 +283,7 @@ The response middleware attaches these headers to every admin response:
 The CSP allows `unsafe-inline` for style sources because the templates ship small inline styles and a `noscript` block; there is no need for inline script permissions because the application script is served as a static asset and dispatches handler calls.
 
 **Section sources**
-- [security.rs:1-90](file://crates/fumox-server/src/admin/security.rs#L1-L90)
+- [security.rs:1-90](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs#L1-L90)
 
 ### Data Flows for Mutating Actions
 A typical mutating admin action follows this flow:
@@ -300,9 +300,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [auth.rs:820-960](file://crates/fumox-server/src/admin/auth.rs#L820-L960)
-- [mod.rs:414-470](file://crates/fumox-server/src/admin/mod.rs#L414-L470)
-- [flash.rs:1-80](file://crates/fumox-server/src/admin/flash.rs#L1-L80)
+- [auth.rs:820-960](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L820-L960)
+- [mod.rs:414-470](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L414-L470)
+- [flash.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/flash.rs#L1-L80)
 
 ## Navigation and Admin Screens
 The admin router registers the following primary screens and behaviors:
@@ -354,8 +354,8 @@ The admin router registers the following primary screens and behaviors:
 Many paths are grouped into sub-routers: sources and profiles; proxies; journals, probe overview, settings, pipeline editor, import/export, SSE, flash, language/theme/top-N setters, and logout. The trailing slash variant `/admin/` redirects to `/admin`.
 
 **Section sources**
-- [mod.rs:470-710](file://crates/fumox-server/src/admin/mod.rs#L470-L710)
-- [mod.rs:736-772](file://crates/fumox-server/src/admin/mod.rs#L736-L772)
+- [mod.rs:470-710](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L470-L710)
+- [mod.rs:736-772](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L736-L772)
 
 ## Security Best Practices
 
@@ -377,10 +377,10 @@ Configure the matched values in both admin and public sections so per-IP rate li
 | Public listener | `server.bind`, `server.allowed_hosts`, `server.trust_proxy_ips`, `server.trust_proxy_header` |
 
 **Section sources**
-- [README.md:75-115](file://README.md#L75-L115)
-- [main.rs:176-210](file://crates/fumox-server/src/main.rs#L176-L210)
-- [serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
-- [mod.rs:367-470](file://crates/fumox-server/src/admin/mod.rs#L367-L470)
+- [README.md:75-115](https://github.com/viktor45/fumox/blob/main/README.md#L75-L115)
+- [main.rs:176-210](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L176-L210)
+- [serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
+- [mod.rs:367-470](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L367-L470)
 
 ### Restrict Exposure
 Best practices:
@@ -394,9 +394,9 @@ Best practices:
 The server emits a warning when the effective live configuration appears to send the admin session cookie in clear text over a public bind.
 
 **Section sources**
-- [README.md:75-115](file://README.md#L75-L115)
-- [mod.rs:286-345](file://crates/fumox-server/src/admin/mod.rs#L286-L345)
-- [mod.rs:414-470](file://crates/fumox-server/src/admin/mod.rs#L414-L470)
+- [README.md:75-115](https://github.com/viktor45/fumox/blob/main/README.md#L75-L115)
+- [mod.rs:286-345](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L286-L345)
+- [mod.rs:414-470](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L414-L470)
 
 ### Set Strong Credentials and Rotate Safely
 - Generate a long, random, unique admin token.
@@ -406,9 +406,9 @@ The server emits a warning when the effective live configuration appears to send
 - Review audit logs whenever token rotation or logout succeeds, because those actions revoke other active sessions.
 
 **Section sources**
-- [auth.rs:1-120](file://crates/fumox-server/src/admin/auth.rs#L1-L120)
-- [README.md:13-35](file://README.md#L13-L35)
-- [README.md:75-115](file://README.md#L75-L115)
+- [auth.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L120)
+- [README.md:13-35](https://github.com/viktor45/fumox/blob/main/README.md#L13-L35)
+- [README.md:75-115](https://github.com/viktor45/fumox/blob/main/README.md#L75-L115)
 
 ### Session Management Recommendations
 - Treat the `fumox_session` cookie as confidential.
@@ -420,8 +420,8 @@ The server emits a warning when the effective live configuration appears to send
 - Monitor the database for session-related errors, especially when the session epoch cannot be read.
 
 **Section sources**
-- [auth.rs:1-120](file://crates/fumox-server/src/admin/auth.rs#L1-L120)
-- [auth.rs:520-600](file://crates/fumox-server/src/admin/auth.rs#L520-L600)
+- [auth.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L120)
+- [auth.rs:520-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L520-L600)
 
 ## Internationalization and Theme Support
 
@@ -446,8 +446,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [i18n.rs:1-120](file://crates/fumox-server/src/admin/i18n.rs#L1-L120)
-- [mod.rs:21-23](file://crates/fumox-server/src/admin/mod.rs#L21-L23)
+- [i18n.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/i18n.rs#L1-L120)
+- [mod.rs:21-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L21-L23)
 
 ### Theme Support
 The theme selector supports three values:
@@ -461,8 +461,8 @@ The theme selector supports three values:
 The selected theme is stored in `fumox_theme`, scoped to `/`, marked `HttpOnly`, with `SameSite=Lax` and a one-year maximum age. Unrecognized values degrade gracefully to system preference rather than pinning a broken palette.
 
 **Section sources**
-- [theme.rs:1-120](file://crates/fumox-server/src/admin/theme.rs#L1-L120)
-- [mod.rs:350-367](file://crates/fumox-server/src/admin/mod.rs#L350-L367)
+- [theme.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/theme.rs#L1-L120)
+- [mod.rs:350-367](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L350-L367)
 
 ## Flash Messages
 Flash messages are one-shot UI notifications that do not travel in the URL or browser history. For the plain-browser path, a handler can attach:
@@ -481,8 +481,8 @@ Design constraints:
 - The payload is never exposed to the browser directly through normal redirects.
 
 **Section sources**
-- [flash.rs:1-120](file://crates/fumox-server/src/admin/flash.rs#L1-L120)
-- [mod.rs:414-470](file://crates/fumox-server/src/admin/mod.rs#L414-L470)
+- [flash.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/flash.rs#L1-L120)
+- [mod.rs:414-470](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L414-L470)
 
 ## Troubleshooting Guide
 
@@ -507,9 +507,9 @@ Actions:
 5. Avoid relying on untrusted third-party hosts rewriting the `Host` header.
 
 **Section sources**
-- [README.md:75-115](file://README.md#L75-L115)
-- [mod.rs:414-470](file://crates/fumox-server/src/admin/mod.rs#L414-L470)
-- [en.toml:130-145](file://locales/en.toml#L130-L145)
+- [README.md:75-115](https://github.com/viktor45/fumox/blob/main/README.md#L75-L115)
+- [mod.rs:414-470](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L414-L470)
+- [en.toml:130-145](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L130-L145)
 
 ### Redirect Loops After Login
 Symptoms:
@@ -531,8 +531,8 @@ Actions:
 - Inspect warnings about insecure cookies over a public bind.
 
 **Section sources**
-- [README.md:95-115](file://README.md#L95-L115)
-- [mod.rs:286-345](file://crates/fumox-server/src/admin/mod.rs#L286-L345)
+- [README.md:95-115](https://github.com/viktor45/fumox/blob/main/README.md#L95-L115)
+- [mod.rs:286-345](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L286-L345)
 
 ### Session Loss or Expired Session Errors
 Symptoms:
@@ -559,8 +559,8 @@ Actions:
 6. Rotate the admin token only as part of a documented credential rotation procedure.
 
 **Section sources**
-- [auth.rs:1-200](file://crates/fumox-server/src/admin/auth.rs#L1-L200)
-- [en.toml:145-165](file://locales/en.toml#L145-L165)
+- [auth.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L200)
+- [en.toml:145-165](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L145-L165)
 
 ### Localization Display Problems
 Symptoms:
@@ -582,8 +582,8 @@ Causes and resolutions:
 | Preferred default differs | Russian is preferred when its catalog loads successfully |
 
 **Section sources**
-- [i18n.rs:1-200](file://crates/fumox-server/src/admin/i18n.rs#L1-L200)
-- [mod.rs:286-320](file://crates/fumox-server/src/admin/mod.rs#L286-L320)
+- [i18n.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/i18n.rs#L1-L200)
+- [mod.rs:286-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L286-L320)
 
 ### Too Many Requests or Login Blocked
 Symptoms:
@@ -608,7 +608,7 @@ Remedies:
 - Review audit warnings for repeated failures.
 
 **Section sources**
-- [auth.rs:320-568](file://crates/fumox-server/src/admin/auth.rs#L320-L568)
+- [auth.rs:320-568](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L320-L568)
 
 ### CSRF Failures
 Symptoms:
@@ -631,14 +631,14 @@ Resolution:
 - Check audit logs for the originating IP and path.
 
 **Section sources**
-- [auth.rs:820-960](file://crates/fumox-server/src/admin/auth.rs#L820-L960)
-- [en.toml:155-165](file://locales/en.toml#L155-L165)
+- [auth.rs:820-960](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L820-L960)
+- [en.toml:155-165](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L155-L165)
 
 ### Localization Display Problems Under HTMX
 HTMX fragments are often loaded after the full page. When new labels or status values are inserted, templates rely on the presentation helper layer to translate them. If localization appears inconsistent on swapped fragments, ensure the handler supplies the expected status or class values that map to known catalog keys; unknown values intentionally fall back to safe unknown-language labels.
 
 **Section sources**
-- [presentation.rs:1-200](file://crates/fumox-server/src/admin/presentation.rs#L1-L200)
+- [presentation.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/presentation.rs#L1-L200)
 
 ## Operational Audit Notes
 Useful logging signals for administrators include:
@@ -655,11 +655,11 @@ Useful logging signals for administrators include:
 These logs help distinguish an honest mistake, a misconfigured proxy, or hostile activity such as cross-site forgery or brute-force probing.
 
 **Section sources**
-- [auth.rs:320-568](file://crates/fumox-server/src/admin/auth.rs#L320-L568)
-- [auth.rs:820-960](file://crates/fumox-server/src/admin/auth.rs#L820-L960)
-- [i18n.rs:200-350](file://crates/fumox-server/src/admin/i18n.rs#L200-L350)
-- [mod.rs:414-470](file://crates/fumox-server/src/admin/mod.rs#L414-L470)
-- [mod.rs:286-345](file://crates/fumox-server/src/admin/mod.rs#L286-L345)
+- [auth.rs:320-568](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L320-L568)
+- [auth.rs:820-960](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L820-L960)
+- [i18n.rs:200-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/i18n.rs#L200-L350)
+- [mod.rs:414-470](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L414-L470)
+- [mod.rs:286-345](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L286-L345)
 
 ## Conclusion
 The Fumox admin panel implements a compact but deliberate security model for a single-operator administration surface. Authentication relies on an HMAC-bound session cookie and a server-side revocation epoch, protection against common web threats uses CSRF validation and response hardening, and per-IP rate limiting helps defend against brute-force and accidental or hostile request floods. The panel ships with embedded English and Russian translations, external locale override support, day/night theme selection, one-shot flash notifications, and comprehensive administrative screens for sources, profiles, proxies, probes, logs, settings, pipelines, and import/export.

@@ -2,20 +2,20 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [Cargo.toml](file://Cargo.toml)
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
-- [cache.rs](file://crates/fumox-server/src/cache.rs)
-- [pipeline.rs](file://crates/fumox-server/src/pipeline.rs)
-- [lib.rs](file://crates/fumox-core/src/lib.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [params.rs](file://crates/fumox-core/src/params.rs)
-- [formats/mod.rs](file://crates/fumox-core/src/formats/mod.rs)
-- [formats/clash.rs](file://crates/fumox-core/src/formats/clash.rs)
-- [formats/singbox.rs](file://crates/fumox-core/src/formats/singbox.rs)
-- [profiles.rs](file://crates/fumox-core/src/repo/profiles.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [cache.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs)
+- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
+- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [params.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs)
+- [formats/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
+- [formats/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs)
+- [formats/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs)
+- [profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs)
 </cite>
 
 ## Table of Contents
@@ -35,8 +35,8 @@ This document explains Fumox's output formatting and subscription endpoints: how
 The subscription surface is intentionally format-driven by profile configuration rather than per-request overrides: clients receive the format that a profile owns (URI list, base64, Clash, or sing-box). The processing pipeline is applied before encoding, so clients see only proxies selected by protocol filters, country allowlists, health rules, and other pipeline steps configured on the source and/or profile.
 
 **Section sources**
-- [README.md:5-18](file://README.md#L5-L18)
-- [USERGUIDE.md:40-83](file://USERGUIDE.md#L40-L83)
+- [README.md:5-18](https://github.com/viktor45/fumox/blob/main/README.md#L5-L18)
+- [USERGUIDE.md:40-83](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L40-L83)
 
 ## Project Structure
 Fumox splits shared logic from HTTP serving:
@@ -65,15 +65,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [serve.rs:150-195](file://crates/fumox-server/src/serve.rs#L150-L195)
-- [serve.rs:500-850](file://crates/fumox-server/src/serve.rs#L500-L850)
-- [serve.rs:900-1284](file://crates/fumox-server/src/serve.rs#L900-L1284)
-- [formats/mod.rs:1-30](file://crates/fumox-core/src/formats/mod.rs#L1-L30)
+- [serve.rs:150-195](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L195)
+- [serve.rs:500-850](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L850)
+- [serve.rs:900-1284](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L900-L1284)
+- [formats/mod.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L30)
 
 **Section sources**
-- [main.rs:1-58](file://crates/fumox-server/src/main.rs#L1-L58)
-- [serve.rs:150-195](file://crates/fumox-server/src/serve.rs#L150-L195)
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
+- [main.rs:1-58](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L1-L58)
+- [serve.rs:150-195](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L195)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
 
 ## Core Components
 - **Subscription router**: Registers `/sub/{id}`, `/src/{id}`, public export endpoints, and `/healthz` behind a rate-limit layer.
@@ -84,20 +84,20 @@ graph TB
 - **Encoders**: Convert processed `ProxyEntry` instances into the profile-selected output format while reporting skipped incompatible entries.
 
 Key implementation anchors:
-- Public routing and endpoint handlers live in [serve.rs](file://crates/fumox-server/src/serve.rs).
-- Cache model, staleness policy, inline renders, and invalidation live in [cache.rs](file://crates/fumox-server/src/cache.rs).
-- Pipeline merging, compilation, apply/finalize, and issue reporting live in [pipeline.rs](file://crates/fumox-server/src/pipeline.rs).
-- Shared output-format helpers, name deduplication, supported-scheme counts, and encoder skeletons live in [formats/mod.rs](file://crates/fumox-core/src/formats/mod.rs).
-- Clash/Mihomo-specific mapping lives in [formats/clash.rs](file://crates/fumox-core/src/formats/clash.rs).
-- sing-box-specific outbound mapping lives in [formats/singbox.rs](file://crates/fumox-core/src/formats/singbox.rs).
-- Profile and source domain types and `OutputFormat` live in [models.rs](file://crates/fumox-core/src/models.rs) and [profiles.rs](file://crates/fumox-core/src/repo/profiles.rs).
-- Parameter semantics used by encoders and pipeline live in [params.rs](file://crates/fumox-core/src/params.rs).
+- Public routing and endpoint handlers live in [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs).
+- Cache model, staleness policy, inline renders, and invalidation live in [cache.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs).
+- Pipeline merging, compilation, apply/finalize, and issue reporting live in [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs).
+- Shared output-format helpers, name deduplication, supported-scheme counts, and encoder skeletons live in [formats/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs).
+- Clash/Mihomo-specific mapping lives in [formats/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs).
+- sing-box-specific outbound mapping lives in [formats/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs).
+- Profile and source domain types and `OutputFormat` live in [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs) and [profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs).
+- Parameter semantics used by encoders and pipeline live in [params.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs).
 
 **Section sources**
-- [serve.rs:150-205](file://crates/fumox-server/src/serve.rs#L150-L205)
-- [serve.rs:500-850](file://crates/fumox-server/src/serve.rs#L500-L850)
-- [cache.rs:4-70](file://crates/fumox-server/src/cache.rs#L4-L70)
-- [formats/mod.rs:1-40](file://crates/fumox-core/src/formats/mod.rs#L1-L40)
+- [serve.rs:150-205](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L205)
+- [serve.rs:500-850](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L850)
+- [cache.rs:4-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L4-L70)
+- [formats/mod.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L40)
 
 ## Architecture Overview
 A subscription request follows one of two tracks:
@@ -136,9 +136,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [serve.rs:500-850](file://crates/fumox-server/src/serve.rs#L500-L850)
-- [serve.rs:900-1284](file://crates/fumox-server/src/serve.rs#L900-L1284)
-- [cache.rs:246-260](file://crates/fumox-server/src/cache.rs#L246-L260)
+- [serve.rs:500-850](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L850)
+- [serve.rs:900-1284](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L900-L1284)
+- [cache.rs:246-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L246-L260)
 
 ## Detailed Component Analysis
 
@@ -174,11 +174,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:500-570](file://crates/fumox-server/src/serve.rs#L500-L570)
-- [serve.rs:647-726](file://crates/fumox-server/src/serve.rs#L647-L726)
+- [serve.rs:500-570](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L570)
+- [serve.rs:647-726](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L647-L726)
 
 **Section sources**
-- [serve.rs:500-634](file://crates/fumox-server/src/serve.rs#L500-L634)
+- [serve.rs:500-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L634)
 
 #### Source endpoint: `/src/{token-or-slug}`
 
@@ -205,12 +205,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:590-666](file://crates/fumox-server/src/serve.rs#L590-L666)
-- [serve.rs:1200-1284](file://crates/fumox-server/src/serve.rs#L1200-L1284)
+- [serve.rs:590-666](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L590-L666)
+- [serve.rs:1200-1284](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1200-L1284)
 
 **Section sources**
-- [serve.rs:590-666](file://crates/fumox-server/src/serve.rs#L590-L666)
-- [serve.rs:1158-1284](file://crates/fumox-server/src/serve.rs#L1158-L1284)
+- [serve.rs:590-666](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L590-L666)
+- [serve.rs:1158-1284](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1158-L1284)
 
 #### Health endpoint: `/healthz`
 
@@ -219,7 +219,7 @@ flowchart TD
 - Behavior: Added after the public rate-limit layer so a saturated subscription endpoint does not cause a healthy instance to appear unhealthy. Its database pool is reserved separately and is not driven by subscription render volume.
 
 **Section sources**
-- [serve.rs:195-255](file://crates/fumox-server/src/serve.rs#L195-L255)
+- [serve.rs:195-255](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L195-L255)
 
 ### Processing Pipeline and Output Selection
 
@@ -243,7 +243,7 @@ Each `ProxyEntry` carries:
 | `credential` | Scheme-dependent secret (UUID, password, or encoded credentials). |
 | `params` | Ordered, original parameters so round-trip fidelity can preserve unknown values. |
 | `raw_path` | Path segment preserved verbatim for some protocols. |
-| `fingerprint()` | Deterministic identity derived from protocol, host, port, credential, and security parameters — not display name. |
+| `fingerprint()` | Deterministic identity derived from protocol, host, port, credential, and security parameters, not display name. |
 
 The fingerprint is what prevents duplicate nodes across names and sources; name changes alone do not create new entries.
 
@@ -280,12 +280,12 @@ classDiagram
 ```
 
 **Diagram sources**
-- [models.rs:12-83](file://crates/fumox-core/src/models.rs#L12-L83)
-- [models.rs:315-372](file://crates/fumox-core/src/models.rs#L315-L372)
+- [models.rs:12-83](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L83)
+- [models.rs:315-372](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L315-L372)
 
 **Section sources**
-- [models.rs:12-83](file://crates/fumox-core/src/models.rs#L12-L83)
-- [models.rs:315-372](file://crates/fumox-core/src/models.rs#L315-L372)
+- [models.rs:12-83](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L12-L83)
+- [models.rs:315-372](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L315-L372)
 
 #### Profile-to-pipeline relationship
 
@@ -337,14 +337,14 @@ classDiagram
 ```
 
 **Diagram sources**
-- [models.rs:682-759](file://crates/fumox-core/src/models.rs#L682-L759)
-- [profiles.rs:7-50](file://crates/fumox-core/src/repo/profiles.rs#L7-L50)
-- [profiles.rs:76-146](file://crates/fumox-core/src/repo/profiles.rs#L76-L146)
+- [models.rs:682-759](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L682-L759)
+- [profiles.rs:7-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L7-L50)
+- [profiles.rs:76-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L76-L146)
 
 **Section sources**
-- [models.rs:682-759](file://crates/fumox-core/src/models.rs#L682-L759)
-- [profiles.rs:7-50](file://crates/fumox-core/src/repo/profiles.rs#L7-L50)
-- [profiles.rs:76-146](file://crates/fumox-core/src/repo/profiles.rs#L76-L146)
+- [models.rs:682-759](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L682-L759)
+- [profiles.rs:7-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L7-L50)
+- [profiles.rs:76-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L76-L146)
 
 #### Filter, sort, and cap ordering
 
@@ -366,7 +366,7 @@ For a profile endpoint:
 This ordering matters because the source `limit.count` is already applied per source during `apply`, while the profile-level finalizer performs the merged cap.
 
 **Section sources**
-- [serve.rs:920-1056](file://crates/fumox-server/src/serve.rs#L920-L1056)
+- [serve.rs:920-1056](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L920-L1056)
 
 #### Encoded output
 
@@ -380,10 +380,10 @@ This ordering matters because the source `limit.count` is already applied per so
 The skipped count is computed at encode time: structured formats only emit entries their mapper can represent; URI and base64 formats express every normalized scheme.
 
 **Section sources**
-- [formats/mod.rs:30-66](file://crates/fumox-core/src/formats/mod.rs#L30-L66)
-- [formats/clash.rs:14-66](file://crates/fumox-core/src/formats/clash.rs#L14-L66)
-- [formats/singbox.rs:13-60](file://crates/fumox-core/src/formats/singbox.rs#L13-L60)
-- [serve.rs:1385-1444](file://crates/fumox-server/src/serve.rs#L1385-L1444)
+- [formats/mod.rs:30-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L30-L66)
+- [formats/clash.rs:14-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L14-L66)
+- [formats/singbox.rs:13-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L13-L60)
+- [serve.rs:1385-1444](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1385-L1444)
 
 #### Duplicate names in structured formats
 
@@ -399,10 +399,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [formats/mod.rs:68-106](file://crates/fumox-core/src/formats/mod.rs#L68-L106)
+- [formats/mod.rs:68-106](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L68-L106)
 
 **Section sources**
-- [formats/mod.rs:68-106](file://crates/fumox-core/src/formats/mod.rs#L68-L106)
+- [formats/mod.rs:68-106](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L68-L106)
 
 ### Query Parameters
 
@@ -415,8 +415,8 @@ flowchart TD
 Protocol and transport selection should be configured as pipeline filters or profile pipeline settings rather than as direct URL parameters.
 
 **Section sources**
-- [serve.rs:500-540](file://crates/fumox-server/src/serve.rs#L500-L540)
-- [serve.rs:590-620](file://crates/fumox-server/src/serve.rs#L590-L620)
+- [serve.rs:500-540](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L540)
+- [serve.rs:590-620](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L590-L620)
 
 ### Response Headers and Status Semantics
 
@@ -453,11 +453,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [serve.rs:1158-1218](file://crates/fumox-server/src/serve.rs#L1158-L1218)
+- [serve.rs:1158-1218](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1158-L1218)
 
 **Section sources**
-- [serve.rs:1158-1218](file://crates/fumox-server/src/serve.rs#L1158-L1218)
-- [serve.rs:1385-1444](file://crates/fumox-server/src/serve.rs#L1385-L1444)
+- [serve.rs:1158-1218](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1158-L1218)
+- [serve.rs:1385-1444](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1385-L1444)
 
 ### Caching and Stale-While-Revalidate
 
@@ -491,8 +491,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [serve.rs:647-905](file://crates/fumox-server/src/serve.rs#L647-L905)
-- [cache.rs:4-70](file://crates/fumox-server/src/cache.rs#L4-L70)
+- [serve.rs:647-905](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L647-L905)
+- [cache.rs:4-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L4-L70)
 
 Important behaviors:
 - Background renders are single-flighted per key; concurrent cold requests share one renderer.
@@ -501,9 +501,9 @@ Important behaviors:
 - A failed inline render publishes its verdict to subsequent waiters so repeated errors do not trigger another full pipeline render per request.
 
 **Section sources**
-- [serve.rs:647-905](file://crates/fumox-server/src/serve.rs#L647-L905)
-- [cache.rs:212-260](file://crates/fumox-server/src/cache.rs#L212-L260)
-- [cache.rs:320-372](file://crates/fumox-server/src/cache.rs#L320-L372)
+- [serve.rs:647-905](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L647-L905)
+- [cache.rs:212-260](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L212-L260)
+- [cache.rs:320-372](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L320-L372)
 
 ### Header Handling in Source Data
 
@@ -517,10 +517,10 @@ These values influence:
 - How fingerprints collapse identical configurations that differ only cosmetically.
 
 **Section sources**
-- [params.rs:1-40](file://crates/fumox-core/src/params.rs#L1-L40)
-- [params.rs:92-162](file://crates/fumox-core/src/params.rs#L92-L162)
-- [formats/clash.rs:40-110](file://crates/fumox-core/src/formats/clash.rs#L40-L110)
-- [formats/singbox.rs:60-130](file://crates/fumox-core/src/formats/singbox.rs#L60-L130)
+- [params.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs#L1-L40)
+- [params.rs:92-162](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/params.rs#L92-L162)
+- [formats/clash.rs:40-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L40-L110)
+- [formats/singbox.rs:60-130](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L60-L130)
 
 ### Configuration Points for Filters and Protocol Selection
 
@@ -542,10 +542,10 @@ Relevant repository references:
 - The default output format is URI list.
 
 **Section sources**
-- [profiles.rs:7-50](file://crates/fumox-core/src/repo/profiles.rs#L7-L50)
-- [profiles.rs:76-146](file://crates/fumox-core/src/repo/profiles.rs#L76-L146)
-- [profiles.rs:400-414](file://crates/fumox-core/src/repo/profiles.rs#L400-L414)
-- [models.rs:736-759](file://crates/fumox-core/src/models.rs#L736-L759)
+- [profiles.rs:7-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L7-L50)
+- [profiles.rs:76-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L76-L146)
+- [profiles.rs:400-414](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L400-L414)
+- [models.rs:736-759](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L736-L759)
 
 ### Practical Client Integration Examples
 
@@ -610,12 +610,12 @@ Key observations:
 - Profile composition and listing use the same repository accessor that renders live subscriptions, keeping admin previews consistent with served output.
 
 **Diagram sources**
-- [serve.rs:500-634](file://crates/fumox-server/src/serve.rs#L500-L634)
-- [formats/mod.rs:1-40](file://crates/fumox-core/src/formats/mod.rs#L1-L40)
+- [serve.rs:500-634](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L634)
+- [formats/mod.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L1-L40)
 
 **Section sources**
-- [serve.rs:920-1056](file://crates/fumox-server/src/serve.rs#L920-L1056)
-- [cache.rs:336-372](file://crates/fumox-server/src/cache.rs#L336-L372)
+- [serve.rs:920-1056](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L920-L1056)
+- [cache.rs:336-372](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L336-L372)
 
 ## Performance Considerations
 
@@ -638,10 +638,10 @@ Practical guidance under load:
 5. If many clients subscribe to the same profile, reuse the same profile URL; cache invalidations are targeted at source changes.
 
 **Section sources**
-- [serve.rs:30-35](file://crates/fumox-server/src/serve.rs#L30-L35)
-- [serve.rs:647-905](file://crates/fumox-server/src/serve.rs#L647-L905)
-- [cache.rs:48-70](file://crates/fumox-server/src/cache.rs#L48-L70)
-- [formats/mod.rs:68-106](file://crates/fumox-core/src/formats/mod.rs#L68-L106)
+- [serve.rs:30-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L30-L35)
+- [serve.rs:647-905](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L647-L905)
+- [cache.rs:48-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L48-L70)
+- [formats/mod.rs:68-106](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L68-L106)
 
 ## Troubleshooting Guide
 
@@ -666,9 +666,9 @@ Common root causes related to output selection:
 - Selecting a structured format that cannot represent a scheme you rely on.
 
 **Section sources**
-- [serve.rs:500-620](file://crates/fumox-server/src/serve.rs#L500-L620)
-- [serve.rs:1158-1284](file://crates/fumox-server/src/serve.rs#L1158-L1284)
-- [formats/mod.rs:30-66](file://crates/fumox-core/src/formats/mod.rs#L30-L66)
+- [serve.rs:500-620](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L500-L620)
+- [serve.rs:1158-1284](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1158-L1284)
+- [formats/mod.rs:30-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs#L30-L66)
 
 ## Conclusion
 Fumox separates ingestion from presentation: sources and profiles define what proxies are included, while profiles define how they are presented. Public endpoints enforce predictable security and observability: `?format=` is forbidden, optional access tokens protect private profiles and sources, and `X-Fumox-*` headers communicate staleness and diagnostics without hiding valid empty outputs.

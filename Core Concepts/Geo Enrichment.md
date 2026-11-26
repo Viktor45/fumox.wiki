@@ -2,18 +2,18 @@
 
 <cite>
 **Referenced Files in This Document**   
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [repair-geo-stamps.sh](file://scripts/repair-geo-stamps.sh)
-- [lib.rs](file://crates/fumox-core/src/lib.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [db.rs](file://crates/fumox-core/src/db.rs)
-- [geo.rs](file://crates/fumox-core/src/geo.rs)
-- [0012_proxies_geo_attempts.sql](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [geo_backfill.rs](file://crates/fumox-server/src/geo_backfill.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [repair-geo-stamps.sh](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh)
+- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
+- [geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [0012_proxies_geo_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
 </cite>
 
 ## Table of Contents
@@ -35,13 +35,13 @@ Fumox enriches each proxy host with geographic context from MaxMind’s free Geo
 | `GeoLite2-City.mmdb` | Country code, country name, city name | Continent and country; city name when available for an IP block |
 | `GeoLite2-ASN.mmdb` | Autonomous System number and organization | ASN text (`AS{n}`) and operator name |
 
-The older separate `GeoLite2-Country.mmdb` is not read. If only one database loads successfully, Fumox operates in a degraded but functional mode (for example, ASN-only enrichment when only the ASN database is present). When neither database is available, geo enrichment automatically degrades to no-op — it does not prevent startup or normal operation.
+The older separate `GeoLite2-Country.mmdb` is not read. If only one database loads successfully, Fumox operates in a degraded but functional mode (for example, ASN-only enrichment when only the ASN database is present). When neither database is available, geo enrichment automatically degrades to no-op; it does not prevent startup or normal operation.
 
 This document explains the download lifecycle, on-disk cache behavior, lookup path, stored fields, scheduled backfill, privacy implications, configuration options, performance trade-offs, corruption detection, and operational repair procedures.
 
 **Section sources**
-- [README.md:17-44](file://README.md#L17-L44)
-- [geo.rs:8-24](file://crates/fumox-core/src/geo.rs#L8-L24)
+- [README.md:17-44](https://github.com/viktor45/fumox/blob/main/README.md#L17-L44)
+- [geo.rs:8-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L8-L24)
 
 ## Project Structure
 The geolocation feature spans two crates and supporting deployment artifacts:
@@ -65,14 +65,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [geo.rs:260-350](file://crates/fumox-core/src/geo.rs#L260-L350)
-- [geo_backfill.rs:15-60](file://crates/fumox-server/src/geo_backfill.rs#L15-L60)
-- [main.rs:507-524](file://crates/fumox-server/src/main.rs#L507-L524)
+- [geo.rs:260-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L260-L350)
+- [geo_backfill.rs:15-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L15-L60)
+- [main.rs:507-524](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L507-L524)
 
 **Section sources**
-- [lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [docker-compose.yml:14-35](file://docker-compose.yml#L14-L35)
-- [docker-compose.yml:61-68](file://docker-compose.yml#L61-L68)
+- [lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [docker-compose.yml:14-35](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L14-L35)
+- [docker-compose.yml:61-68](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L61-L68)
 
 ## Core Components
 
@@ -91,8 +91,8 @@ The resolver maps a hostname or literal address to `GeoInfo`:
 A row may be enriched even if only some fields are known. For example, an ASN lookup can succeed while the City database has no entry for that IP block; the resulting fact still counts as enriched.
 
 **Section sources**
-- [geo.rs:25-98](file://crates/fumox-core/src/geo.rs#L25-L98)
-- [geo.rs:260-350](file://crates/fumox-core/src/geo.rs#L260-L350)
+- [geo.rs:25-98](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L25-L98)
+- [geo.rs:260-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L260-L350)
 
 ### Name Template Expansion
 Geographic facts are embedded into display names through a template language. Placeholders supported by the geo layer include:
@@ -122,10 +122,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo.rs:200-330](file://crates/fumox-core/src/geo.rs#L200-L330)
+- [geo.rs:200-330](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L200-L330)
 
 **Section sources**
-- [geo.rs:100-235](file://crates/fumox-core/src/geo.rs#L100-L235)
+- [geo.rs:100-235](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L100-L235)
 
 ### Database Registry and Corruption Detection
 Each process opens the City and ASN database files once per configured directory. The registry compares the new file sizes and modification times against the saved stamp before keeping an already opened reader. If the filesystem shows a different version after startup, the next lookup reloads the files from disk, so a newly installed `.mmdb` can take effect without restart.
@@ -151,10 +151,10 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [geo.rs:300-420](file://crates/fumox-core/src/geo.rs#L300-L420)
+- [geo.rs:300-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L300-L420)
 
 **Section sources**
-- [geo.rs:260-445](file://crates/fumox-core/src/geo.rs#L260-L445)
+- [geo.rs:260-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L260-L445)
 
 ## Architecture Overview
 At startup, Fumox performs three overlapping operations under a single time budget:
@@ -192,15 +192,15 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [main.rs:507-524](file://crates/fumox-server/src/main.rs#L507-L524)
-- [main.rs:683-697](file://crates/fumox-server/src/main.rs#L683-L697)
-- [geo_backfill.rs:25-120](file://crates/fumox-server/src/geo_backfill.rs#L25-L120)
-- [geo_download.rs:73-92](file://crates/fumox-server/src/geo_download.rs#L73-L92)
+- [main.rs:507-524](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L507-L524)
+- [main.rs:683-697](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L683-L697)
+- [geo_backfill.rs:25-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L25-L120)
+- [geo_download.rs:73-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L73-L92)
 
 **Section sources**
-- [README.md:17-44](file://README.md#L17-L44)
-- [main.rs:507-524](file://crates/fumox-server/src/main.rs#L507-L524)
-- [main.rs:683-697](file://crates/fumox-server/src/main.rs#L683-L697)
+- [README.md:17-44](https://github.com/viktor45/fumox/blob/main/README.md#L17-L44)
+- [main.rs:507-524](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L507-L524)
+- [main.rs:683-697](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L683-L697)
 
 ## Detailed Component Analysis
 
@@ -233,7 +233,7 @@ Every downloaded stream is guarded:
 - Optional SHA-256 pin: listed checksums must match before installation.
 - Atomic install: written to a temporary file first, then renamed into place.
 
-These constraints exist because the downloaders run unattended and handle content whose ultimate source could be compromised or mis-typed.
+These constraints exist because the downloaders run unattended and handle content from sources that could be compromised or mis-typed.
 
 ```mermaid
 flowchart TD
@@ -254,15 +254,15 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo_download.rs:38-92](file://crates/fumox-server/src/geo_download.rs#L38-L92)
-- [geo_download.rs:94-133](file://crates/fumox-server/src/geo_download.rs#L94-L133)
-- [geo_download.rs:135-176](file://crates/fumox-server/src/geo_download.rs#L135-L176)
+- [geo_download.rs:38-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L38-L92)
+- [geo_download.rs:94-133](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L94-L133)
+- [geo_download.rs:135-176](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L135-L176)
 
 **Section sources**
-- [README.md:17-44](file://README.md#L17-L44)
-- [geo_download.rs:1-24](file://crates/fumox-server/src/geo_download.rs#L1-L24)
-- [geo_download.rs:30-92](file://crates/fumox-server/src/geo_download.rs#L30-L92)
-- [geo_download.rs:94-200](file://crates/fumox-server/src/geo_download.rs#L94-L200)
+- [README.md:17-44](https://github.com/viktor45/fumox/blob/main/README.md#L17-L44)
+- [geo_download.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L24)
+- [geo_download.rs:30-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L30-L92)
+- [geo_download.rs:94-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L94-L200)
 
 ### In-Memory Caching Strategy
 Two `moka` async caches serve different purposes:
@@ -296,15 +296,15 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo.rs:13-24](file://crates/fumox-core/src/geo.rs#L13-L24)
-- [geo.rs:470-610](file://crates/fumox-core/src/geo.rs#L470-L610)
-- [config.rs:2119-2137](file://crates/fumox-core/src/config.rs#L2119-L2137)
+- [geo.rs:13-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L13-L24)
+- [geo.rs:470-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L470-L610)
+- [config.rs:2119-2137](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2119-L2137)
 
 **Section sources**
-- [geo.rs:13-24](file://crates/fumox-core/src/geo.rs#L13-L24)
-- [geo.rs:468-610](file://crates/fumox-core/src/geo.rs#L468-L610)
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [config.rs:2119-2137](file://crates/fumox-core/src/config.rs#L2119-L2137)
+- [geo.rs:13-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L13-L24)
+- [geo.rs:468-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L468-L610)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [config.rs:2119-2137](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2119-L2137)
 
 ### Scheduled Backfill and Repair
 Ingestion computes geo facts for new or updated proxies, but gaps can still appear when:
@@ -344,13 +344,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo_backfill.rs:15-120](file://crates/fumox-server/src/geo_backfill.rs#L15-L120)
-- [0012_proxies_geo_attempts.sql:1-17](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql#L1-L17)
+- [geo_backfill.rs:15-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L15-L120)
+- [0012_proxies_geo_attempts.sql:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql#L1-L17)
 
 **Section sources**
-- [geo_backfill.rs:1-120](file://crates/fumox-server/src/geo_backfill.rs#L1-L120)
-- [0012_proxies_geo_attempts.sql:1-17](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql#L1-L17)
-- [db.rs:1-33](file://crates/fumox-core/src/db.rs#L1-L33)
+- [geo_backfill.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L1-L120)
+- [0012_proxies_geo_attempts.sql:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql#L1-L17)
+- [db.rs:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs#L1-L33)
 
 ### Configuration Reference
 The `[geo]` section controls how Fumox obtains and uses GeoLite2 data.
@@ -396,14 +396,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [config.rs:2113-2156](file://crates/fumox-core/src/config.rs#L2113-L2156)
-- [docker-compose.yml:61-68](file://docker-compose.yml#L61-L68)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [config.rs:2113-2156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2113-L2156)
+- [docker-compose.yml:61-68](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L61-L68)
 
 **Section sources**
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [config.rs:2113-2156](file://crates/fumox-core/src/config.rs#L2113-L2156)
-- [docker-compose.yml:57-76](file://docker-compose.yml#L57-L76)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [config.rs:2113-2156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2113-L2156)
+- [docker-compose.yml:57-76](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L57-L76)
 
 ### Data Model Fields Persisted by Geo Enrichment
 Geo facts are normalized and persisted alongside other proxy identity and health information. Conceptually, the relevant enrichment fields represent:
@@ -424,9 +424,9 @@ The stored ASN representation is intentionally canonicalized so comparisons acro
 The exact SQLite schema lives under migrations and model code; the comment above summarizes how these fields behave during enrichment and backfill.
 
 **Section sources**
-- [geo.rs:35-98](file://crates/fumox-core/src/geo.rs#L35-L98)
-- [geo_backfill.rs:1-30](file://crates/fumox-server/src/geo_backfill.rs#L1-L30)
-- [0012_proxies_geo_attempts.sql:1-17](file://crates/fumox-core/migrations/0012_proxies_geo_attempts.sql#L1-L17)
+- [geo.rs:35-98](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L35-L98)
+- [geo_backfill.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L1-L30)
+- [0012_proxies_geo_attempts.sql:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql#L1-L17)
 
 ### Privacy Considerations
 Geo enrichment depends on DNS resolution followed by a local IP lookup. Operators should understand the privacy boundary:
@@ -440,8 +440,8 @@ Geo enrichment depends on DNS resolution followed by a local IP lookup. Operator
 - Prefer a controlled internal mirror or preloaded `.mmdb` files when compliance requires limiting outbound requests from workers.
 
 **Section sources**
-- [geo.rs:8-24](file://crates/fumox-core/src/geo.rs#L8-L24)
-- [geo.rs:500-610](file://crates/fumox-core/src/geo.rs#L500-L610)
+- [geo.rs:8-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L8-L24)
+- [geo.rs:500-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L500-L610)
 
 ## Dependency Analysis
 The following dependencies connect the major parts of the geolocation feature:
@@ -459,16 +459,16 @@ graph LR
 ```
 
 **Diagram sources**
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [main.rs:683-697](file://crates/fumox-server/src/main.rs#L683-L697)
-- [main.rs:507-524](file://crates/fumox-server/src/main.rs#L507-L524)
-- [geo.rs:300-445](file://crates/fumox-core/src/geo.rs#L300-L445)
-- [geo_backfill.rs:15-60](file://crates/fumox-server/src/geo_backfill.rs#L15-L60)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [main.rs:683-697](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L683-L697)
+- [main.rs:507-524](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L507-L524)
+- [geo.rs:300-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L300-L445)
+- [geo_backfill.rs:15-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L15-L60)
 
 **Section sources**
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [geo.rs:300-445](file://crates/fumox-core/src/geo.rs#L300-L445)
-- [main.rs:507-524](file://crates/fumox-server/src/main.rs#L507-L524)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [geo.rs:300-445](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L300-L445)
+- [main.rs:507-524](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L507-L524)
 
 ## Performance Considerations
 
@@ -494,11 +494,11 @@ graph LR
 | Minimize cold-start latency | Preload `.mmdb` in `/shared/geo` | Bypasses first-start download penalty |
 
 **Section sources**
-- [geo.rs:13-24](file://crates/fumox-core/src/geo.rs#L13-L24)
-- [geo.rs:260-350](file://crates/fumox-core/src/geo.rs#L260-L350)
-- [geo.rs:470-610](file://crates/fumox-core/src/geo.rs#L470-L610)
-- [geo_download.rs:40-52](file://crates/fumox-server/src/geo_download.rs#L40-L52)
-- [config.rs:2119-2137](file://crates/fumox-core/src/config.rs#L2119-L2137)
+- [geo.rs:13-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L13-L24)
+- [geo.rs:260-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L260-L350)
+- [geo.rs:470-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L470-L610)
+- [geo_download.rs:40-52](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L40-L52)
+- [config.rs:2119-2137](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2119-L2137)
 
 ## Troubleshooting Guide
 
@@ -514,9 +514,9 @@ graph LR
 **Resolution:** Enable geo, mount the volumes, or preload `.mmdb` files before start.
 
 **Section sources**
-- [geo.rs:445-495](file://crates/fumox-core/src/geo.rs#L445-L495)
-- [README.md:17-44](file://README.md#L17-L44)
-- [docker-compose.yml:61-68](file://docker-compose.yml#L61-L68)
+- [geo.rs:445-495](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L445-L495)
+- [README.md:17-44](https://github.com/viktor45/fumox/blob/main/README.md#L17-L44)
+- [docker-compose.yml:61-68](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L61-L68)
 
 ### Download Failed or Stalled
 **Symptoms:** Warning that database download failed; database age remains old; partial `.tmp` files in the directory.
@@ -536,9 +536,9 @@ graph LR
 - Remove orphaned `.tmp` files only after stopping the server; the built-in cleanup ignores live downloads based on file age.
 
 **Section sources**
-- [geo_download.rs:30-52](file://crates/fumox-server/src/geo_download.rs#L30-L52)
-- [geo_download.rs:94-200](file://crates/fumox-server/src/geo_download.rs#L94-L200)
-- [config.rs:2143-2156](file://crates/fumox-core/src/config.rs#L2143-L2156)
+- [geo_download.rs:30-52](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L30-L52)
+- [geo_download.rs:94-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L94-L200)
+- [config.rs:2143-2156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2143-L2156)
 
 ### Database Is Corrupted or Wrong Format
 **Symptoms:** Server starts but skips one or both databases; log warns about an unreadable `.mmdb` file.
@@ -555,8 +555,8 @@ graph LR
 4. Ensure the file is named exactly `GeoLite2-City.mmdb` or `GeoLite2-ASN.mmdb`.
 
 **Section sources**
-- [geo.rs:340-420](file://crates/fumox-core/src/geo.rs#L340-L420)
-- [geo_download.rs:1-24](file://crates/fumox-server/src/geo_download.rs#L1-L24)
+- [geo.rs:340-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L340-L420)
+- [geo_download.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L24)
 
 ### Backfilled Records Remain NULL or Contain Old Values
 **Cause:** Historical rows predating geo support, interrupted ingestion, or a known migration defect paired geo stamps with the wrong host list.
@@ -582,14 +582,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [repair-geo-stamps.sh:1-50](file://scripts/repair-geo-stamps.sh#L1-L50)
-- [repair-geo-stamps.sh:140-209](file://scripts/repair-geo-stamps.sh#L140-L209)
-- [geo_backfill.rs:15-60](file://crates/fumox-server/src/geo_backfill.rs#L15-L60)
+- [repair-geo-stamps.sh:1-50](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh#L1-L50)
+- [repair-geo-stamps.sh:140-209](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh#L140-L209)
+- [geo_backfill.rs:15-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L15-L60)
 
 **Section sources**
-- [repair-geo-stamps.sh:1-50](file://scripts/repair-geo-stamps.sh#L1-L50)
-- [repair-geo-stamps.sh:70-110](file://scripts/repair-geo-stamps.sh#L70-L110)
-- [repair-geo-stamps.sh:140-209](file://scripts/repair-geo-stamps.sh#L140-L209)
+- [repair-geo-stamps.sh:1-50](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh#L1-L50)
+- [repair-geo-stamps.sh:70-110](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh#L70-L110)
+- [repair-geo-stamps.sh:140-209](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh#L140-L209)
 
 ### IPv4 vs IPv6 Differences
 The resolver follows the same decision path used by the connection layer: it selects the address family vetted by the shared SSRF policy before performing the GeoIP lookup. Consequently, enrichment reflects the IP family actually chosen for transport, not every possible result for the hostname.
@@ -601,8 +601,8 @@ Implications:
 - To reproduce client behavior accurately, observe which address family the dial path picks before consulting logs or exports.
 
 **Section sources**
-- [geo.rs:8-24](file://crates/fumox-core/src/geo.rs#L8-L24)
-- [geo.rs:470-610](file://crates/fumox-core/src/geo.rs#L470-L610)
+- [geo.rs:8-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L8-L24)
+- [geo.rs:470-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L470-L610)
 
 ### Restricted Network Environment
 When outbound access to the configured mirrors is blocked:
@@ -616,9 +616,9 @@ When outbound access to the configured mirrors is blocked:
 | Backup strategy | Include the SQLite volume and the `/shared/geo` volume in backups; neither directory belongs in source control |
 
 **Section sources**
-- [config.rs:1045-1059](file://crates/fumox-core/src/config.rs#L1045-L1059)
-- [config.rs:2143-2156](file://crates/fumox-core/src/config.rs#L2143-L2156)
-- [docker-compose.yml:21-35](file://docker-compose.yml#L21-L35)
+- [config.rs:1045-1059](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1045-L1059)
+- [config.rs:2143-2156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L2143-L2156)
+- [docker-compose.yml:21-35](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L21-L35)
 
 ## Conclusion
 Fumox’s geo enrichment is an optional, resilient enhancement rather than a hard dependency. At startup it downloads or validates GeoLite2 City and ASN databases under strict size, redirect, checksum, and format guards, then shares the open readers across the process. Requests receive per-host cached facts, including country code, country name, city, ASN, and organization where available. Historical gaps are repaired by a budget-bounded background backfill that distinguishes temporary lookup failures from permanent “host unknown” cases.

@@ -2,21 +2,21 @@
 
 <cite>
 **Referenced Files in This Document **
-- [README.md](file://README.md)
-- [Cargo.toml](file://Cargo.toml)
-- [Cargo.lock](file://Cargo.lock)
-- [docker-compose.yml](file://docker-compose.yml)
-- [crates/fumox-core/Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [crates/fumox-core/tests/migration_repair.rs](file://crates/fumox-core/tests/migration_repair.rs)
-- [crates/fumox-core/tests/probe_write_guard.rs](file://crates/fumox-core/tests/probe_write_guard.rs)
-- [crates/fumox-core/tests/fixtures/singbox-config.json](file://crates/fumox-core/tests/fixtures/singbox-config.json)
-- [crates/fumox-core/tests/fixtures/singbox-share.json](file://crates/fumox-core/tests/fixtures/singbox-share.json)
-- [crates/fumox-probe/src/main_tests.rs](file://crates/fumox-probe/src/main_tests.rs)
-- [crates/fumox-server/src/test_support.rs](file://crates/fumox-server/src/test_support.rs)
-- [scripts/container-smoke.sh](file://scripts/container-smoke.sh)
-- [scripts/smoke-up.sh](file://scripts/smoke-up.sh)
-- [scripts/smoke-down.sh](file://scripts/smoke-down.sh)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
+- [crates/fumox-core/tests/probe_write_guard.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs)
+- [crates/fumox-core/tests/fixtures/singbox-config.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json)
+- [crates/fumox-core/tests/fixtures/singbox-share.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json)
+- [crates/fumox-probe/src/main_tests.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main_tests.rs)
+- [crates/fumox-server/src/test_support.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs)
+- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
+- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
+- [scripts/smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
 </cite>
 
 ## Table of Contents
@@ -39,7 +39,7 @@ The repository also provides shell-based verification scripts under `scripts/`, 
 This document explains how to run the tests, where the evidence lives, and which patterns keep asynchronous handlers, migration repair, and IO-bound work deterministic across platforms.
 
 **Section sources**
-- [README.md:14-39](file://README.md#L14-L39)
+- [README.md:14-39](https://github.com/viktor45/fumox/blob/main/README.md#L14-L39)
 
 ## Project Structure
 Testing is organized by layer rather than by feature boundary:
@@ -65,16 +65,16 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-6](file://Cargo.toml#L1-L6)
-- [crates/fumox-core/Cargo.toml:15-31](file://crates/fumox-core/Cargo.toml#L15-L31)
-- [crates/fumox-server/Cargo.toml:30-45](file://crates/fumox-server/Cargo.toml#L30-L45)
-- [crates/fumox-server/src/test_support.rs:39-53](file://crates/fumox-server/src/test_support.rs#L39-L53)
-- [scripts/container-smoke.sh:11-22](file://scripts/container-smoke.sh#L11-L22)
+- [Cargo.toml:1-6](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L6)
+- [crates/fumox-core/Cargo.toml:15-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L15-L31)
+- [crates/fumox-server/Cargo.toml:30-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L30-L45)
+- [crates/fumox-server/src/test_support.rs:39-53](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs#L39-L53)
+- [scripts/container-smoke.sh:11-22](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L11-L22)
 
 **Section sources**
-- [Cargo.toml:1-6](file://Cargo.toml#L1-L6)
-- [crates/fumox-core/Cargo.toml:15-31](file://crates/fumox-core/Cargo.toml#L15-L31)
-- [crates/fumox-server/Cargo.toml:30-45](file://crates/fumox-server/Cargo.toml#L30-L45)
+- [Cargo.toml:1-6](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L6)
+- [crates/fumox-core/Cargo.toml:15-31](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L15-L31)
+- [crates/fumox-server/Cargo.toml:30-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L30-L45)
 
 ## Core Components
 The testing surface is split across four major pieces:
@@ -93,10 +93,10 @@ Key runner guidance:
 - For smoke tests outside Rust, invoke them directly from `scripts/`.
 
 **Section sources**
-- [crates/fumox-core/Cargo.toml:10-23](file://crates/fumox-core/Cargo.toml#L10-L23)
-- [crates/fumox-core/tests/migration_repair.rs:1-40](file://crates/fumox-core/tests/migration_repair.rs#L1-L40)
-- [crates/fumox-core/tests/probe_write_guard.rs:1-30](file://crates/fumox-core/tests/probe_write_guard.rs#L1-L30)
-- [README.md:27-39](file://README.md#L27-L39)
+- [crates/fumox-core/Cargo.toml:10-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L10-L23)
+- [crates/fumox-core/tests/migration_repair.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L1-L40)
+- [crates/fumox-core/tests/probe_write_guard.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L1-L30)
+- [README.md:27-39](https://github.com/viktor45/fumox/blob/main/README.md#L27-L39)
 
 ## Architecture Overview
 At test time, Fumox follows the same ownership boundaries as production:
@@ -137,11 +137,11 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-core/tests/migration_repair.rs:15-23](file://crates/fumox-core/tests/migration_repair.rs#L15-L23)
-- [crates/fumox-core/tests/probe_write_guard.rs:14-30](file://crates/fumox-core/tests/probe_write_guard.rs#L14-L30)
-- [crates/fumox-server/src/test_support.rs:39-53](file://crates/fumox-server/src/test_support.rs#L39-L53)
-- [scripts/container-smoke.sh:24-31](file://scripts/container-smoke.sh#L24-L31)
-- [docker-compose.yml:76-165](file://docker-compose.yml#L76-L165)
+- [crates/fumox-core/tests/migration_repair.rs:15-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L15-L23)
+- [crates/fumox-core/tests/probe_write_guard.rs:14-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L14-L30)
+- [crates/fumox-server/src/test_support.rs:39-53](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs#L39-L53)
+- [scripts/container-smoke.sh:24-31](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L24-L31)
+- [docker-compose.yml:76-165](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L76-L165)
 
 ## Detailed Component Analysis
 
@@ -171,8 +171,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/tests/migration_repair.rs:43-97](file://crates/fumox-core/tests/migration_repair.rs#L43-L97)
-- [crates/fumox-core/tests/migration_repair.rs:100-147](file://crates/fumox-core/tests/migration_repair.rs#L100-L147)
+- [crates/fumox-core/tests/migration_repair.rs:43-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L43-L97)
+- [crates/fumox-core/tests/migration_repair.rs:100-147](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L100-L147)
 
 Important properties validated by these tests:
 
@@ -183,9 +183,9 @@ Important properties validated by these tests:
 - Running repair against a clean database returns no re-stamped rows.
 
 **Section sources**
-- [crates/fumox-core/tests/migration_repair.rs:43-97](file://crates/fumox-core/tests/migration_repair.rs#L43-L97)
-- [crates/fumox-core/tests/migration_repair.rs:100-147](file://crates/fumox-core/tests/migration_repair.rs#L100-L147)
-- [crates/fumox-core/tests/migration_repair.rs:150-200](file://crates/fumox-core/tests/migration_repair.rs#L150-L200)
+- [crates/fumox-core/tests/migration_repair.rs:43-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L43-L97)
+- [crates/fumox-core/tests/migration_repair.rs:100-147](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L100-L147)
+- [crates/fumox-core/tests/migration_repair.rs:150-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs#L150-L200)
 
 ### Probe Write Guard Testing
 The probe must be able to update proxy health results and its own journal without being able to rewrite subscription payload, credentials, geo fields, source URLs, or arbitrary rows. The test validates this with a real SQLite authorizer, not by mocking the database connection.
@@ -211,9 +211,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/tests/probe_write_guard.rs:9-17](file://crates/fumox-core/tests/probe_write_guard.rs#L9-L17)
-- [crates/fumox-core/tests/probe_write_guard.rs:19-73](file://crates/fumox-core/tests/probe_write_guard.rs#L19-L73)
-- [crates/fumox-core/tests/probe_write_guard.rs:75-146](file://crates/fumox-core/tests/probe_write_guard.rs#L75-L146)
+- [crates/fumox-core/tests/probe_write_guard.rs:9-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L9-L17)
+- [crates/fumox-core/tests/probe_write_guard.rs:19-73](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L19-L73)
+- [crates/fumox-core/tests/probe_write_guard.rs:75-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L75-L146)
 
 Validation categories in this test include:
 
@@ -223,9 +223,9 @@ Validation categories in this test include:
 - Unchanged server ownership: server-side writes remain permitted.
 
 **Section sources**
-- [crates/fumox-core/tests/probe_write_guard.rs:9-17](file://crates/fumox-core/tests/probe_write_guard.rs#L9-L17)
-- [crates/fumox-core/tests/probe_write_guard.rs:19-73](file://crates/fumox-core/tests/probe_write_guard.rs#L19-L73)
-- [crates/fumox-core/tests/probe_write_guard.rs:75-146](file://crates/fumox-core/tests/probe_write_guard.rs#L75-L146)
+- [crates/fumox-core/tests/probe_write_guard.rs:9-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L9-L17)
+- [crates/fumox-core/tests/probe_write_guard.rs:19-73](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L19-L73)
+- [crates/fumox-core/tests/probe_write_guard.rs:75-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs#L75-L146)
 
 ### Parser and Format Round-Trip Testing
 The JSON fixtures under `crates/fumox-core/tests/fixtures/` provide deterministic input for parsing and format transformation tests. They contain share-style and config-style entries with representative protocols, hosts, ports, TLS settings, and identifiers.
@@ -242,9 +242,9 @@ Recommended testing patterns:
 Because the workspace enables `preserve_order` for JSON, formatter tests can check key stability where relevant. Fixture paths should stay small enough to inspect quickly in failed test output; larger inputs should be reduced to minimal failing examples.
 
 **Section sources**
-- [crates/fumox-core/tests/fixtures/singbox-share.json:1-40](file://crates/fumox-core/tests/fixtures/singbox-share.json#L1-L40)
-- [crates/fumox-core/tests/fixtures/singbox-config.json:1-40](file://crates/fumox-core/tests/fixtures/singbox-config.json#L1-L40)
-- [Cargo.toml:44-57](file://Cargo.toml#L44-L57)
+- [crates/fumox-core/tests/fixtures/singbox-share.json:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json#L1-L40)
+- [crates/fumox-core/tests/fixtures/singbox-config.json:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json#L1-L40)
+- [Cargo.toml:44-57](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L44-L57)
 
 ### Asynchronous Handlers and Background Tasks
 Fumox tests avoid flaky network behavior by using one of three isolation strategies:
@@ -269,7 +269,7 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/test_support.rs:39-53](file://crates/fumox-server/src/test_support.rs#L39-L53)
+- [crates/fumox-server/src/test_support.rs:39-53](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs#L39-L53)
 
 Best practices visible in the codebase:
 
@@ -278,11 +278,11 @@ Best practices visible in the codebase:
 - Use explicit deadlines in smoke scripts instead of unbounded sleeps.
 - Join spawned tasks at test completion so errors surface on the main test task.
 - Replace random timing with a paused clock when latency-dependent assertions exist; the server package pulls Tokio’s `test-util` feature for this purpose.
-- Do not assert absolute timestamps or host-dependent values in snapshot-like assertions—assert normalized shapes or computed properties.
+- Do not assert absolute timestamps or host-dependent values in snapshot-like assertions; assert normalized shapes or computed properties instead.
 
 **Section sources**
-- [crates/fumox-server/Cargo.toml:38-45](file://crates/fumox-server/Cargo.toml#L38-L45)
-- [crates/fumox-server/src/test_support.rs:1-53](file://crates/fumox-server/src/test_support.rs#L1-L53)
+- [crates/fumox-server/Cargo.toml:38-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L38-L45)
+- [crates/fumox-server/src/test_support.rs:1-53](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs#L1-L53)
 
 ### Subscription Body Validation
 Subscription responses should be validated structurally rather than relying only on HTTP status codes. Suggested assertions:
@@ -307,7 +307,7 @@ The server’s test support documents a tracing-capture pattern intended for log
 - Include test identifiers and serialized inputs in failure messages so repeated CI failures are actionable.
 
 **Section sources**
-- [crates/fumox-server/src/test_support.rs:1-19](file://crates/fumox-server/src/test_support.rs#L1-L19)
+- [crates/fumox-server/src/test_support.rs:1-19](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs#L1-L19)
 
 ### Shell-Based and Container Smoke Tests
 Smoke tests are written in Bash and exercised independently from Rust tests. They validate the runnable image or locally built Compose stack.
@@ -331,8 +331,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [scripts/container-smoke.sh:11-42](file://scripts/container-smoke.sh#L11-L42)
-- [scripts/container-smoke.sh:56-128](file://scripts/container-smoke.sh#L56-L128)
+- [scripts/container-smoke.sh:11-42](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L11-L42)
+- [scripts/container-smoke.sh:56-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L56-L128)
 
 #### Full Stand Smoke
 `scripts/smoke-up.sh` brings up a disposable stand containing the server, probe, and meow components under an isolated Compose project. It:
@@ -347,15 +347,15 @@ flowchart TD
 `scripts/smoke-down.sh` tears the same stand down with guarded timeouts, tries multiple container engines, and only accepts smoke-project names to avoid accidental cleanup of user volumes.
 
 **Section sources**
-- [scripts/container-smoke.sh:11-42](file://scripts/container-smoke.sh#L11-L42)
-- [scripts/container-smoke.sh:56-128](file://scripts/container-smoke.sh#L56-L128)
-- [scripts/smoke-up.sh:6-36](file://scripts/smoke-up.sh#L6-L36)
-- [scripts/smoke-up.sh:41-122](file://scripts/smoke-up.sh#L41-L122)
-- [scripts/smoke-up.sh:155-174](file://scripts/smoke-up.sh#L155-L174)
-- [scripts/smoke-up.sh:200-257](file://scripts/smoke-up.sh#L200-L257)
-- [scripts/smoke-up.sh:259-339](file://scripts/smoke-up.sh#L259-L339)
-- [scripts/smoke-down.sh:6-44](file://scripts/smoke-down.sh#L6-L44)
-- [scripts/smoke-down.sh:46-134](file://scripts/smoke-down.sh#L46-L134)
+- [scripts/container-smoke.sh:11-42](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L11-L42)
+- [scripts/container-smoke.sh:56-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L56-L128)
+- [scripts/smoke-up.sh:6-36](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L6-L36)
+- [scripts/smoke-up.sh:41-122](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L41-L122)
+- [scripts/smoke-up.sh:155-174](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L155-L174)
+- [scripts/smoke-up.sh:200-257](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L200-L257)
+- [scripts/smoke-up.sh:259-339](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L259-L339)
+- [scripts/smoke-down.sh:6-44](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L6-L44)
+- [scripts/smoke-down.sh:46-134](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L46-L134)
 
 ## Dependency Analysis
 The testing dependencies reflect separation between build-time tooling and test-only behavior:
@@ -381,11 +381,11 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [Cargo.toml:7-26](file://Cargo.toml#L7-L26)
-- [crates/fumox-core/Cargo.toml:31-57](file://crates/fumox-core/Cargo.toml#L31-L57)
-- [crates/fumox-server/Cargo.toml:12-35](file://crates/fumox-server/Cargo.toml#L12-L35)
-- [scripts/container-smoke.sh:24-31](file://scripts/container-smoke.sh#L24-L31)
-- [scripts/smoke-up.sh:70-108](file://scripts/smoke-up.sh#L70-L108)
+- [Cargo.toml:7-26](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L7-L26)
+- [crates/fumox-core/Cargo.toml:31-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L31-L57)
+- [crates/fumox-server/Cargo.toml:12-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L12-L35)
+- [scripts/container-smoke.sh:24-31](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L24-L31)
+- [scripts/smoke-up.sh:70-108](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L70-L108)
 
 Key coupling points worth noting:
 
@@ -394,10 +394,10 @@ Key coupling points worth noting:
 - SQLite integration requires the compiled `repair_migration_checksums` binary before some integration tests can operate. The crate marks the example as a bin target so cargo’s ordering handles this implicitly.
 
 **Section sources**
-- [crates/fumox-core/Cargo.toml:10-23](file://crates/fumox-core/Cargo.toml#L10-L23)
-- [crates/fumox-core/Cargo.toml:31-57](file://crates/fumox-core/Cargo.toml#L31-L57)
-- [crates/fumox-server/Cargo.toml:12-35](file://crates/fumox-server/Cargo.toml#L12-L35)
-- [Cargo.toml:71-86](file://Cargo.toml#L71-L86)
+- [crates/fumox-core/Cargo.toml:10-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L10-L23)
+- [crates/fumox-core/Cargo.toml:31-57](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L31-L57)
+- [crates/fumox-server/Cargo.toml:12-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L12-L35)
+- [Cargo.toml:71-86](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L71-L86)
 
 ## Performance Considerations
 - Prefer in-memory or temporary-directory SQLite tests wherever possible. The existing migration and write-guard tests already create temporary directories, avoiding shared-state races.
@@ -451,14 +451,14 @@ Avoid claiming “something went wrong” without printing what value was observ
 Note: `cargo test` is for Rust tests. Shell smoke tests live outside Cargo and must be invoked by their shells, usually from the repository root.
 
 **Section sources**
-- [crates/fumox-core/Cargo.toml:10-23](file://crates/fumox-core/Cargo.toml#L10-L23)
-- [crates/fumox-server/Cargo.toml:38-45](file://crates/fumox-server/Cargo.toml#L38-L45)
-- [scripts/container-smoke.sh:24-42](file://scripts/container-smoke.sh#L24-L42)
-- [scripts/smoke-up.sh:6-36](file://scripts/smoke-up.sh#L6-L36)
-- [scripts/smoke-up.sh:155-174](file://scripts/smoke-up.sh#L155-L174)
-- [scripts/smoke-up.sh:259-339](file://scripts/smoke-up.sh#L259-L339)
-- [scripts/smoke-down.sh:15-29](file://scripts/smoke-down.sh#L15-L29)
-- [scripts/smoke-down.sh:46-134](file://scripts/smoke-down.sh#L46-L134)
+- [crates/fumox-core/Cargo.toml:10-23](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L10-L23)
+- [crates/fumox-server/Cargo.toml:38-45](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L38-L45)
+- [scripts/container-smoke.sh:24-42](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L24-L42)
+- [scripts/smoke-up.sh:6-36](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L6-L36)
+- [scripts/smoke-up.sh:155-174](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L155-L174)
+- [scripts/smoke-up.sh:259-339](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L259-L339)
+- [scripts/smoke-down.sh:15-29](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L15-L29)
+- [scripts/smoke-down.sh:46-134](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L46-L134)
 
 ## Conclusion
 Fumox’s testing approach mirrors its production architecture: synchronous unit checks, asynchronous runtime-aware tests, real-SQLite integration guards, and explicit container-level smoke checks. Migrations are protected behind opt-in repair, the probe is constrained at the SQLite authorizer level, and IO-bound code is exercised with temporary state and mock services rather than unstable live networks.
@@ -485,7 +485,7 @@ The Compose file defines the readiness relationship among services, health check
 - Geo database downloads are performed by the server at startup when missing.
 
 **Section sources**
-- [docker-compose.yml:1-42](file://docker-compose.yml#L1-L42)
-- [docker-compose.yml:76-165](file://docker-compose.yml#L76-L165)
-- [docker-compose.yml:165-272](file://docker-compose.yml#L165-L272)
-- [README.md:31-39](file://README.md#L31-L39)
+- [docker-compose.yml:1-42](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L42)
+- [docker-compose.yml:76-165](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L76-L165)
+- [docker-compose.yml:165-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L165-L272)
+- [README.md:31-39](https://github.com/viktor45/fumox/blob/main/README.md#L31-L39)

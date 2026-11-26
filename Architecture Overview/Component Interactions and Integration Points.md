@@ -2,20 +2,20 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [crates/fumox-core/src/lib.rs](file://crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/tls.rs](file://crates/fumox-core/src/tls.rs)
-- [crates/fumox-core/src/geo.rs](file://crates/fumox-core/src/geo.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/events.rs](file://crates/fumox-server/src/events.rs)
-- [crates/fumox-server/src/cache.rs](file://crates/fumox-server/src/cache.rs)
-- [crates/fumox-server/src/host_gate.rs](file://crates/fumox-server/src/host_gate.rs)
-- [crates/fumox-server/src/admin/mod.rs](file://crates/fumox-server/src/admin/mod.rs)
-- [crates/fumox-server/src/admin/auth.rs](file://crates/fumox-server/src/admin/auth.rs)
-- [crates/fumox-server/src/serve.rs](file://crates/fumox-server/src/serve.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [crates/fumox-probe/src/meow.rs](file://crates/fumox-probe/src/meow.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
+- [crates/fumox-core/src/tls.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs)
+- [crates/fumox-core/src/geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
+- [crates/fumox-server/src/cache.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs)
+- [crates/fumox-server/src/host_gate.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs)
+- [crates/fumox-server/src/admin/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
+- [crates/fumox-server/src/admin/auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
+- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [crates/fumox-probe/src/meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
 </cite>
 
 ## Table of Contents
@@ -71,18 +71,18 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:45-190](file://crates/fumox-server/src/main.rs#L45-L190)
-- [crates/fumox-server/src/events.rs:27-92](file://crates/fumox-server/src/events.rs#L27-L92)
-- [crates/fumox-server/src/cache.rs:1-180](file://crates/fumox-server/src/cache.rs#L1-L180)
-- [crates/fumox-core/src/geo.rs:1-65](file://crates/fumox-core/src/geo.rs#L1-L65)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-probe/src/meow.rs:1-35](file://crates/fumox-probe/src/meow.rs#L1-L35)
-- [docker-compose.yml:1-55](file://docker-compose.yml#L1-L55)
+- [crates/fumox-server/src/main.rs:45-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L45-L190)
+- [crates/fumox-server/src/events.rs:27-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L27-L92)
+- [crates/fumox-server/src/cache.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L1-L180)
+- [crates/fumox-core/src/geo.rs:1-65](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L65)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-probe/src/meow.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L35)
+- [docker-compose.yml:1-55](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L55)
 
 **Section sources**
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [README.md:1-55](file://README.md#L1-L55)
-- [docker-compose.yml:1-55](file://docker-compose.yml#L1-L55)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [README.md:1-55](https://github.com/viktor45/fumox/blob/main/README.md#L1-L55)
+- [docker-compose.yml:1-55](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L55)
 
 ## Core Components
 - **Server binary**: Loads configuration, installs logging, connects SQLite, runs migrations, spawns geo download, starts the fetch scheduler, builds public and admin routers, then binds listeners. The health-check flag exercises the bootstrap path without binding sockets.
@@ -94,13 +94,13 @@ graph TB
 - **TLS/crypto provider**: Provides one-time installation of the Ring-based Rustls crypto provider so every HTTP client built later can use TLS without panics.
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:28-190](file://crates/fumox-server/src/main.rs#L28-L190)
-- [crates/fumox-server/src/admin/mod.rs:1-1085](file://crates/fumox-server/src/admin/mod.rs#L1-L1085)
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
-- [crates/fumox-server/src/cache.rs:1-180](file://crates/fumox-server/src/cache.rs#L1-L180)
-- [crates/fumox-server/src/host_gate.rs:1-60](file://crates/fumox-server/src/host_gate.rs#L1-L60)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-core/src/tls.rs:1-30](file://crates/fumox-core/src/tls.rs#L1-L30)
+- [crates/fumox-server/src/main.rs:28-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L28-L190)
+- [crates/fumox-server/src/admin/mod.rs:1-1085](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L1085)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/cache.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L1-L180)
+- [crates/fumox-server/src/host_gate.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L1-L60)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-core/src/tls.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs#L1-L30)
 
 ## Architecture Overview
 The system separates responsibility across three main layers:
@@ -141,10 +141,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/serve.rs:120-190](file://crates/fumox-server/src/serve.rs#L120-L190)
-- [crates/fumox-server/src/cache.rs:60-180](file://crates/fumox-server/src/cache.rs#L60-L180)
-- [crates/fumox-core/src/geo.rs:18-30](file://crates/fumox-core/src/geo.rs#L18-L30)
-- [crates/fumox-server/src/events.rs:13-60](file://crates/fumox-server/src/events.rs#L13-L60)
+- [crates/fumox-server/src/serve.rs:120-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L120-L190)
+- [crates/fumox-server/src/cache.rs:60-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L60-L180)
+- [crates/fumox-core/src/geo.rs:18-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L18-L30)
+- [crates/fumox-server/src/events.rs:13-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L13-L60)
 
 ## Detailed Component Analysis
 
@@ -204,11 +204,11 @@ classDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/admin/mod.rs:45-190](file://crates/fumox-server/src/admin/mod.rs#L45-L190)
+- [crates/fumox-server/src/admin/mod.rs:45-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L45-L190)
 
 **Section sources**
-- [crates/fumox-server/src/admin/mod.rs:1-200](file://crates/fumox-server/src/admin/mod.rs#L1-L200)
-- [crates/fumox-server/src/main.rs:120-190](file://crates/fumox-server/src/main.rs#L120-L190)
+- [crates/fumox-server/src/admin/mod.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L200)
+- [crates/fumox-server/src/main.rs:120-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L120-L190)
 
 ### Event Bus and Real-Time SSE Notifications
 The scheduler publishes structured fetch lifecycle events onto an in-process broadcast channel:
@@ -232,10 +232,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/events.rs:14-60](file://crates/fumox-server/src/events.rs#L14-L60)
+- [crates/fumox-server/src/events.rs:14-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L14-L60)
 
 **Section sources**
-- [crates/fumox-server/src/events.rs:1-92](file://crates/fumox-server/src/events.rs#L1-L92)
+- [crates/fumox-server/src/events.rs:1-92](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs#L1-L92)
 
 ### Moka-Powered Cached Subscription Rendering
 The subscription rendering path treats SQLite as the source of truth and caches only the rendered response bodies. Key characteristics include:
@@ -270,10 +270,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/cache.rs:1-180](file://crates/fumox-server/src/cache.rs#L1-L180)
+- [crates/fumox-server/src/cache.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L1-L180)
 
 **Section sources**
-- [crates/fumox-server/src/cache.rs:1-180](file://crates/fumox-server/src/cache.rs#L1-L180)
+- [crates/fumox-server/src/cache.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L1-L180)
 
 ### Host-Gating and SSRF Protection
 Outbound safety is enforced in multiple places:
@@ -297,15 +297,15 @@ graph LR
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/host_gate.rs:1-120](file://crates/fumox-server/src/host_gate.rs#L1-L120)
-- [crates/fumox-server/src/serve.rs:60-120](file://crates/fumox-server/src/serve.rs#L60-L120)
-- [crates/fumox-core/src/geo.rs:18-30](file://crates/fumox-core/src/geo.rs#L18-L30)
-- [crates/fumox-probe/src/meow.rs:70-150](file://crates/fumox-probe/src/meow.rs#L70-L150)
+- [crates/fumox-server/src/host_gate.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L1-L120)
+- [crates/fumox-server/src/serve.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L60-L120)
+- [crates/fumox-core/src/geo.rs:18-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L18-L30)
+- [crates/fumox-probe/src/meow.rs:70-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L70-L150)
 
 **Section sources**
-- [crates/fumox-server/src/host_gate.rs:1-120](file://crates/fumox-server/src/host_gate.rs#L1-L120)
-- [crates/fumox-server/src/serve.rs:60-120](file://crates/fumox-server/src/serve.rs#L60-L120)
-- [crates/fumox-probe/src/meow.rs:70-150](file://crates/fumox-probe/src/meow.rs#L70-L150)
+- [crates/fumox-server/src/host_gate.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L1-L120)
+- [crates/fumox-server/src/serve.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L60-L120)
+- [crates/fumox-probe/src/meow.rs:70-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L70-L150)
 
 ### TLS and Crypto Provider Installation
 Both binaries use Rustls-backed HTTP clients through reqwest. The shared TLS module installs the Ring crypto provider once per process using a synchronization primitive that rejects repeated replacement but does not panic if another provider was already installed. Any HTTP client created after this initialization is expected to work.
@@ -321,10 +321,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/tls.rs:1-30](file://crates/fumox-core/src/tls.rs#L1-L30)
+- [crates/fumox-core/src/tls.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs#L1-L30)
 
 **Section sources**
-- [crates/fumox-core/src/tls.rs:1-30](file://crates/fumox-core/src/tls.rs#L1-L30)
+- [crates/fumox-core/src/tls.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs#L1-L30)
 
 ### MaxMind GeoLite2 Runtime Resolution
 Geo enrichment reads `.mmdb` files from a configured directory rather than embedding them. The server resolves missing, corrupted, or aged files during startup within a bounded download budget, and continues slower downloads in the background. Multiple `moka::future::Cache` instances exist:
@@ -348,12 +348,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/geo.rs:1-65](file://crates/fumox-core/src/geo.rs#L1-L65)
-- [README.md:38-67](file://README.md#L38-L67)
+- [crates/fumox-core/src/geo.rs:1-65](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L65)
+- [README.md:38-67](https://github.com/viktor45/fumox/blob/main/README.md#L38-L67)
 
 **Section sources**
-- [crates/fumox-core/src/geo.rs:1-65](file://crates/fumox-core/src/geo.rs#L1-L65)
-- [README.md:38-67](file://README.md#L38-L67)
+- [crates/fumox-core/src/geo.rs:1-65](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L65)
+- [README.md:38-67](https://github.com/viktor45/fumox/blob/main/README.md#L38-L67)
 
 ### meow-rs Probe Integration
 The probe performs T2 tunnel checks by talking to meow-rs over a REST API. Its client:
@@ -386,13 +386,13 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-probe/src/meow.rs:1-35](file://crates/fumox-probe/src/meow.rs#L1-L35)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-probe/src/meow.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L35)
 
 **Section sources**
-- [crates/fumox-probe/src/meow.rs:1-35](file://crates/fumox-probe/src/meow.rs#L1-L35)
-- [crates/fumox-probe/src/meow.rs:70-150](file://crates/fumox-probe/src/meow.rs#L70-L150)
-- [docker-compose.yml:20-55](file://docker-compose.yml#L20-L55)
+- [crates/fumox-probe/src/meow.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L35)
+- [crates/fumox-probe/src/meow.rs:70-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L70-L150)
+- [docker-compose.yml:20-55](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L20-L55)
 
 ### Server Lifecycle and Shared Infrastructure
 At process startup, the server:
@@ -430,14 +430,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:45-190](file://crates/fumox-server/src/main.rs#L45-L190)
-- [crates/fumox-server/src/admin/auth.rs:1-80](file://crates/fumox-server/src/admin/auth.rs#L1-L80)
-- [docker-compose.yml:132-170](file://docker-compose.yml#L132-L170)
+- [crates/fumox-server/src/main.rs:45-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L45-L190)
+- [crates/fumox-server/src/admin/auth.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L80)
+- [docker-compose.yml:132-170](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L132-L170)
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:45-190](file://crates/fumox-server/src/main.rs#L45-L190)
-- [crates/fumox-server/src/admin/auth.rs:1-120](file://crates/fumox-server/src/admin/auth.rs#L1-L120)
-- [docker-compose.yml:132-170](file://docker-compose.yml#L132-L170)
+- [crates/fumox-server/src/main.rs:45-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L45-L190)
+- [crates/fumox-server/src/admin/auth.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L120)
+- [docker-compose.yml:132-170](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L132-L170)
 
 ### External Integrations
 
@@ -453,10 +453,10 @@ When running behind a reverse proxy:
 - The Compose file documents placing nginx in front of HTTPS termination while keeping server ports internal, or exposing the admin panel through SSH tunnels.
 
 **Section sources**
-- [README.md:69-108](file://README.md#L69-L108)
-- [docker-compose.yml:170-272](file://docker-compose.yml#L170-L272)
-- [crates/fumox-server/src/host_gate.rs:100-180](file://crates/fumox-server/src/host_gate.rs#L100-L180)
-- [crates/fumox-server/src/serve.rs:60-120](file://crates/fumox-server/src/serve.rs#L60-L120)
+- [README.md:69-108](https://github.com/viktor45/fumox/blob/main/README.md#L69-L108)
+- [docker-compose.yml:170-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L170-L272)
+- [crates/fumox-server/src/host_gate.rs:100-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/host_gate.rs#L100-L180)
+- [crates/fumox-server/src/serve.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L60-L120)
 
 ## Dependency Analysis
 The architecture favors shared, typed process objects rather than tight coupling between request handlers and infrastructure:
@@ -485,15 +485,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [crates/fumox-server/src/main.rs:28-190](file://crates/fumox-server/src/main.rs#L28-L190)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-probe/src/meow.rs:1-35](file://crates/fumox-probe/src/meow.rs#L1-L35)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [crates/fumox-server/src/main.rs:28-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L28-L190)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-probe/src/meow.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L35)
 
 **Section sources**
-- [crates/fumox-core/src/lib.rs:1-27](file://crates/fumox-core/src/lib.rs#L1-L27)
-- [crates/fumox-server/src/main.rs:28-190](file://crates/fumox-server/src/main.rs#L28-L190)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-core/src/lib.rs:1-27](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs#L1-L27)
+- [crates/fumox-server/src/main.rs:28-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L28-L190)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
 
 ## Performance Considerations
 - The processed subscription cache is byte-bounded to avoid unbounded growth from megabyte-sized outputs.
@@ -518,10 +518,10 @@ Common integration points to inspect:
 - **Session surviving logout**: Logout bumps a server-side epoch in the `meta` table. Persistent database write failures warn in logs and do not instantly revoke copied cookies.
 
 **Section sources**
-- [README.md:69-108](file://README.md#L69-L108)
-- [crates/fumox-server/src/admin/auth.rs:60-120](file://crates/fumox-server/src/admin/auth.rs#L60-L120)
-- [crates/fumox-probe/src/meow.rs:120-160](file://crates/fumox-probe/src/meow.rs#L120-L160)
-- [docker-compose.yml:140-210](file://docker-compose.yml#L140-L210)
+- [README.md:69-108](https://github.com/viktor45/fumox/blob/main/README.md#L69-L108)
+- [crates/fumox-server/src/admin/auth.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L60-L120)
+- [crates/fumox-probe/src/meow.rs:120-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L120-L160)
+- [docker-compose.yml:140-210](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L140-L210)
 
 ## Conclusion
 Fumox organizes component interactions around a few durable boundaries:

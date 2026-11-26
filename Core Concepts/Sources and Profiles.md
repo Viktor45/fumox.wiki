@@ -2,15 +2,15 @@
 
 <cite>
 **Referenced Files in This Document**
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [sources_repo.rs](file://crates/fumox-core/src/repo/sources.rs)
-- [profiles_repo.rs](file://crates/fumox-core/src/repo/profiles.rs)
-- [fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
-- [admin_sources_handler.rs](file://crates/fumox-server/src/admin/handlers/sources.rs)
-- [admin_profiles_handler.rs](file://crates/fumox-server/src/admin/handlers/profiles.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [sources_repo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
+- [profiles_repo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs)
+- [fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [admin_sources_handler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs)
+- [admin_profiles_handler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs)
 </cite>
 
 ## Table of Contents
@@ -50,9 +50,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:1-60](file://crates/fumox-server/src/fetcher.rs#L1-L60)
-- [ingest.rs:1-80](file://crates/fumox-server/src/ingest.rs#L1-L80)
-- [serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
+- [fetcher.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L60)
+- [ingest.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L80)
+- [serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
 
 ## Project Structure
 
@@ -100,20 +100,20 @@ graph TB
 ```
 
 **Diagram sources**
-- [scheduler.rs:1-40](file://crates/fumox-server/src/scheduler.rs#L1-L40)
-- [fetcher.rs:1-60](file://crates/fumox-server/src/fetcher.rs#L1-L60)
-- [ingest.rs:1-80](file://crates/fumox-server/src/ingest.rs#L1-L80)
-- [serve.rs:150-180](file://crates/fumox-server/src/serve.rs#L150-L180)
-- [admin_sources_handler.rs:1-30](file://crates/fumox-server/src/admin/handlers/sources.rs#L1-L30)
-- [admin_profiles_handler.rs:1-30](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L30)
+- [scheduler.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L40)
+- [fetcher.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L60)
+- [ingest.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L80)
+- [serve.rs:150-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L180)
+- [admin_sources_handler.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1-L30)
+- [admin_profiles_handler.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L30)
 
 **Section sources**
-- [scheduler.rs:1-40](file://crates/fumox-server/src/scheduler.rs#L1-L40)
-- [fetcher.rs:1-60](file://crates/fumox-server/src/fetcher.rs#L1-L60)
-- [ingest.rs:1-80](file://crates/fumox-server/src/ingest.rs#L1-L80)
-- [serve.rs:150-180](file://crates/fumox-server/src/serve.rs#L150-L180)
-- [admin_sources_handler.rs:1-30](file://crates/fumox-server/src/admin/handlers/sources.rs#L1-L30)
-- [admin_profiles_handler.rs:1-30](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L30)
+- [scheduler.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L40)
+- [fetcher.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L60)
+- [ingest.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L80)
+- [serve.rs:150-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L180)
+- [admin_sources_handler.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1-L30)
+- [admin_profiles_handler.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L30)
 
 ## Core Concepts: Sources vs Profiles
 
@@ -154,9 +154,9 @@ A Profile answers these questions:
 | Error visibility | Fetch logs, last error, error class | Exposes stale responses with warning headers |
 
 **Section sources**
-- [models.rs:1000-1173](file://crates/fumox-core/src/models.rs#L1000-L1173)
-- [admin_sources_handler.rs:100-200](file://crates/fumox-server/src/admin/handlers/sources.rs#L100-L200)
-- [admin_profiles_handler.rs:60-160](file://crates/fumox-server/src/admin/handlers/profiles.rs#L60-L160)
+- [models.rs:1000-1173](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1000-L1173)
+- [admin_sources_handler.rs:100-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L100-L200)
+- [admin_profiles_handler.rs:60-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L60-L160)
 
 ## Source Data Model
 
@@ -247,13 +247,13 @@ classDiagram
 ```
 
 **Diagram sources**
-- [sources_repo.rs:1-100](file://crates/fumox-core/src/repo/sources.rs#L1-L100)
-- [fetcher.rs:60-160](file://crates/fumox-server/src/fetcher.rs#L60-L160)
+- [sources_repo.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L100)
+- [fetcher.rs:60-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L60-L160)
 
 **Section sources**
-- [sources_repo.rs:1-100](file://crates/fumox-core/src/repo/sources.rs#L1-L100)
-- [fetcher.rs:1-160](file://crates/fumox-server/src/fetcher.rs#L1-L160)
-- [admin_sources_handler.rs:300-450](file://crates/fumox-server/src/admin/handlers/sources.rs#L300-L450)
+- [sources_repo.rs:1-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L100)
+- [fetcher.rs:1-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L160)
+- [admin_sources_handler.rs:300-450](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L300-L450)
 
 ## Profile Data Model
 
@@ -312,11 +312,11 @@ classDiagram
 ```
 
 **Diagram sources**
-- [profiles_repo.rs:1-120](file://crates/fumox-core/src/repo/profiles.rs#L1-L120)
+- [profiles_repo.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L1-L120)
 
 **Section sources**
-- [profiles_repo.rs:1-180](file://crates/fumox-core/src/repo/profiles.rs#L1-L180)
-- [admin_profiles_handler.rs:1-120](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
+- [profiles_repo.rs:1-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L1-L180)
+- [admin_profiles_handler.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L120)
 
 ## Data Flow Architecture
 
@@ -349,14 +349,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [scheduler.rs:200-350](file://crates/fumox-server/src/scheduler.rs#L200-L350)
-- [ingest.rs:80-200](file://crates/fumox-server/src/ingest.rs#L80-L200)
-- [serve.rs:150-220](file://crates/fumox-server/src/serve.rs#L150-L220)
+- [scheduler.rs:200-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L200-L350)
+- [ingest.rs:80-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L80-L200)
+- [serve.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L220)
 
 **Section sources**
-- [scheduler.rs:200-350](file://crates/fumox-server/src/scheduler.rs#L200-L350)
-- [ingest.rs:80-200](file://crates/fumox-server/src/ingest.rs#L80-L200)
-- [serve.rs:150-220](file://crates/fumox-server/src/serve.rs#L150-L220)
+- [scheduler.rs:200-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L200-L350)
+- [ingest.rs:80-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L80-L200)
+- [serve.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L220)
 
 ## Source Ingestion Lifecycle
 
@@ -385,7 +385,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [ingest.rs:1-120](file://crates/fumox-server/src/ingest.rs#L1-L120)
+- [ingest.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L120)
 
 ### Scheduler Decision Logic
 
@@ -406,8 +406,8 @@ Additionally, a successful admin edit resets backoff eligibility because an upda
 | Source updated since last failed attempt | Clear previous backoff |
 
 **Section sources**
-- [ingest.rs:1-200](file://crates/fumox-server/src/ingest.rs#L1-L200)
-- [scheduler.rs:40-180](file://crates/fumox-server/src/scheduler.rs#L40-L180)
+- [ingest.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L200)
+- [scheduler.rs:40-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L40-L180)
 
 ## Profile Query Lifecycle
 
@@ -438,7 +438,7 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [serve.rs:150-220](file://crates/fumox-server/src/serve.rs#L150-L220)
+- [serve.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L220)
 
 ### Outcome Mapping
 
@@ -453,8 +453,8 @@ The public router maps backend conditions to HTTP behavior:
 | Format-incompatible entries | Output + skipped-count header | Partially cached |
 
 **Section sources**
-- [serve.rs:1-80](file://crates/fumox-server/src/serve.rs#L1-L80)
-- [serve.rs:150-220](file://crates/fumox-server/src/serve.rs#L150-L220)
+- [serve.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L80)
+- [serve.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L220)
 
 ## Concrete Examples
 
@@ -510,15 +510,15 @@ graph LR
 ```
 
 **Diagram sources**
-- [sources_repo.rs:80-160](file://crates/fumox-core/src/repo/sources.rs#L80-L160)
-- [profiles_repo.rs:100-180](file://crates/fumox-core/src/repo/profiles.rs#L100-L180)
-- [ingest.rs:1-120](file://crates/fumox-server/src/ingest.rs#L1-L120)
-- [serve.rs:150-220](file://crates/fumox-server/src/serve.rs#L150-L220)
+- [sources_repo.rs:80-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L80-L160)
+- [profiles_repo.rs:100-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L100-L180)
+- [ingest.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L120)
+- [serve.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L220)
 
 **Section sources**
-- [sources_repo.rs:80-160](file://crates/fumox-core/src/repo/sources.rs#L80-L160)
-- [profiles_repo.rs:100-180](file://crates/fumox-core/src/repo/profiles.rs#L100-L180)
-- [serve.rs:150-220](file://crates/fumox-server/src/serve.rs#L150-L220)
+- [sources_repo.rs:80-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L80-L160)
+- [profiles_repo.rs:100-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L100-L180)
+- [serve.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L150-L220)
 
 ## Performance Considerations
 
@@ -580,9 +580,9 @@ Missing proxies can originate in either stage:
 | Profile output | Output format limitations | Some encoders cannot express all proxy parameters |
 
 **Section sources**
-- [admin_sources_handler.rs:100-250](file://crates/fumox-server/src/admin/handlers/sources.rs#L100-L250)
-- [serve.rs:1-40](file://crates/fumox-server/src/serve.rs#L1-L40)
-- [profiles_repo.rs:60-140](file://crates/fumox-core/src/repo/profiles.rs#L60-L140)
+- [admin_sources_handler.rs:100-250](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L100-L250)
+- [serve.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L40)
+- [profiles_repo.rs:60-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs#L60-L140)
 
 ## Conclusion
 

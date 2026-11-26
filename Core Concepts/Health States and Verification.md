@@ -2,13 +2,13 @@
 
 <cite>
 **Referenced Files in This Document**
-- [crates/fumox-core/src/repo/probe.rs](file://crates/fumox-core/src/repo/probe.rs)
-- [crates/fumox-core/src/models.rs](file://crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [crates/fumox-probe/src/main.rs](file://crates/fumox-probe/src/main.rs)
-- [crates/fumox-probe/src/t1.rs](file://crates/fumox-probe/src/t1.rs)
-- [crates/fumox-probe/src/meow.rs](file://crates/fumox-probe/src/meow.rs)
-- [crates/fumox-probe/src/speed.rs](file://crates/fumox-probe/src/speed.rs)
+- [crates/fumox-core/src/repo/probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs)
+- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [crates/fumox-core/src/repo/proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [crates/fumox-probe/src/t1.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs)
+- [crates/fumox-probe/src/meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
+- [crates/fumox-probe/src/speed.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs)
 </cite>
 
 ## Table of Contents
@@ -58,15 +58,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-core/src/models.rs:80-140](file://crates/fumox-core/src/models.rs#L80-L140)
-- [crates/fumox-probe/src/t1.rs:1-35](file://crates/fumox-probe/src/t1.rs#L1-L35)
-- [crates/fumox-probe/src/meow.rs:1-40](file://crates/fumox-probe/src/meow.rs#L1-L40)
-- [crates/fumox-probe/src/speed.rs:1-25](file://crates/fumox-probe/src/speed.rs#L1-L25)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-core/src/models.rs:80-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L140)
+- [crates/fumox-probe/src/t1.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L1-L35)
+- [crates/fumox-probe/src/meow.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L40)
+- [crates/fumox-probe/src/speed.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L1-L25)
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-core/src/models.rs:80-140](file://crates/fumox-core/src/models.rs#L80-L140)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-core/src/models.rs:80-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L140)
 
 ## Core Components
 | Component | Responsibility |
@@ -79,11 +79,11 @@ graph TB
 | Backlog model | Pure diagnostic model used by the admin interface to estimate drain time and suggest tuning. |
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:80-140](file://crates/fumox-core/src/models.rs#L80-L140)
-- [crates/fumox-core/src/repo/probe.rs:280-320](file://crates/fumox-core/src/repo/probe.rs#L280-L320)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-probe/src/t1.rs:1-35](file://crates/fumox-probe/src/t1.rs#L1-L35)
-- [crates/fumox-probe/src/meow.rs:1-40](file://crates/fumox-probe/src/meow.rs#L1-L40)
+- [crates/fumox-core/src/models.rs:80-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L140)
+- [crates/fumox-core/src/repo/probe.rs:280-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L280-L320)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-probe/src/t1.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L1-L35)
+- [crates/fumox-probe/src/meow.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L40)
 
 ## Architecture Overview
 
@@ -111,14 +111,14 @@ Key rules visible in the code:
 - Terminal removal happens via ladder exhaustion or explicit administrative transitions.
 
 **Diagram sources**
-- [crates/fumox-core/src/models.rs:80-140](file://crates/fumox-core/src/models.rs#L80-L140)
-- [crates/fumox-probe/src/main.rs:1305-1405](file://crates/fumox-probe/src/main.rs#L1305-L1405)
-- [crates/fumox-probe/src/main.rs:3024-3130](file://crates/fumox-probe/src/main.rs#L3024-L3130)
-- [crates/fumox-core/src/repo/proxies.rs:3357-3500](file://crates/fumox-core/src/repo/proxies.rs#L3357-L3500)
+- [crates/fumox-core/src/models.rs:80-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L140)
+- [crates/fumox-probe/src/main.rs:1305-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1305-L1405)
+- [crates/fumox-probe/src/main.rs:3024-3130](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L3024-L3130)
+- [crates/fumox-core/src/repo/proxies.rs:3357-3500](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3357-L3500)
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:80-140](file://crates/fumox-core/src/models.rs#L80-L140)
-- [crates/fumox-probe/src/main.rs:1305-1405](file://crates/fumox-probe/src/main.rs#L1305-L1405)
+- [crates/fumox-core/src/models.rs:80-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L80-L140)
+- [crates/fumox-probe/src/main.rs:1305-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1305-L1405)
 
 ## Detailed Component Analysis
 
@@ -164,14 +164,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/t1.rs:35-100](file://crates/fumox-probe/src/t1.rs#L35-L100)
-- [crates/fumox-probe/src/t1.rs:100-160](file://crates/fumox-probe/src/t1.rs#L100-L160)
-- [crates/fumox-probe/src/t1.rs:160-220](file://crates/fumox-probe/src/t1.rs#L160-L220)
-- [crates/fumox-probe/src/main.rs:1290-1405](file://crates/fumox-probe/src/main.rs#L1290-L1405)
+- [crates/fumox-probe/src/t1.rs:35-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L35-L100)
+- [crates/fumox-probe/src/t1.rs:100-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L100-L160)
+- [crates/fumox-probe/src/t1.rs:160-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L160-L220)
+- [crates/fumox-probe/src/main.rs:1290-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1290-L1405)
 
 **Section sources**
-- [crates/fumox-probe/src/t1.rs:1-220](file://crates/fumox-probe/src/t1.rs#L1-L220)
-- [crates/fumox-probe/src/main.rs:1290-1405](file://crates/fumox-probe/src/main.rs#L1290-L1405)
+- [crates/fumox-probe/src/t1.rs:1-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L1-L220)
+- [crates/fumox-probe/src/main.rs:1290-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1290-L1405)
 
 ### T2 Probing: Tunnel-Level Verification Through Meow-rs
 
@@ -221,14 +221,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:2892-2935](file://crates/fumox-probe/src/main.rs#L2892-L2935)
-- [crates/fumox-probe/src/main.rs:1575-1689](file://crates/fumox-probe/src/main.rs#L1575-L1689)
-- [crates/fumox-probe/src/meow.rs:100-200](file://crates/fumox-probe/src/meow.rs#L100-L200)
+- [crates/fumox-probe/src/main.rs:2892-2935](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2892-L2935)
+- [crates/fumox-probe/src/main.rs:1575-1689](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1575-L1689)
+- [crates/fumox-probe/src/meow.rs:100-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L100-L200)
 
 **Section sources**
-- [crates/fumox-probe/src/meow.rs:1-120](file://crates/fumox-probe/src/meow.rs#L1-L120)
-- [crates/fumox-probe/src/main.rs:1575-1689](file://crates/fumox-probe/src/main.rs#L1575-L1689)
-- [crates/fumox-probe/src/main.rs:2892-2935](file://crates/fumox-probe/src/main.rs#L2892-L2935)
+- [crates/fumox-probe/src/meow.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L120)
+- [crates/fumox-probe/src/main.rs:1575-1689](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1575-L1689)
+- [crates/fumox-probe/src/main.rs:2892-2935](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2892-L2935)
 
 ### Meow Client Safety and Decision Logic
 
@@ -270,16 +270,16 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/meow.rs:80-200](file://crates/fumox-probe/src/meow.rs#L80-L200)
-- [crates/fumox-probe/src/main.rs:38-100](file://crates/fumox-probe/src/main.rs#L38-L100)
-- [crates/fumox-probe/src/main.rs:2084-2113](file://crates/fumox-probe/src/main.rs#L2084-L2113)
-- [crates/fumox-probe/src/main.rs:369-401](file://crates/fumox-probe/src/main.rs#L369-L401)
+- [crates/fumox-probe/src/meow.rs:80-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L80-L200)
+- [crates/fumox-probe/src/main.rs:38-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L38-L100)
+- [crates/fumox-probe/src/main.rs:2084-2113](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2084-L2113)
+- [crates/fumox-probe/src/main.rs:369-401](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L369-L401)
 
 **Section sources**
-- [crates/fumox-probe/src/meow.rs:80-200](file://crates/fumox-probe/src/meow.rs#L80-L200)
-- [crates/fumox-probe/src/main.rs:38-100](file://crates/fumox-probe/src/main.rs#L38-L100)
-- [crates/fumox-probe/src/main.rs:369-401](file://crates/fumox-probe/src/main.rs#L369-L401)
-- [crates/fumox-probe/src/main.rs:2084-2113](file://crates/fumox-probe/src/main.rs#L2084-L2113)
+- [crates/fumox-probe/src/meow.rs:80-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L80-L200)
+- [crates/fumox-probe/src/main.rs:38-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L38-L100)
+- [crates/fumox-probe/src/main.rs:369-401](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L369-L401)
+- [crates/fumox-probe/src/main.rs:2084-2113](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2084-L2113)
 
 ### Probe Sampling Strategies and Workload Distribution
 
@@ -314,16 +314,16 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:578-649](file://crates/fumox-probe/src/main.rs#L578-L649)
-- [crates/fumox-probe/src/main.rs:1231-1305](file://crates/fumox-probe/src/main.rs#L1231-L1305)
-- [crates/fumox-probe/src/main.rs:1430-1464](file://crates/fumox-probe/src/main.rs#L1430-L1464)
-- [crates/fumox-probe/src/main.rs:2824-2892](file://crates/fumox-probe/src/main.rs#L2824-L2892)
+- [crates/fumox-probe/src/main.rs:578-649](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L578-L649)
+- [crates/fumox-probe/src/main.rs:1231-1305](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1231-L1305)
+- [crates/fumox-probe/src/main.rs:1430-1464](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1430-L1464)
+- [crates/fumox-probe/src/main.rs:2824-2892](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2824-L2892)
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:578-649](file://crates/fumox-probe/src/main.rs#L578-L649)
-- [crates/fumox-probe/src/main.rs:1231-1305](file://crates/fumox-probe/src/main.rs#L1231-L1305)
-- [crates/fumox-probe/src/main.rs:1430-1464](file://crates/fumox-probe/src/main.rs#L1430-L1464)
-- [crates/fumox-probe/src/main.rs:2824-2892](file://crates/fumox-probe/src/main.rs#L2824-L2892)
+- [crates/fumox-probe/src/main.rs:578-649](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L578-L649)
+- [crates/fumox-probe/src/main.rs:1231-1305](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1231-L1305)
+- [crates/fumox-probe/src/main.rs:1430-1464](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1430-L1464)
+- [crates/fumox-probe/src/main.rs:2824-2892](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2824-L2892)
 
 ### Exponential Backoff and Recovery Ladders
 
@@ -351,13 +351,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-probe/src/main.rs:369-401](file://crates/fumox-probe/src/main.rs#L369-L401)
-- [crates/fumox-core/src/repo/proxies.rs:3401-3500](file://crates/fumox-core/src/repo/proxies.rs#L3401-L3500)
-- [crates/fumox-core/src/repo/proxies.rs:3566-3646](file://crates/fumox-core/src/repo/proxies.rs#L3566-L3646)
+- [crates/fumox-probe/src/main.rs:369-401](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L369-L401)
+- [crates/fumox-core/src/repo/proxies.rs:3401-3500](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3401-L3500)
+- [crates/fumox-core/src/repo/proxies.rs:3566-3646](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3566-L3646)
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:369-401](file://crates/fumox-probe/src/main.rs#L369-L401)
-- [crates/fumox-core/src/repo/proxies.rs:3401-3646](file://crates/fumox-core/src/repo/proxies.rs#L3401-L3646)
+- [crates/fumox-probe/src/main.rs:369-401](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L369-L401)
+- [crates/fumox-core/src/repo/proxies.rs:3401-3646](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3401-L3646)
 
 ### Speed Trace Measurements
 
@@ -370,9 +370,9 @@ Important properties:
 - Trace answers are filtered to safe fields; malformed IP values are dropped to protect downstream GeoIP backfill.
 
 **Section sources**
-- [crates/fumox-probe/src/speed.rs:1-60](file://crates/fumox-probe/src/speed.rs#L1-L60)
-- [crates/fumox-probe/src/speed.rs:60-150](file://crates/fumox-probe/src/speed.rs#L60-L150)
-- [crates/fumox-probe/src/speed.rs:150-220](file://crates/fumox-probe/src/speed.rs#L150-L220)
+- [crates/fumox-probe/src/speed.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L1-L60)
+- [crates/fumox-probe/src/speed.rs:60-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L60-L150)
+- [crates/fumox-probe/src/speed.rs:150-220](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L150-L220)
 
 ### ProbeResult Records and Persistence
 
@@ -396,10 +396,10 @@ Unverified T2 attempts are specially labeled so consumers can distinguish betwee
 | `probe_kind` | One of `tcp`, `tls`, `t2`, `t2_unverified`, `speed`, or `trace`. |
 
 **Section sources**
-- [crates/fumox-core/src/repo/probe.rs:280-320](file://crates/fumox-core/src/repo/probe.rs#L280-L320)
-- [crates/fumox-core/src/repo/probe.rs:340-456](file://crates/fumox-core/src/repo/probe.rs#L340-L456)
-- [crates/fumox-probe/src/main.rs:1318-1405](file://crates/fumox-probe/src/main.rs#L1318-L1405)
-- [crates/fumox-probe/src/main.rs:3024-3130](file://crates/fumox-probe/src/main.rs#L3024-L3130)
+- [crates/fumox-core/src/repo/probe.rs:280-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L280-L320)
+- [crates/fumox-core/src/repo/probe.rs:340-456](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L340-L456)
+- [crates/fumox-probe/src/main.rs:1318-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1318-L1405)
+- [crates/fumox-probe/src/main.rs:3024-3130](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L3024-L3130)
 
 ## Dependency Analysis
 
@@ -424,13 +424,13 @@ graph LR
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/models.rs:1-80](file://crates/fumox-core/src/models.rs#L1-L80)
-- [crates/fumox-core/src/repo/probe.rs:1-50](file://crates/fumox-core/src/repo/probe.rs#L1-L50)
-- [crates/fumox-core/src/repo/proxies.rs:1-35](file://crates/fumox-core/src/repo/proxies.rs#L1-L35)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
-- [crates/fumox-probe/src/t1.rs:1-35](file://crates/fumox-probe/src/t1.rs#L1-L35)
-- [crates/fumox-probe/src/meow.rs:1-40](file://crates/fumox-probe/src/meow.rs#L1-L40)
-- [crates/fumox-probe/src/speed.rs:1-25](file://crates/fumox-probe/src/speed.rs#L1-L25)
+- [crates/fumox-core/src/models.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L80)
+- [crates/fumox-core/src/repo/probe.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L1-L50)
+- [crates/fumox-core/src/repo/proxies.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L35)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-probe/src/t1.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L1-L35)
+- [crates/fumox-probe/src/meow.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L1-L40)
+- [crates/fumox-probe/src/speed.rs:1-25](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs#L1-L25)
 
 Coupling observations:
 - T1 is tightly coupled to `fumox_core::models::Scheme` for transport selection.
@@ -439,10 +439,10 @@ Coupling observations:
 - State transitions are owned by `proxies.rs`, which keeps the quarantine ladder, fail counters, and lifecycle helpers out of the scheduling loop.
 
 **Section sources**
-- [crates/fumox-core/src/models.rs:1-80](file://crates/fumox-core/src/models.rs#L1-L80)
-- [crates/fumox-core/src/repo/probe.rs:1-50](file://crates/fumox-core/src/repo/probe.rs#L1-L50)
-- [crates/fumox-core/src/repo/proxies.rs:1-35](file://crates/fumox-core/src/repo/proxies.rs#L1-L35)
-- [crates/fumox-probe/src/main.rs:1-60](file://crates/fumox-probe/src/main.rs#L1-L60)
+- [crates/fumox-core/src/models.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L1-L80)
+- [crates/fumox-core/src/repo/probe.rs:1-50](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L1-L50)
+- [crates/fumox-core/src/repo/proxies.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L35)
+- [crates/fumox-probe/src/main.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L60)
 
 ## Performance Considerations
 - Concurrency helps mask network tail latency but increases transient load; use cycle quotas to prevent lanes from competing aggressively.
@@ -473,10 +473,10 @@ Relevant evidence:
 - Backlog heuristic factors such as deep queue, due overflow, stale oldest quarantine, and all idle.
 
 **Section sources**
-- [crates/fumox-core/src/repo/proxies.rs:1879-1903](file://crates/fumox-core/src/repo/proxies.rs#L1879-L1903)
-- [crates/fumox-core/src/repo/proxies.rs:3158-3225](file://crates/fumox-core/src/repo/proxies.rs#L3158-L3225)
-- [crates/fumox-core/src/repo/proxies.rs:3566-3646](file://crates/fumox-core/src/repo/proxies.rs#L3566-L3646)
-- [crates/fumox-probe/src/main.rs:1464-1509](file://crates/fumox-probe/src/main.rs#L1464-L1509)
+- [crates/fumox-core/src/repo/proxies.rs:1879-1903](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1879-L1903)
+- [crates/fumox-core/src/repo/proxies.rs:3158-3225](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3158-L3225)
+- [crates/fumox-core/src/repo/proxies.rs:3566-3646](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L3566-L3646)
+- [crates/fumox-probe/src/main.rs:1464-1509](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1464-L1509)
 
 ### Slow Probes
 Symptoms:
@@ -491,9 +491,9 @@ Diagnostic path:
 - Reduce cycle interval carefully; shorter periods do not help when the lane itself is slower.
 
 **Section sources**
-- [crates/fumox-probe/src/main.rs:120-160](file://crates/fumox-probe/src/main.rs#L120-L160)
-- [crates/fumox-core/src/probe_backlog.rs:200-280](file://crates/fumox-core/src/probe_backlog.rs#L200-L280)
-- [crates/fumox-core/src/probe_backlog.rs:280-420](file://crates/fumox-core/src/probe_backlog.rs#L280-L420)
+- [crates/fumox-probe/src/main.rs:120-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L120-L160)
+- [crates/fumox-core/src/probe_backlog.rs:200-280](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/probe_backlog.rs#L200-L280)
+- [crates/fumox-core/src/probe_backlog.rs:280-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/probe_backlog.rs#L280-L420)
 
 ### TLS Failures
 Symptoms:
@@ -507,9 +507,9 @@ Diagnostic path:
 - Investigate whether the error involves a mismatched SNI, a self-signed certificate, or a wrong destination.
 
 **Section sources**
-- [crates/fumox-probe/src/t1.rs:35-100](file://crates/fumox-probe/src/t1.rs#L35-L100)
-- [crates/fumox-probe/src/t1.rs:100-160](file://crates/fumox-probe/src/t1.rs#L100-L160)
-- [crates/fumox-probe/src/main.rs:1290-1405](file://crates/fumox-probe/src/main.rs#L1290-L1405)
+- [crates/fumox-probe/src/t1.rs:35-100](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L35-L100)
+- [crates/fumox-probe/src/t1.rs:100-160](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs#L100-L160)
+- [crates/fumox-probe/src/main.rs:1290-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1290-L1405)
 
 ### Meow-rs Integration Problems
 Symptoms:
@@ -526,11 +526,11 @@ Diagnostic path:
 6. Clear backoff only after confirming the engine is stable; the probe will otherwise restore it automatically.
 
 **Section sources**
-- [crates/fumox-probe/src/meow.rs:60-120](file://crates/fumox-probe/src/meow.rs#L60-L120)
-- [crates/fumox-probe/src/main.rs:369-401](file://crates/fumox-probe/src/main.rs#L369-L401)
-- [crates/fumox-probe/src/main.rs:1575-1689](file://crates/fumox-probe/src/main.rs#L1575-L1689)
-- [crates/fumox-probe/src/main.rs:1806-1951](file://crates/fumox-probe/src/main.rs#L1806-L1951)
-- [crates/fumox-probe/src/main.rs:2892-3130](file://crates/fumox-probe/src/main.rs#L2892-L3130)
+- [crates/fumox-probe/src/meow.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs#L60-L120)
+- [crates/fumox-probe/src/main.rs:369-401](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L369-L401)
+- [crates/fumox-probe/src/main.rs:1575-1689](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1575-L1689)
+- [crates/fumox-probe/src/main.rs:1806-1951](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1806-L1951)
+- [crates/fumox-probe/src/main.rs:2892-3130](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L2892-L3130)
 
 ### Interpreting ProbeResult Records
 Use `probe_kind` to identify the stage that failed:
@@ -543,9 +543,9 @@ Use `probe_kind` to identify the stage that failed:
 For slow results, compare `checked_at` with the observed event timestamp and inspect `latency_ms`. For network issues, search the `error` column after applying sanitization, focusing on DNS resolution, address vetting, remote ports, and TLS messages.
 
 **Section sources**
-- [crates/fumox-core/src/repo/probe.rs:280-320](file://crates/fumox-core/src/repo/probe.rs#L280-L320)
-- [crates/fumox-probe/src/main.rs:1318-1405](file://crates/fumox-probe/src/main.rs#L1318-L1405)
-- [crates/fumox-probe/src/main.rs:3024-3130](file://crates/fumox-probe/src/main.rs#L3024-L3130)
+- [crates/fumox-core/src/repo/probe.rs:280-320](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs#L280-L320)
+- [crates/fumox-probe/src/main.rs:1318-1405](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1318-L1405)
+- [crates/fumox-probe/src/main.rs:3024-3130](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L3024-L3130)
 
 ## Conclusion
 Fumox’s verification system cleanly separates cheap reachability checks from protocol-level tunnel validation. T1 protects the pool from obviously unreachable nodes; T2 ensures that a working connection can express the intended proxy protocol through meow-rs. State transitions favor conservatism: reaching the backend does not make a proxy `ready` until a tunnel is proven, and tunnel health failures demote verified entries back to `alive`. Failed engines and failed proxies are clearly distinguished, allowing backoff and quarantine mechanisms to stabilize the system without falsely penalizing individual entries. All verification events persist with timestamps, optional durations, and actionable errors, making quarantine loops, slow probes, TLS failures, and integration problems diagnosable through logs and database records.

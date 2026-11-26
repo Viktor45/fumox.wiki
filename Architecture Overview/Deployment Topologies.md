@@ -2,17 +2,17 @@
 
 <cite>
 **Referenced Files in This Document**
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/quadlet/fumox.pod](file://docker/quadlet/fumox.pod)
-- [docker/quadlet/fumox-worker.pod](file://docker/quadlet/fumox-worker.pod)
-- [docker/quadlet/fumox-data.volume](file://docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](file://docker/quadlet/fumox-geo.volume)
-- [docker/quadlet/fumox-meow.volume](file://docker/quadlet/fumox-meow.volume)
-- [docker/kube/fumox-pod.yaml](file://docker/kube/fumox-pod.yaml)
-- [docker/kube/fumox.kube](file://docker/kube/fumox.kube)
-- [docker/nginx/Dockerfile](file://docker/nginx/Dockerfile)
-- [docker/nginx/templates/default.conf.template](file://docker/nginx/templates/default.conf.template)
-- [docker/nginx/resolver-compose.conf](file://docker/nginx/resolver-compose.conf)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
+- [docker/quadlet/fumox-worker.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod)
+- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
+- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
+- [docker/quadlet/fumox-meow.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume)
+- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
+- [docker/kube/fumox.kube](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube)
+- [docker/nginx/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile)
+- [docker/nginx/templates/default.conf.template](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template)
+- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
 </cite>
 
 ## Table of Contents
@@ -62,15 +62,15 @@ graph TB
 ```
 
 **Diagram sources**
-- [docker-compose.yml:15-88](file://docker-compose.yml#L15-L88)
-- [docker/quadlet/fumox.pod:5-26](file://docker/quadlet/fumox.pod#L5-L26)
-- [docker/quadlet/fumox-worker.pod:5-23](file://docker/quadlet/fumox-worker.pod#L5-L23)
-- [docker/kube/fumox-pod.yaml:7-17](file://docker/kube/fumox-pod.yaml#L7-L17)
-- [docker/nginx/Dockerfile:9-27](file://docker/nginx/Dockerfile#L9-L27)
+- [docker-compose.yml:15-88](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L15-L88)
+- [docker/quadlet/fumox.pod:5-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L5-L26)
+- [docker/quadlet/fumox-worker.pod:5-23](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L5-L23)
+- [docker/kube/fumox-pod.yaml:7-17](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L7-L17)
+- [docker/nginx/Dockerfile:9-27](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L9-L27)
 
 **Section sources**
-- [docker-compose.yml:1-30](file://docker-compose.yml#L1-L30)
-- [docker/nginx/Dockerfile:1-27](file://docker/nginx/Dockerfile#L1-L27)
+- [docker-compose.yml:1-30](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L30)
+- [docker/nginx/Dockerfile:1-27](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L1-L27)
 
 ## Core Data Sharing Model
 Fumox does not expose the SQLite database over TCP to consumers. Instead, the components interact with it through their own bindings inside the orchestrator network.
@@ -102,14 +102,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [docker-compose.yml:13-27](file://docker-compose.yml#L13-L27)
-- [docker-compose.yml:109-175](file://docker-compose.yml#L109-L175)
-- [docker/kube/fumox-pod.yaml:128-144](file://docker/kube/fumox-pod.yaml#L128-L144)
+- [docker-compose.yml:13-27](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L13-L27)
+- [docker-compose.yml:109-175](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L109-L175)
+- [docker/kube/fumox-pod.yaml:128-144](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L128-L144)
 
 **Section sources**
-- [docker-compose.yml:13-27](file://docker-compose.yml#L13-L27)
-- [docker-compose.yml:109-175](file://docker-compose.yml#L109-L175)
-- [docker/kube/fumox-pod.yaml:109-144](file://docker/kube/fumox-pod.yaml#L109-L144)
+- [docker-compose.yml:13-27](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L13-L27)
+- [docker-compose.yml:109-175](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L109-L175)
+- [docker/kube/fumox-pod.yaml:109-144](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L109-L144)
 
 ## Supported Deployment Topologies
 
@@ -137,8 +137,8 @@ Persistence paths:
 | `/app/config` | `app.toml` configuration (writable by admin editor unless forced read-only) |
 
 **Section sources**
-- [docker-compose.yml:33-95](file://docker-compose.yml#L33-L95)
-- [docker-compose.yml:27-39](file://docker-compose.yml#L27-L39)
+- [docker-compose.yml:33-95](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L33-L95)
+- [docker-compose.yml:27-39](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L27-L39)
 
 ### 2. Docker Compose Composition
 The default `docker-compose.yml` coordinates:
@@ -169,15 +169,15 @@ Database access rule repeated:
 - The probe never connects to the server’s HTTP API to persist probes; it opens the shared SQLite file.
 
 **Section sources**
-- [docker-compose.yml:1-39](file://docker-compose.yml#L1-L39)
-- [docker-compose.yml:33-95](file://docker-compose.yml#L33-L95)
-- [docker-compose.yml:97-175](file://docker-compose.yml#L97-L175)
-- [docker/nginx/Dockerfile:9-27](file://docker/nginx/Dockerfile#L9-L27)
+- [docker-compose.yml:1-39](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L39)
+- [docker-compose.yml:33-95](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L33-L95)
+- [docker-compose.yml:97-175](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L97-L175)
+- [docker/nginx/Dockerfile:9-27](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L9-L27)
 
 ### 3. Podman Quadlet Pods
 Quadlet separates Fumox into two systemd user units with explicit isolation.
 
-#### `fumox.pod` — Server pod
+#### `fumox.pod`: Server pod
 Published ports:
 | Host binding | Container port | Exposure |
 |---|---:|---|
@@ -188,7 +188,7 @@ Security model:
 - Nothing except the public and loopback admin ports is published.
 - The comment explicitly states that no other networking is needed: server and probe communicate through SQLite, while probe and kernel communicate through the meow exchange volume.
 
-#### `fumox-worker.pod` — Worker pod
+#### `fumox-worker.pod`: Worker pod
 Contains:
 - `fumox-probe`
 - `meow-rs`
@@ -228,18 +228,18 @@ graph LR
 ```
 
 **Diagram sources**
-- [docker/quadlet/fumox.pod:5-26](file://docker/quadlet/fumox.pod#L5-L26)
-- [docker/quadlet/fumox-worker.pod:5-23](file://docker/quadlet/fumox-worker.pod#L5-L23)
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox.pod:5-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L5-L26)
+- [docker/quadlet/fumox-worker.pod:5-23](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L5-L23)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
 
 **Section sources**
-- [docker/quadlet/fumox.pod:1-26](file://docker/quadlet/fumox.pod#L1-L26)
-- [docker/quadlet/fumox-worker.pod:1-23](file://docker/quadlet/fumox-worker.pod#L1-L23)
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox.pod:1-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L1-L26)
+- [docker/quadlet/fumox-worker.pod:1-23](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod#L1-L23)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
 
 ### 4. Kubernetes Pod Manifests
 The `fumox-pod.yaml` manifest follows the same split:
@@ -274,9 +274,9 @@ Quadlet’s `.kube` unit delegates lifecycle to `systemd --user` and mirrors com
 - `KubeDownForce=true` removes created pods on stop, like `docker compose down` followed by `up`.
 
 **Section sources**
-- [docker/kube/fumox-pod.yaml:1-110](file://docker/kube/fumox-pod.yaml#L1-L110)
-- [docker/kube/fumox-pod.yaml:111-200](file://docker/kube/fumox-pod.yaml#L111-L200)
-- [docker/kube/fumox.kube:1-33](file://docker/kube/fumox.kube#L1-L33)
+- [docker/kube/fumox-pod.yaml:1-110](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L110)
+- [docker/kube/fumox-pod.yaml:111-200](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L111-L200)
+- [docker/kube/fumox.kube:1-33](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube#L1-L33)
 
 ## Networking and Port Map
 
@@ -299,10 +299,10 @@ Quadlet’s `.kube` unit delegates lifecycle to `systemd --user` and mirrors com
 | `443` | TLS termination and reverse proxy | Certificate and HSTS management |
 
 **Section sources**
-- [docker-compose.yml:63-93](file://docker-compose.yml#L63-L93)
-- [docker/quadlet/fumox.pod:20-26](file://docker/quadlet/fumox.pod#L20-L26)
-- [docker/kube/fumox-pod.yaml:57-82](file://docker/kube/fumox-pod.yaml#L57-L82)
-- [docker/nginx/Dockerfile:67-74](file://docker/nginx/Dockerfile#L67-L74)
+- [docker-compose.yml:63-93](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L63-L93)
+- [docker/quadlet/fumox.pod:20-26](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L20-L26)
+- [docker/kube/fumox-pod.yaml:57-82](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L57-L82)
+- [docker/nginx/Dockerfile:67-74](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L67-L74)
 
 ## Shared Volumes and Persistence
 
@@ -328,14 +328,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker-compose.yml:20-32](file://docker-compose.yml#L20-L32)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker-compose.yml:20-32](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L20-L32)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
 
 **Section sources**
-- [docker-compose.yml:20-32](file://docker-compose.yml#L20-L32)
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker-compose.yml:20-32](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L20-L32)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
 
 ## Health, Startup Order, and Probe Behavior
 
@@ -362,10 +362,10 @@ The probe:
 It does **not** use the server’s `/admin`, `/sub`, or `/src` endpoints for this loop.
 
 **Section sources**
-- [docker-compose.yml:88-95](file://docker-compose.yml#L88-L95)
-- [docker-compose.yml:109-148](file://docker-compose.yml#L109-L148)
-- [docker/kube/fumox-pod.yaml:70-89](file://docker/kube/fumox-pod.yaml#L70-L89)
-- [docker/kube/fumox-pod.yaml:1-17](file://docker/kube/fumox-pod.yaml#L1-L17)
+- [docker-compose.yml:88-95](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L88-L95)
+- [docker-compose.yml:109-148](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L109-L148)
+- [docker/kube/fumox-pod.yaml:70-89](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L70-L89)
+- [docker/kube/fumox-pod.yaml:1-17](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L17)
 
 ## Scaling Notes
 
@@ -404,9 +404,9 @@ The compose server also pins:
 These limits provide an upper bound for a typical standalone deployment and are mirrored by the Kubernetes server resource requests and limits.
 
 **Section sources**
-- [docker-compose.yml:148-175](file://docker-compose.yml#L148-L175)
-- [docker/kube/fumox-pod.yaml:70-98](file://docker/kube/fumox-pod.yaml#L70-L98)
-- [docker/kube/fumox-pod.yaml:146-179](file://docker/kube/fumox-pod.yaml#L146-L179)
+- [docker-compose.yml:148-175](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L148-L175)
+- [docker/kube/fumox-pod.yaml:70-98](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L70-L98)
+- [docker/kube/fumox-pod.yaml:146-179](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L146-L179)
 
 ## Backup Strategy
 Because mutation occurs through a single WAL-mode SQLite database, backups must capture a consistent snapshot.
@@ -424,9 +424,9 @@ Reference concerns for backup planning:
 - The meow configuration volume is ephemeral and regenerated by the probe.
 
 **Section sources**
-- [docker/quadlet/fumox-data.volume:1-15](file://docker/quadlet/fumox-data.volume#L1-L15)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/quadlet/fumox-meow.volume:1-17](file://docker/quadlet/fumox-meow.volume#L1-L17)
+- [docker/quadlet/fumox-data.volume:1-15](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume#L1-L15)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/quadlet/fumox-meow.volume:1-17](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume#L1-L17)
 
 ## Topology Selection Checklist
 
@@ -489,8 +489,8 @@ When the admin panel is accessed over plain HTTP behind loopback exposure:
 For cluster deployments using the Kubernetes manifest’s loopback admin endpoint, the manifest comments explicitly recommend disabling secure cookies unless TLS terminates in front of the panel.
 
 **Section sources**
-- [docker-compose.yml:50-63](file://docker-compose.yml#L50-L63)
-- [docker/kube/fumox-pod.yaml:15-27](file://docker/kube/fumox-pod.yaml#L15-L27)
+- [docker-compose.yml:50-63](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L50-L63)
+- [docker/kube/fumox-pod.yaml:15-27](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L15-L27)
 
 ### Nginx Cannot Resolve the Upstream
 When Nginx fails to resolve the upstream address:
@@ -501,8 +501,8 @@ When Nginx fails to resolve the upstream address:
 The Nginx Dockerfile selects the resolver file according to `NGINX_FLAVOUR=compose|podman` and replaces `/etc/nginx/resolver.conf` at build time.
 
 **Section sources**
-- [docker/nginx/Dockerfile:41-65](file://docker/nginx/Dockerfile#L41-L65)
-- [docker/nginx/resolver-compose.conf:1-7](file://docker/nginx/resolver-compose.conf#L1-L7)
+- [docker/nginx/Dockerfile:41-65](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile#L41-L65)
+- [docker/nginx/resolver-compose.conf:1-7](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf#L1-L7)
 
 ### Admin Panel Links Point at HTTP Behind a TLS Front
 If links render as HTTP when Nginx terminates HTTPS:
@@ -514,18 +514,18 @@ If links render as HTTP when Nginx terminates HTTPS:
 Without these, rate limiting aggregates across the proxy IP, generated links stay HTTP, and the Host header may not match allowed hosts.
 
 **Section sources**
-- [docker-compose.yml:96-133](file://docker-compose.yml#L96-L133)
-- [docker/nginx/templates/default.conf.template:10-18](file://docker/nginx/templates/default.conf.template#L10-L18)
-- [docker/nginx/templates/default.conf.template:37-49](file://docker/nginx/templates/default.conf.template#L37-L49)
-- [docker/nginx/templates/default.conf.template:59-68](file://docker/nginx/templates/default.conf.template#L59-L68)
+- [docker-compose.yml:96-133](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L96-L133)
+- [docker/nginx/templates/default.conf.template:10-18](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L10-L18)
+- [docker/nginx/templates/default.conf.template:37-49](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L37-L49)
+- [docker/nginx/templates/default.conf.template:59-68](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template#L59-L68)
 
 ### Probe Starts Before Migrations Finish
 In Compose, this is avoided by marking the probe dependency on `service_healthy`, which waits for the server’s health check command. In the pod-based layouts described by the Kubernetes manifest, the intent is that both containers apply schema migrations and let SQLite serialize writes, retrying when locks are held.
 
 **Section sources**
-- [docker-compose.yml:88-95](file://docker-compose.yml#L88-L95)
-- [docker-compose.yml:121-129](file://docker-compose.yml#L121-L129)
-- [docker/kube/fumox-pod.yaml:11-17](file://docker/kube/fumox-pod.yaml#L11-L17)
+- [docker-compose.yml:88-95](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L88-L95)
+- [docker-compose.yml:121-129](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L121-L129)
+- [docker/kube/fumox-pod.yaml:11-17](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L11-L17)
 
 ### GeoLite2 Files Do Not Load
 Common causes:
@@ -536,9 +536,9 @@ Common causes:
 GeoLite2 directories are explicitly outside `./config`, and the environment variable overrides the config-based path.
 
 **Section sources**
-- [docker-compose.yml:27-32](file://docker-compose.yml#L27-L32)
-- [docker/quadlet/fumox-geo.volume:1-14](file://docker/quadlet/fumox-geo.volume#L1-L14)
-- [docker/kube/fumox-pod.yaml:41-47](file://docker/kube/fumox-pod.yaml#L41-L47)
+- [docker-compose.yml:27-32](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L27-L32)
+- [docker/quadlet/fumox-geo.volume:1-14](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume#L1-L14)
+- [docker/kube/fumox-pod.yaml:41-47](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L41-L47)
 
 ## Conclusion
 Fumox’s deployment surface centers around one mutable SQLite database and one generated configuration volume. The server and probe share the database by mounting `/app/data`; the probe communicates with the proxy kernel over `:9090` and never treats the server’s HTTP API as its persistence transport.

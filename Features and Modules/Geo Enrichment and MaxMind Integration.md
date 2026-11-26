@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document**
-- [geo.rs](file://crates/fumox-core/src/geo.rs)
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [proxy repo](file://crates/fumox-core/src/repo/proxies.rs)
-- [geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [geo_backfill.rs](file://crates/fumox-server/src/geo_backfill.rs)
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
+- [geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [proxy repo](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
 </cite>
 
 ## Table of Contents
@@ -45,10 +45,10 @@ The geo feature spans two crates:
 
 | Layer | Responsibility | Primary Files |
 |---|---|---|
-| Core models and resolver | Domain model for geo facts, caching, MaxMind reading, template rendering, DNS integration | [`geo.rs`](file://crates/fumox-core/src/geo.rs), [`models.rs`](file://crates/fumox-core/src/models.rs) |
-| Configuration and persistence schema | Admin-controlled keys, defaults, ranges, migration fields for geo columns | [`config.rs`](file://crates/fumox-core/src/config.rs), [`proxy repo`](file://crates/fumox-core/src/repo/proxies.rs) |
-| Server startup and download | Early background database download and file validation | [`geo_download.rs`](file://crates/fumox-server/src/geo_download.rs), [`main.rs`](file://crates/fumox-server/src/main.rs) |
-| Background backfill | Repeated batch walk of proxies missing geo columns | [`geo_backfill.rs`](file://crates/fumox-server/src/geo_backfill.rs), [`scheduler.rs`](file://crates/fumox-server/src/scheduler.rs) |
+| Core models and resolver | Domain model for geo facts, caching, MaxMind reading, template rendering, DNS integration | [`geo.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs), [`models.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs) |
+| Configuration and persistence schema | Admin-controlled keys, defaults, ranges, migration fields for geo columns | [`config.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs), [`proxy repo`](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs) |
+| Server startup and download | Early background database download and file validation | [`geo_download.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs), [`main.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs) |
+| Background backfill | Repeated batch walk of proxies missing geo columns | [`geo_backfill.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs), [`scheduler.rs`](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs) |
 
 ```mermaid
 graph TB
@@ -88,17 +88,17 @@ graph TB
 ```
 
 **Diagram sources**
-- [main.rs:470-520](file://crates/fumox-server/src/main.rs#L470-L520)
-- [geo_download.rs:100-115](file://crates/fumox-server/src/geo_download.rs#L100-L115)
-- [geo_backfill.rs:33-54](file://crates/fumox-server/src/geo_backfill.rs#L33-L54)
-- [scheduler.rs:584-605](file://crates/fumox-server/src/scheduler.rs#L584-L605)
-- [geo.rs:611-691](file://crates/fumox-core/src/geo.rs#L611-L691)
-- [geo.rs:774-850](file://crates/fumox-core/src/geo.rs#L774-L850)
+- [main.rs:470-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L470-L520)
+- [geo_download.rs:100-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L100-L115)
+- [geo_backfill.rs:33-54](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L33-L54)
+- [scheduler.rs:584-605](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L584-L605)
+- [geo.rs:611-691](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L611-L691)
+- [geo.rs:774-850](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L774-L850)
 
 **Section sources**
-- [geo.rs:1-43](file://crates/fumox-core/src/geo.rs#L1-L43)
-- [geo_download.rs:1-43](file://crates/fumox-server/src/geo_download.rs#L1-L43)
-- [main.rs:470-520](file://crates/fumox-server/src/main.rs#L470-L520)
+- [geo.rs:1-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L43)
+- [geo_download.rs:1-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L43)
+- [main.rs:470-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L470-L520)
 
 ## Core Components
 
@@ -124,9 +124,9 @@ This record is separate from whether the value appears in a display name. Templa
 | ASN organization | ASN | Not directly stored | Available via templates and display resolution |
 
 **Section sources**
-- [geo.rs:28-70](file://crates/fumox-core/src/geo.rs#L28-L70)
-- [geo.rs:201-316](file://crates/fumox-core/src/geo.rs#L201-L316)
-- [models.rs:89-164](file://crates/fumox-core/src/models.rs#L89-L164)
+- [geo.rs:28-70](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L28-L70)
+- [geo.rs:201-316](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L201-L316)
+- [models.rs:89-164](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L89-L164)
 
 ### Resolver and Caching
 
@@ -173,14 +173,14 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [geo.rs:611-691](file://crates/fumox-core/src/geo.rs#L611-L691)
-- [geo.rs:774-900](file://crates/fumox-core/src/geo.rs#L774-L900)
-- [geo.rs:901-1046](file://crates/fumox-core/src/geo.rs#L901-L1046)
+- [geo.rs:611-691](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L611-L691)
+- [geo.rs:774-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L774-L900)
+- [geo.rs:901-1046](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L901-L1046)
 
 **Section sources**
-- [geo.rs:527-610](file://crates/fumox-core/src/geo.rs#L527-L610)
-- [geo.rs:611-691](file://crates/fumox-core/src/geo.rs#L611-L691)
-- [geo.rs:774-900](file://crates/fumox-core/src/geo.rs#L774-L900)
+- [geo.rs:527-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L527-L610)
+- [geo.rs:611-691](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L611-L691)
+- [geo.rs:774-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L774-L900)
 
 ### Backend Registry and File Changes
 
@@ -206,12 +206,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo.rs:418-525](file://crates/fumox-core/src/geo.rs#L418-L525)
-- [geo.rs:691-734](file://crates/fumox-core/src/geo.rs#L691-L734)
+- [geo.rs:418-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L418-L525)
+- [geo.rs:691-734](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L691-L734)
 
 **Section sources**
-- [geo.rs:418-525](file://crates/fumox-core/src/geo.rs#L418-L525)
-- [geo.rs:691-734](file://crates/fumox-core/src/geo.rs#L691-L734)
+- [geo.rs:418-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L418-L525)
+- [geo.rs:691-734](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L691-L734)
 
 ## Architecture Overview
 
@@ -234,14 +234,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [main.rs:470-520](file://crates/fumox-server/src/main.rs#L470-L520)
-- [main.rs:685-694](file://crates/fumox-server/src/main.rs#L685-L694)
-- [scheduler.rs:584-605](file://crates/fumox-server/src/scheduler.rs#L584-L605)
+- [main.rs:470-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L470-L520)
+- [main.rs:685-694](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L685-L694)
+- [scheduler.rs:584-605](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L584-L605)
 
 **Section sources**
-- [main.rs:470-520](file://crates/fumox-server/src/main.rs#L470-L520)
-- [main.rs:685-710](file://crates/fumox-server/src/main.rs#L685-L710)
-- [scheduler.rs:584-605](file://crates/fumox-server/src/scheduler.rs#L584-L605)
+- [main.rs:470-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L470-L520)
+- [main.rs:685-710](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L685-L710)
+- [scheduler.rs:584-605](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L584-L605)
 
 ## Detailed Component Analysis
 
@@ -281,9 +281,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo_download.rs:100-115](file://crates/fumox-server/src/geo_download.rs#L100-L115)
-- [geo_download.rs:258-347](file://crates/fumox-server/src/geo_download.rs#L258-L347)
-- [geo_download.rs:452-650](file://crates/fumox-server/src/geo_download.rs#L452-L650)
+- [geo_download.rs:100-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L100-L115)
+- [geo_download.rs:258-347](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L258-L347)
+- [geo_download.rs:452-650](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L452-L650)
 
 Key constants and protections:
 
@@ -299,10 +299,10 @@ Key constants and protections:
 | Optional `sha256` | Installed only if computed hex matches | Adds provenance beyond the format check |
 
 **Section sources**
-- [geo_download.rs:1-43](file://crates/fumox-server/src/geo_download.rs#L1-L43)
-- [geo_download.rs:100-115](file://crates/fumox-server/src/geo_download.rs#L100-L115)
-- [geo_download.rs:258-347](file://crates/fumox-server/src/geo_download.rs#L258-L347)
-- [geo_download.rs:452-650](file://crates/fumox-server/src/geo_download.rs#L452-L650)
+- [geo_download.rs:1-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L43)
+- [geo_download.rs:100-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L100-L115)
+- [geo_download.rs:258-347](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L258-L347)
+- [geo_download.rs:452-650](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L452-L650)
 
 ### Lookup During Ingestion
 
@@ -339,12 +339,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [geo.rs:824-900](file://crates/fumox-core/src/geo.rs#L824-L900)
-- [proxy repo:475-525](file://crates/fumox-core/src/repo/proxies.rs#L475-L525)
+- [geo.rs:824-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L824-L900)
+- [proxy repo:475-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L475-L525)
 
 **Section sources**
-- [geo.rs:1-43](file://crates/fumox-core/src/geo.rs#L1-L43)
-- [proxy repo:475-525](file://crates/fumox-core/src/repo/proxies.rs#L475-L525)
+- [geo.rs:1-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L43)
+- [proxy repo:475-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L475-L525)
 
 ### Background Geo Backfill
 
@@ -377,14 +377,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo_backfill.rs:33-163](file://crates/fumox-server/src/geo_backfill.rs#L33-L163)
-- [geo_backfill.rs:164-303](file://crates/fumox-server/src/geo_backfill.rs#L164-L303)
+- [geo_backfill.rs:33-163](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L33-L163)
+- [geo_backfill.rs:164-303](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L164-L303)
 
 **Section sources**
-- [geo_backfill.rs:1-163](file://crates/fumox-server/src/geo_backfill.rs#L1-L163)
-- [geo_backfill.rs:164-303](file://crates/fumox-server/src/geo_backfill.rs#L164-L303)
-- [geo.rs:495-525](file://crates/fumox-core/src/geo.rs#L495-L525)
-- [proxy repo:692-727](file://crates/fumox-core/src/repo/proxies.rs#L692-L727)
+- [geo_backfill.rs:1-163](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L1-L163)
+- [geo_backfill.rs:164-303](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L164-L303)
+- [geo.rs:495-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L495-L525)
+- [proxy repo:692-727](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L692-L727)
 
 ### Startup Budgets and Scheduler Timing
 
@@ -399,9 +399,9 @@ There are two distinct budgets and schedules:
 When profiles filter by country but the resolver cannot supply country facts, startup fails loudly rather than returning empty results.
 
 **Section sources**
-- [main.rs:470-520](file://crates/fumox-server/src/main.rs#L470-L520)
-- [main.rs:520-595](file://crates/fumox-server/src/main.rs#L520-L595)
-- [scheduler.rs:584-605](file://crates/fumox-server/src/scheduler.rs#L584-L605)
+- [main.rs:470-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L470-L520)
+- [main.rs:520-595](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L520-L595)
+- [scheduler.rs:584-605](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L584-L605)
 
 ## Dependency Analysis
 
@@ -424,9 +424,9 @@ All geo behavior originates from `[geo]` configuration:
 The resolver also depends on `network.dns_timeout_secs`; when zero, it follows `[geo].dns_timeout_secs`, never falling below one second.
 
 **Section sources**
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [config.rs:1099-1180](file://crates/fumox-core/src/config.rs#L1099-L1180)
-- [config.rs:1205-1249](file://crates/fumox-core/src/config.rs#L1205-L1249)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [config.rs:1099-1180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1099-L1180)
+- [config.rs:1205-1249](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1205-L1249)
 
 ### Resolver, Repository, and Display Name Dependencies
 
@@ -493,14 +493,14 @@ classDiagram
 ```
 
 **Diagram sources**
-- [geo.rs:611-900](file://crates/fumox-core/src/geo.rs#L611-L900)
-- [geo.rs:418-525](file://crates/fumox-core/src/geo.rs#L418-L525)
-- [geo.rs:201-316](file://crates/fumox-core/src/geo.rs#L201-L316)
-- [models.rs:89-164](file://crates/fumox-core/src/models.rs#L89-L164)
+- [geo.rs:611-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L611-L900)
+- [geo.rs:418-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L418-L525)
+- [geo.rs:201-316](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L201-L316)
+- [models.rs:89-164](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L89-L164)
 
 **Section sources**
-- [geo.rs:418-900](file://crates/fumox-core/src/geo.rs#L418-L900)
-- [models.rs:89-164](file://crates/fumox-core/src/models.rs#L89-L164)
+- [geo.rs:418-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L418-L900)
+- [models.rs:89-164](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L89-L164)
 
 ## Performance Considerations
 
@@ -517,11 +517,11 @@ classDiagram
 The cache TTL default aligns with the periodic backfill cadence so that a host becomes eligible for re-resolution after the normal pass. Negative DNS entries deliberately expire sooner because an unreleased hostname may appear later in the same feed.
 
 **Section sources**
-- [geo.rs:20-28](file://crates/fumox-core/src/geo.rs#L20-L28)
-- [geo.rs:563-610](file://crates/fumox-core/src/geo.rs#L563-L610)
-- [geo.rs:774-900](file://crates/fumox-core/src/geo.rs#L774-L900)
-- [geo_backfill.rs:18-60](file://crates/fumox-server/src/geo_backfill.rs#L18-L60)
-- [geo_download.rs:14-38](file://crates/fumox-server/src/geo_download.rs#L14-L38)
+- [geo.rs:20-28](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L20-L28)
+- [geo.rs:563-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L563-L610)
+- [geo.rs:774-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L774-L900)
+- [geo_backfill.rs:18-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L18-L60)
+- [geo_download.rs:14-38](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L14-L38)
 
 ## Administrator Responsibilities
 
@@ -565,9 +565,9 @@ MaxMind distribution terms apply wherever operators obtain GeoLite2 files. Typic
 Environment variables use the `FUMOX_` prefix and double-underscore section separators. Unknown variables abort startup, helping administrators catch typos early.
 
 **Section sources**
-- [config.rs:1017-1098](file://crates/fumox-core/src/config.rs#L1017-L1098)
-- [config.rs:1181-1249](file://crates/fumox-core/src/config.rs#L1181-L1249)
-- [geo_download.rs:1-43](file://crates/fumox-server/src/geo_download.rs#L1-L43)
+- [config.rs:1017-1098](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1098)
+- [config.rs:1181-1249](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1181-L1249)
+- [geo_download.rs:1-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L43)
 
 ### Update Schedule
 
@@ -595,10 +595,10 @@ Administrators should watch for:
 | `profiles filter by country, but no GeoLite2 City database is available` | Profile allows countries but City database is missing | Install City database or remove country filter |
 
 **Section sources**
-- [geo.rs:638-691](file://crates/fumox-core/src/geo.rs#L638-L691)
-- [geo.rs:691-734](file://crates/fumox-core/src/geo.rs#L691-L734)
-- [main.rs:520-595](file://crates/fumox-server/src/main.rs#L520-L595)
-- [geo_download.rs:312-450](file://crates/fumox-server/src/geo_download.rs#L312-L450)
+- [geo.rs:638-691](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L638-L691)
+- [geo.rs:691-734](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L691-L734)
+- [main.rs:520-595](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L520-L595)
+- [geo_download.rs:312-450](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L312-L450)
 
 ## Privacy and Data Handling
 
@@ -625,10 +625,10 @@ The resolver treats DNS failure differently from “no record”:
 - **No record**: The IP resolved successfully but the MMDB had no geo record; this is a factual absence and retained longer in cache than transient DNS failures.
 
 **Section sources**
-- [geo.rs:1-43](file://crates/fumox-core/src/geo.rs#L1-L43)
-- [geo.rs:527-610](file://crates/fumox-core/src/geo.rs#L527-L610)
-- [geo.rs:774-900](file://crates/fumox-core/src/geo.rs#L774-L900)
-- [geo_download.rs:480-520](file://crates/fumox-server/src/geo_download.rs#L480-L520)
+- [geo.rs:1-43](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L43)
+- [geo.rs:527-610](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L527-L610)
+- [geo.rs:774-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L774-L900)
+- [geo_download.rs:480-520](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L480-L520)
 
 ## Troubleshooting Guide
 
@@ -651,8 +651,8 @@ The resolver treats DNS failure differently from “no record”:
 - Restart Fumox so loaders open the new files.
 
 **Section sources**
-- [geo_download.rs:220-347](file://crates/fumox-server/src/geo_download.rs#L220-L347)
-- [geo_download.rs:452-550](file://crates/fumox-server/src/geo_download.rs#L452-L550)
+- [geo_download.rs:220-347](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L220-L347)
+- [geo_download.rs:452-550](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L452-L550)
 
 ### File Permissions
 
@@ -674,8 +674,8 @@ The resolver treats DNS failure differently from “no record”:
 - Clear leftover `.mmdb.*.tmp` files only if you are sure the download is no longer active.
 
 **Section sources**
-- [geo_download.rs:170-218](file://crates/fumox-server/src/geo_download.rs#L170-L218)
-- [geo_download.rs:371-450](file://crates/fumox-server/src/geo_download.rs#L371-L450)
+- [geo_download.rs:170-218](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L170-L218)
+- [geo_download.rs:371-450](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L371-L450)
 
 ### Lookup Latency
 
@@ -698,9 +698,9 @@ The resolver treats DNS failure differently from “no record”:
 - Reduce unnecessary debug logging so latency-sensitive paths are not overwhelmed.
 
 **Section sources**
-- [geo.rs:20-28](file://crates/fumox-core/src/geo.rs#L20-L28)
-- [geo_backfill.rs:14-60](file://crates/fumox-server/src/geo_backfill.rs#L14-L60)
-- [geo_backfill.rs:164-303](file://crates/fumox-server/src/geo_backfill.rs#L164-L303)
+- [geo.rs:20-28](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L20-L28)
+- [geo_backfill.rs:14-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L14-L60)
+- [geo_backfill.rs:164-303](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs#L164-L303)
 
 ### Inconsistent Geolocation Across Regions
 
@@ -721,9 +721,9 @@ Possible causes include:
 - Adjust `cache_ttl_secs` only when operators understand the trade-off between stability and freshness.
 
 **Section sources**
-- [geo.rs:495-525](file://crates/fumox-core/src/geo.rs#L495-L525)
-- [geo.rs:638-691](file://crates/fumox-core/src/geo.rs#L638-L691)
-- [geo.rs:611-691](file://crates/fumox-core/src/geo.rs#L611-L691)
+- [geo.rs:495-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L495-L525)
+- [geo.rs:638-691](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L638-L691)
+- [geo.rs:611-691](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L611-L691)
 
 ### Missing or Invalid Coordinates
 
@@ -739,9 +739,9 @@ The implementation distinguishes several cases:
 | Country is required by a profile | Startup gate refuses service if City database is unavailable |
 
 **Section sources**
-- [geo.rs:824-900](file://crates/fumox-core/src/geo.rs#L824-L900)
-- [main.rs:595-684](file://crates/fumox-server/src/main.rs#L595-L684)
-- [geo.rs:495-525](file://crates/fumox-core/src/geo.rs#L495-L525)
+- [geo.rs:824-900](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L824-L900)
+- [main.rs:595-684](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L595-L684)
+- [geo.rs:495-525](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L495-L525)
 
 ## Conclusion
 

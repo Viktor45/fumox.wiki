@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document **
-- [Cargo.toml](file://Cargo.toml)
-- [README.md](file://README.md)
-- [audit.toml](file://.cargo/audit.toml)
-- [rustfmt.toml](file://rustfmt.toml)
-- [Cargo.lock](file://Cargo.lock)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [audit.toml](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml)
+- [rustfmt.toml](https://github.com/viktor45/fumox/blob/main/rustfmt.toml)
+- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
 </cite>
 
 ## Table of Contents
@@ -26,7 +26,7 @@
 ## Introduction
 Fumox is a Rust-based proxy subscription service that fetches, filters, refines, and serves proxy lists through HTTP endpoints while providing an administrative dashboard. The technology stack is intentionally cohesive: a single-process web server (plus a lightweight probe binary) avoids the friction of multiple compiled languages, an ORM abstraction layer, or separate application servers. Instead, it layers Axum for routing, SQLx for database access, Askama for server-side rendered HTML, and deterministic TLS through rustls and ring. SQLite replaces Postgres for deployment simplicity, and Moka provides fast in-memory caches without another backend.
 
-The workspace shares one language edition, minimum toolchain, dependency versions, and style rules across three crates — `fumox-core` (shared models, parsers, configuration, database access, geo, fingerprinting), `fumox-server` (HTTP server and admin panel), and `fumox-probe` (T1/T2 health checks and quarantine logic).
+The workspace shares one language edition, minimum toolchain, dependency versions, and style rules across three crates: `fumox-core` (shared models, parsers, configuration, database access, geo, fingerprinting), `fumox-server` (HTTP server and admin panel), and `fumox-probe` (T1/T2 health checks and quarantine logic).
 
 ## Project Structure
 At the top level, Fumox uses a Cargo workspace with `resolver = "2"` and pinned `edition = "2024"` plus `rust-version = "1.98"`. All runtime dependencies are declared once under `[workspace.dependencies]` and re-exported by each crate, which keeps feature flags, version pins, and optional-feature comments consistent across the project.
@@ -41,16 +41,16 @@ graph TB
 ```
 
 **Diagram sources**
-- [Cargo.toml:1-10](file://Cargo.toml#L1-L10)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L1-L45)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L1-L57)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L1-L33)
+- [Cargo.toml:1-10](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L10)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
 
 This structure supports the primary design goal: contributors extend existing capability (parsing formats, adding pipeline stages, changing admin pages) rather than integrate disparate frameworks into separate binaries.
 
 **Section sources**
-- [Cargo.toml:1-11](file://Cargo.toml#L1-L11)
-- [README.md:9-28](file://README.md#L9-L28)
+- [Cargo.toml:1-11](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L11)
+- [README.md:9-28](https://github.com/viktor45/fumox/blob/main/README.md#L9-L28)
 
 ## Core Components
 | Area | Choice | Purpose | Key constraint |
@@ -70,12 +70,12 @@ This structure supports the primary design goal: contributors extend existing ca
 These choices are not independent. For example, disabling default features on reqwest removes `h2` and aws-lc-rs unless explicitly enabled, sqlx 0.9 guarantees `sqlx-sqlite` accepts a libsqlite3-sys version that bundles a fixed SQLite, and askama's minimal feature set avoids the TOML-based parser security issue entirely.
 
 **Section sources**
-- [Cargo.toml:12-112](file://Cargo.toml#L12-L112)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L1-L45)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L1-L57)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L1-L33)
-- [README.md:15-28](file://README.md#L15-L28)
-- [README.md:29-60](file://README.md#L29-L60)
+- [Cargo.toml:12-112](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L12-L112)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
+- [README.md:15-28](https://github.com/viktor45/fumox/blob/main/README.md#L15-L28)
+- [README.md:29-60](https://github.com/viktor45/fumox/blob/main/README.md#L29-L60)
 
 ## Architecture Overview
 The runtime consists primarily of two binaries:
@@ -127,10 +127,10 @@ graph TB
 - This raises the contribution floor: building from source requires a toolchain compatible with Rust 2024 and at least rustc 1.98.
 
 **Section sources**
-- [Cargo.toml:6-9](file://Cargo.toml#L6-L9)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L1-L11)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L1-L12)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L1-L10)
+- [Cargo.toml:6-9](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L6-L9)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L11)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L12)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L10)
 
 ### Async Runtime and Web Framework
 Tokio 1 (`features = ["full"]`) powers event loops and blocking offloaders, while Axum 0.8 handles route definitions and integrates with tower middleware such as the utility features required by server tests.
@@ -147,12 +147,12 @@ flowchart TD
 This choice deliberately omits an ORM between handlers and SQLx. Repository functions return domain models instead of abstracted query builders, reducing indirection and making migration-driven changes easier to locate in `fumox-core/migrations`.
 
 **Diagram sources**
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L12-L34)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L35-L57)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L12-L34)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L35-L57)
 
 **Section sources**
-- [Cargo.toml:12-16](file://Cargo.toml#L12-L16)
-- [README.md:20-28](file://README.md#L20-L28)
+- [Cargo.toml:12-16](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L12-L16)
+- [README.md:20-28](https://github.com/viktor45/fumox/blob/main/README.md#L20-L28)
 
 ### TLS Dependencies: reqwest, rustls, and ring
 The stack pins reqwest 0.13 with `default-features = false` and enables only `rustls-no-provider`, `gzip`, `brotli`, `json`, `query`, and `stream`. This makes rustls mandatory but leaves the cryptographic backend uninstalled at compile time. At runtime, `fumox_core::tls::install_crypto_provider` installs ring explicitly. This matters because enabling the generic `rustls` feature would also pull aws-lc-rs, introducing a second competing provider.
@@ -165,9 +165,9 @@ Why this matters:
 - Audit ignores remain empty except for documented historical guidance.
 
 **Section sources**
-- [Cargo.toml:17-48](file://Cargo.toml#L17-L48)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L48-L57)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L17-L23)
+- [Cargo.toml:17-48](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L17-L48)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L48-L57)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L17-L23)
 
 ### Database: SQLx 0.9.1, SQLite, and libsqlite3-sys
 SQLx 0.9.1 is selected specifically for several compatibility reasons stated in its workspace dependency comment:
@@ -191,12 +191,12 @@ flowchart TD
 This is intentionally not a generic SQL driver wrapper. `fumox-core::db` and repository modules are responsible for ensuring schema evolution, prepared queries, and database locking constraints match SQLite semantics.
 
 **Diagram sources**
-- [Cargo.toml:61-89](file://Cargo.toml#L61-L89)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L35-L43)
+- [Cargo.toml:61-89](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L61-L89)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L35-L43)
 
 **Section sources**
-- [Cargo.toml:61-89](file://Cargo.toml#L61-L89)
-- [README.md:29-60](file://README.md#L29-L60)
+- [Cargo.toml:61-89](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L61-L89)
+- [README.md:29-60](https://github.com/viktor45/fumox/blob/main/README.md#L29-L60)
 
 ### Admin Templates: Askama 0.16
 Askama is the rendering engine behind the SSR admin panel referenced in the README quick start. The workspace dependency disables the default `config` feature, which prevents importing the unmaintained `basic-toml` crate and its associated advisory (RUSTSEC-2026-0374). Only `derive`, `std`, and `urlencode` are enabled, so template authors can still use the `|urlencode` filter without increasing audit surface.
@@ -207,9 +207,9 @@ Contributors extending admin panels should:
 - Avoid adding new template-language or TOMAL-dependent extension crates without re-evaluating maintenance status.
 
 **Section sources**
-- [Cargo.toml:100-112](file://Cargo.toml#L100-L112)
-- [README.md:16-22](file://README.md#L16-L22)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L26-L34)
+- [Cargo.toml:100-112](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L100-L112)
+- [README.md:16-22](https://github.com/viktor45/fumox/blob/main/README.md#L16-L22)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L26-L34)
 
 ### Configuration and YAML Handling
 Configuration flows from `config/app.toml` and environment variables using figment, while YAML (notably Clash format) uses `serde_norway`. The workspace comment explains that the original `serde_yaml` crate is deprecated and `serde_yml` is unmaintained; `serde_norway` is the maintained fork recommended by RustSec and remains compatible with the existing serde_yaml 0.9 API.
@@ -234,10 +234,10 @@ sequenceDiagram
 [No sources needed since this diagram shows conceptual workflow, not actual code structure]
 
 **Section sources**
-- [Cargo.toml:50-60](file://Cargo.toml#L50-L60)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L20-L25)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L21-L28)
-- [README.md:24-27](file://README.md#L24-L27)
+- [Cargo.toml:50-60](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L50-L60)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L20-L25)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L21-L28)
+- [README.md:24-27](https://github.com/viktor45/fumox/blob/main/README.md#L24-L27)
 
 ### Caching and Geo Enrichment
 Moka 0.12 with the `future` feature provides concurrent async caches used by the server and core layers. It complements SQLx by reducing repeated lookups for frequently accessed results such as profile metadata or derived aggregations.
@@ -258,22 +258,22 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [Cargo.toml:97-100](file://Cargo.toml#L97-L100)
-- [README.md:29-58](file://README.md#L29-L58)
+- [Cargo.toml:97-100](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L97-L100)
+- [README.md:29-58](https://github.com/viktor45/fumox/blob/main/README.md#L29-L58)
 
 **Section sources**
-- [Cargo.toml:92-100](file://Cargo.toml#L92-L100)
-- [README.md:29-58](file://README.md#L29-L58)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L44-L50)
+- [Cargo.toml:92-100](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L92-L100)
+- [README.md:29-58](https://github.com/viktor45/fumox/blob/main/README.md#L29-L58)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L44-L50)
 
 ### CLI Interface
 Both `fumox-server` and `fumox-probe` use clap 4 with the derive API for flags and positional arguments. Since both binaries depend on `fumox-core`, they share typed configuration and logging setup while remaining independent processes: the server exposes HTTP endpoints and admin UI, while the probe focuses solely on probing health and managing probe lifecycle.
 
 **Section sources**
-- [Cargo.toml:91-91](file://Cargo.toml#L91-L91)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L17-L20)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L14-L19)
-- [README.md:20-28](file://README.md#L20-L28)
+- [Cargo.toml:91-91](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L91-L91)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L17-L20)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L14-L19)
+- [README.md:20-28](https://github.com/viktor45/fumox/blob/main/README.md#L20-L28)
 
 ## Dependency Analysis
 The workspace centralizes every dependency declaration. Each crate depends on a subset:
@@ -284,7 +284,7 @@ The workspace centralizes every dependency declaration. Each crate depends on a 
 | `fumox-server` | Axum, reqwest, askama, moka, tower, http-body-util | Depends on `fumox-core`; exposes HTTP API and admin panel |
 | `fumox-probe` | reqwest, tokio-rustls, SQLx | Depends on `fumox-core`; does not depend on Axum or Askama |
 
-There is no circular dependency among crates: edges flow from binaries into `fumox-core`. External libraries have straightforward vertical relationships — for example, Axum consumes tower middleware, reqwest consumes rustls, and SQLx consumes SQLite.
+There is no circular dependency among crates: edges flow from binaries into `fumox-core`. External libraries have straightforward vertical relationships: for example, Axum consumes tower middleware, reqwest consumes rustls, and SQLx consumes SQLite.
 
 ```mermaid
 graph LR
@@ -300,19 +300,19 @@ graph LR
 ```
 
 **Diagram sources**
-- [Cargo.toml:12-112](file://Cargo.toml#L12-L112)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L12-L45)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L28-L57)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L12-L27)
+- [Cargo.toml:12-112](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L12-L112)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L12-L45)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L28-L57)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L12-L27)
 
 Because `Cargo.lock` is committed, contributor workflows must respect lockfile stability: new dependency upgrades should go through explicit dependency updates, audit scans, and builds rather than ad-hoc modifications.
 
 **Section sources**
-- [Cargo.toml:1-112](file://Cargo.toml#L1-L112)
-- [Crate: fumox-server Cargo.toml](file://crates/fumox-server/Cargo.toml#L1-L45)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L1-L57)
-- [Crate: fumox-probe Cargo.toml](file://crates/fumox-probe/Cargo.toml#L1-L33)
-- [Cargo.lock](file://Cargo.lock)
+- [Cargo.toml:1-112](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L112)
+- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml#L1-L45)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L1-L57)
+- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml#L1-L33)
+- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
 
 ## Performance Considerations
 Two explicit release-profile choices are present in the workspace `Cargo.toml`: LTO is set to `thin` and binaries are stripped in release builds. This targets smaller images and faster cold starts at the cost of longer incremental release builds, which is appropriate for containerized deployments.
@@ -330,9 +330,9 @@ Build and runtime implications:
 - Default `-Os` optimizations are not forced here; contributors should rely on Cargo defaults unless profiling indicates otherwise.
 
 **Section sources**
-- [Cargo.toml:112-141](file://Cargo.toml#L112-L141)
-- [Crate: fumox-core Cargo.toml](file://crates/fumox-core/Cargo.toml#L35-L43)
-- [Cargo.toml:37-48](file://Cargo.toml#L37-L48)
+- [Cargo.toml:112-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L112-L141)
+- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml#L35-L43)
+- [Cargo.toml:37-48](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L37-L48)
 
 ## Troubleshooting Guide
 When extending the stack, common failure points include toolchain mismatches, TLS provider conflicts, unsupported YAML libraries, and locked-down audit policy.
@@ -357,11 +357,11 @@ Formatting rules:
 - `rustfmt.toml` sets `edition = "2024"` and `style_edition = "2024"`, matching the workspace. Formatting consistency therefore depends on the same edition being used locally and in CI.
 
 **Section sources**
-- [Cargo.toml:6-9](file://Cargo.toml#L6-L9)
-- [Cargo.toml:37-48](file://Cargo.toml#L37-L48)
-- [Cargo.toml:100-112](file://Cargo.toml#L100-L112)
-- [.cargo/audit.toml:1-23](file://.cargo/audit.toml#L1-L23)
-- [rustfmt.toml:1-2](file://rustfmt.toml#L1-L2)
+- [Cargo.toml:6-9](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L6-L9)
+- [Cargo.toml:37-48](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L37-L48)
+- [Cargo.toml:100-112](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L100-L112)
+- [.cargo/audit.toml:1-23](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml#L1-L23)
+- [rustfmt.toml:1-2](https://github.com/viktor45/fumox/blob/main/rustfmt.toml#L1-L2)
 
 ## Conclusion
 Fumox's technology stack is a deliberate convergence toward a small, auditable Rust surface area:

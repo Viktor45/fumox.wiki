@@ -2,23 +2,23 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [Cargo.toml](file://Cargo.toml)
-- [cliff.toml](file://cliff.toml)
-- [scripts/make-changelog.py](file://scripts/make-changelog.py)
-- [scripts/release-tags.py](file://scripts/release-tags.py)
-- [scripts/image-release.sh](file://scripts/image-release.sh)
-- [.github/dependabot.yml](file://.github/dependabot.yml)
-- [.github/workflows/ci.yml](file://.github/workflows/ci.yml)
-- [.github/workflows/docker.yml](file://.github/workflows/docker.yml)
-- [.github/pull_request_template.md](file://.github/pull_request_template.md)
-- [crates/fumox-core/migrations/0001_initial.sql](file://crates/fumox-core/migrations/0001_initial.sql)
-- [crates/fumox-core/src/formats/clash.rs](file://crates/fumox-core/src/formats/clash.rs)
-- [crates/fumox-core/src/formats/singbox.rs](file://crates/fumox-core/src/formats/singbox.rs)
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/quadlet/fumox.pod](file://docker/quadlet/fumox.pod)
-- [docker/kube/fumox-pod.yaml](file://docker/kube/fumox-pod.yaml)
-- [locales/en.toml](file://locales/en.toml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
+- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
+- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
+- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
+- [.github/dependabot.yml](https://github.com/viktor45/fumox/blob/main/.github/dependabot.yml)
+- [.github/workflows/ci.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml)
+- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
+- [.github/pull_request_template.md](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md)
+- [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
+- [crates/fumox-core/src/formats/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs)
+- [crates/fumox-core/src/formats/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
+- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
+- [locales/en.toml](https://github.com/viktor45/fumox/blob/main/locales/en.toml)
 </cite>
 
 ## Table of Contents
@@ -47,14 +47,14 @@ Fumox is a Rust workspace that fetches proxy lists, refines them in real time, a
 
 The project ships multi-architecture container images for `fumox`, `nginx`, and `meow`. The preferred development entry points are:
 
-- `cargo test` — run tests across the workspace.
-- `cargo build` — compile all workspace crates.
-- `cargo run -p fumox-server` or `cargo run -p fumox-probe` — start services locally.
-- `docker compose up --build` — build and run the container stack from source.
+- `cargo test`: run tests across the workspace.
+- `cargo build`: compile all workspace crates.
+- `cargo run -p fumox-server` or `cargo run -p fumox-probe`: start services locally.
+- `docker compose up --build`: build and run the container stack from source.
 - Podman-based deployment is supported through quadlet units and Kubernetes manifests under `docker/`.
 
 **Section sources**
-- [README.md:1-25](file://README.md#L1-L25)
+- [README.md:1-25](https://github.com/viktor45/fumox/blob/main/README.md#L1-L25)
 
 ## Project Structure
 
@@ -125,16 +125,16 @@ GitHub automation is organized under `.github/workflows/`:
 | `update-meow.yml` | Scheduled or manual | Propose updates to the meow-rs dependency |
 
 **Diagram sources**
-- [Cargo.toml:1-80](file://Cargo.toml#L1-L80)
-- [cliff.toml:1-62](file://cliff.toml#L1-L62)
-- [scripts/make-changelog.py:1-20](file://scripts/make-changelog.py#L1-L20)
-- [scripts/release-tags.py:1-20](file://scripts/release-tags.py#L1-L20)
-- [scripts/image-release.sh:1-20](file://scripts/image-release.sh#L1-L20)
-- [.github/workflows/ci.yml:1-40](file://.github/workflows/ci.yml#L1-L40)
-- [.github/workflows/docker.yml:1-30](file://.github/workflows/docker.yml#L1-L30)
+- [Cargo.toml:1-80](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L80)
+- [cliff.toml:1-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L1-L62)
+- [scripts/make-changelog.py:1-20](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py#L1-L20)
+- [scripts/release-tags.py:1-20](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py#L1-L20)
+- [scripts/image-release.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh#L1-L20)
+- [.github/workflows/ci.yml:1-40](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml#L1-L40)
+- [.github/workflows/docker.yml:1-30](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml#L1-L30)
 
 **Section sources**
-- [README.md:1-40](file://README.md#L1-L40)
+- [README.md:1-40](https://github.com/viktor45/fumox/blob/main/README.md#L1-L40)
 
 ## Contributing Changes
 
@@ -188,13 +188,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/migrations/0001_initial.sql:1-20](file://crates/fumox-core/migrations/0001_initial.sql#L1-L20)
-- [crates/fumox-core/examples/repair_migration_checksums.rs:1-40](file://crates/fumox-core/examples/repair_migration_checksums.rs#L1-L40)
+- [crates/fumox-core/migrations/0001_initial.sql:1-20](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql#L1-L20)
+- [crates/fumox-core/examples/repair_migration_checksums.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs#L1-L40)
 
 **Section sources**
-- [.github/pull_request_template.md:1-44](file://.github/pull_request_template.md#L1-L44)
-- [cliff.toml:15-62](file://cliff.toml#L15-L62)
-- [scripts/make-changelog.py:1-25](file://scripts/make-changelog.py#L1-L25)
+- [.github/pull_request_template.md:1-44](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md#L1-L44)
+- [cliff.toml:15-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L15-L62)
+- [scripts/make-changelog.py:1-25](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py#L1-L25)
 
 ### Templates, Locales, and UI Changes
 
@@ -210,19 +210,19 @@ Templates live under `crates/fumox-server/templates/`, while localized strings a
 
 Changes affecting deployment should be coordinated with functional changes:
 
-- `docker-compose.yml` — describes the Docker Compose stack used for most local and managed deployments.
-- `docker/quadlet/*` — Podman systemd pod, containers, volumes, and environment configuration.
-- `docker/kube/*.yaml` and `docker/kube/*.kube` — Kubernetes-oriented manifests.
+- `docker-compose.yml`: describes the Docker Compose stack used for most local and managed deployments.
+- `docker/quadlet/*`: Podman systemd pod, containers, volumes, and environment configuration.
+- `docker/kube/*.yaml` and `docker/kube/*.kube`: Kubernetes-oriented manifests.
 - Container images for `fumox`, `nginx`, and `meow` are built by GitHub Actions, not by hand.
 
 Only modify these artifacts when their defaults, ports, environment variables, mounts, or image references intentionally change. Include environment variable and configuration differences in the breaking-change notes.
 
 **Section sources**
-- [crates/fumox-server/templates/base.html:1-40](file://crates/fumox-server/templates/base.html#L1-L40)
-- [locales/en.toml:1-40](file://locales/en.toml#L1-L40)
-- [docker-compose.yml:1-100](file://docker-compose.yml#L1-L100)
-- [docker/quadlet/fumox.pod:1-80](file://docker/quadlet/fumox.pod#L1-L80)
-- [docker/kube/fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
+- [crates/fumox-server/templates/base.html:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/base.html#L1-L40)
+- [locales/en.toml:1-40](https://github.com/viktor45/fumox/blob/main/locales/en.toml#L1-L40)
+- [docker-compose.yml:1-100](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L100)
+- [docker/quadlet/fumox.pod:1-80](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L1-L80)
+- [docker/kube/fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
 
 ## Commit Messages and Changelog Conventions
 
@@ -290,8 +290,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [cliff.toml:1-62](file://cliff.toml#L1-L62)
-- [scripts/make-changelog.py:1-120](file://scripts/make-changelog.py#L1-L120)
+- [cliff.toml:1-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L1-L62)
+- [scripts/make-changelog.py:1-120](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py#L1-L120)
 
 ### Best Practices for Contributors
 
@@ -302,20 +302,20 @@ sequenceDiagram
 - Dependency bumps are expected to appear as internal changes and should not normally drive end-user changelog content.
 
 **Section sources**
-- [cliff.toml:1-62](file://cliff.toml#L1-L62)
-- [scripts/make-changelog.py:1-120](file://scripts/make-changelog.py#L1-L120)
-- [.github/dependabot.yml:1-147](file://.github/dependabot.yml#L1-L147)
+- [cliff.toml:1-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L1-L62)
+- [scripts/make-changelog.py:1-120](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py#L1-L120)
+- [.github/dependabot.yml:1-147](https://github.com/viktor45/fumox/blob/main/.github/dependabot.yml#L1-L147)
 
 ## Pull Request Expectations
 
 The GitHub PR template defines five expectations:
 
-1. **Description of changes** — Explain what changed and why.
-2. **Type of changes** — Select bug fix, new feature, documentation improvement, performance optimization, or another type.
-3. **Performance data** — Required for performance PRs: latency, throughput, RSS numbers, measurement command, and environment.
-4. **Related issues** — Reference related issue numbers when applicable.
-5. **Breaking changes / Migration** — List renamed environment variables, CLI flag renames, or serialization/export format changes. The default value is `None`.
-6. **Checklist** — Local formatting, clippy, locked test execution, documentation updates, automated tests, verified behavior, and security review for secrets, input validation, and SSRV/injection risks.
+1. **Description of changes**: explain what changed and why.
+2. **Type of changes**: select bug fix, new feature, documentation improvement, performance optimization, or another type.
+3. **Performance data**: required for performance PRs (latency, throughput, RSS numbers, measurement command, and environment).
+4. **Related issues**: reference related issue numbers when applicable.
+5. **Breaking changes / Migration**: list renamed environment variables, CLI flag renames, or serialization/export format changes. The default value is `None`.
+6. **Checklist**: local formatting, clippy, locked test execution, documentation updates, automated tests, verified behavior, and security review for secrets, input validation, and SSRV/injection risks.
 
 ```mermaid
 flowchart TD
@@ -330,10 +330,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [.github/pull_request_template.md:1-44](file://.github/pull_request_template.md#L1-L44)
+- [.github/pull_request_template.md:1-44](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md#L1-L44)
 
 **Section sources**
-- [.github/pull_request_template.md:1-44](file://.github/pull_request_template.md#L1-L44)
+- [.github/pull_request_template.md:1-44](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md#L1-L44)
 
 ## CI Pipeline Expectations
 
@@ -391,10 +391,10 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [.github/workflows/ci.yml:1-153](file://.github/workflows/ci.yml#L1-L153)
+- [.github/workflows/ci.yml:1-153](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml#L1-L153)
 
 **Section sources**
-- [.github/workflows/ci.yml:1-153](file://.github/workflows/ci.yml#L1-L153)
+- [.github/workflows/ci.yml:1-153](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml#L1-L153)
 
 ## Dependency Maintenance and Security Auditing
 
@@ -434,11 +434,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [.github/dependabot.yml:1-147](file://.github/dependabot.yml#L1-L147)
-- [cliff.toml:30-62](file://cliff.toml#L30-L62)
+- [.github/dependabot.yml:1-147](https://github.com/viktor45/fumox/blob/main/.github/dependabot.yml#L1-L147)
+- [cliff.toml:30-62](https://github.com/viktor45/fumox/blob/main/cliff.toml#L30-L62)
 
 **Section sources**
-- [.github/dependabot.yml:1-147](file://.github/dependabot.yml#L1-L147)
+- [.github/dependabot.yml:1-147](https://github.com/viktor45/fumox/blob/main/.github/dependabot.yml#L1-L147)
 
 ### Security Auditing and `.cargo/audit.toml`
 
@@ -454,7 +454,7 @@ Security auditing is performed in CI using `cargo-audit`. Findings must be triag
 Because the audit job is mandatory, a failing `cargo audit` blocks the PR or push.
 
 **Section sources**
-- [.github/workflows/ci.yml:76-116](file://.github/workflows/ci.yml#L76-L116)
+- [.github/workflows/ci.yml:76-116](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml#L76-L116)
 
 ## Release Lifecycle
 
@@ -498,8 +498,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [scripts/release-tags.py:1-48](file://scripts/release-tags.py#L1-L48)
-- [.github/workflows/docker.yml:116-180](file://.github/workflows/docker.yml#L116-L180)
+- [scripts/release-tags.py:1-48](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py#L1-L48)
+- [.github/workflows/docker.yml:116-180](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml#L116-L180)
 
 ### Container Image Builds
 
@@ -541,12 +541,12 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [.github/workflows/docker.yml:1-180](file://.github/workflows/docker.yml#L1-L180)
-- [scripts/image-release.sh:1-54](file://scripts/image-release.sh#L1-L54)
+- [.github/workflows/docker.yml:1-180](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml#L1-L180)
+- [scripts/image-release.sh:1-54](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh#L1-L54)
 
 **Section sources**
-- [scripts/release-tags.py:1-48](file://scripts/release-tags.py#L1-L48)
-- [.github/workflows/docker.yml:1-180](file://.github/workflows/docker.yml#L1-L180)
+- [scripts/release-tags.py:1-48](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py#L1-L48)
+- [.github/workflows/docker.yml:1-180](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml#L1-L180)
 
 ### Publishing Candidates, Verification, and Promotion
 
@@ -570,10 +570,10 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [scripts/image-release.sh:1-54](file://scripts/image-release.sh#L1-L54)
+- [scripts/image-release.sh:1-54](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh#L1-L54)
 
 **Section sources**
-- [scripts/image-release.sh:1-54](file://scripts/image-release.sh#L1-L54)
+- [scripts/image-release.sh:1-54](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh#L1-L54)
 
 ## Backward Compatibility Guidelines
 
@@ -615,14 +615,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/formats/clash.rs:1-80](file://crates/fumox-core/src/formats/clash.rs#L1-L80)
-- [crates/fumox-core/src/formats/singbox.rs:1-80](file://crates/fumox-core/src/formats/singbox.rs#L1-L80)
-- [.github/pull_request_template.md:25-35](file://.github/pull_request_template.md#L25-L35)
+- [crates/fumox-core/src/formats/clash.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L1-L80)
+- [crates/fumox-core/src/formats/singbox.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L1-L80)
+- [.github/pull_request_template.md:25-35](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md#L25-L35)
 
 **Section sources**
-- [crates/fumox-core/src/formats/clash.rs:1-80](file://crates/fumox-core/src/formats/clash.rs#L1-L80)
-- [crates/fumox-core/src/formats/singbox.rs:1-80](file://crates/fumox-core/src/formats/singbox.rs#L1-L80)
-- [.github/pull_request_template.md:25-35](file://.github/pull_request_template.md#L25-L35)
+- [crates/fumox-core/src/formats/clash.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs#L1-L80)
+- [crates/fumox-core/src/formats/singbox.rs:1-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs#L1-L80)
+- [.github/pull_request_template.md:25-35](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md#L25-L35)
 
 ### Deprecation Notices
 
@@ -662,16 +662,16 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [docker-compose.yml:1-100](file://docker-compose.yml#L1-L100)
-- [docker/quadlet/fumox.pod:1-80](file://docker/quadlet/fumox.pod#L1-L80)
-- [docker/kube/fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
-- [.github/workflows/docker.yml:98-180](file://.github/workflows/docker.yml#L98-L180)
+- [docker-compose.yml:1-100](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L100)
+- [docker/quadlet/fumox.pod:1-80](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L1-L80)
+- [docker/kube/fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
+- [.github/workflows/docker.yml:98-180](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml#L98-L180)
 
 **Section sources**
-- [docker-compose.yml:1-100](file://docker-compose.yml#L1-L100)
-- [docker/quadlet/fumox.pod:1-80](file://docker/quadlet/fumox.pod#L1-L80)
-- [docker/kube/fumox-pod.yaml:1-40](file://docker/kube/fumox-pod.yaml#L1-L40)
-- [.github/workflows/docker.yml:98-180](file://.github/workflows/docker.yml#L98-L180)
+- [docker-compose.yml:1-100](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L100)
+- [docker/quadlet/fumox.pod:1-80](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod#L1-L80)
+- [docker/kube/fumox-pod.yaml:1-40](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml#L1-L40)
+- [.github/workflows/docker.yml:98-180](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml#L98-L180)
 
 ## Troubleshooting Guide
 
@@ -733,10 +733,10 @@ Dependabot groups ecosystem updates and applies cooldown periods. A previously o
 The meow-rs dependency pin is deliberately excluded from Dependabot. Use `scripts/update-meow-pin.sh`, open the suggested PR, and validate the resulting images.
 
 **Section sources**
-- [.github/workflows/ci.yml:28-153](file://.github/workflows/ci.yml#L28-L153)
-- [scripts/image-release.sh:8-54](file://scripts/image-release.sh#L8-L54)
-- [scripts/make-changelog.py:39-120](file://scripts/make-changelog.py#L39-L120)
-- [.github/dependabot.yml:1-147](file://.github/dependabot.yml#L1-L147)
+- [.github/workflows/ci.yml:28-153](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml#L28-L153)
+- [scripts/image-release.sh:8-54](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh#L8-L54)
+- [scripts/make-changelog.py:39-120](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py#L39-L120)
+- [.github/dependabot.yml:1-147](https://github.com/viktor45/fumox/blob/main/.github/dependabot.yml#L1-L147)
 
 ## Conclusion
 

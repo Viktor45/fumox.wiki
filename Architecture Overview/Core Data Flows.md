@@ -2,20 +2,20 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [Cargo.toml](file://Cargo.toml)
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [scheduler.rs](file://crates/fumox-server/src/scheduler.rs)
-- [fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [ingest_core.rs](file://crates/fumox-core/src/ingest.rs)
-- [serve.rs](file://crates/fumox-server/src/serve.rs)
-- [cache.rs](file://crates/fumox-server/src/cache.rs)
-- [geo_download.rs](file://crates/fumox-server/src/geo_download.rs)
-- [main_probe.rs](file://crates/fumox-probe/src/main.rs)
-- [fetch_log.rs](file://crates/fumox-core/src/repo/fetch_log.rs)
-- [proxies_repo.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [geo_core.rs](file://crates/fumox-core/src/geo.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
+- [fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [ingest_core.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
+- [cache.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs)
+- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
+- [main_probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
+- [fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
+- [proxies_repo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [geo_core.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
 </cite>
 
 ## Table of Contents
@@ -44,8 +44,8 @@ Fumox is a proxy-subscription service built as a Tokio workspace containing thre
 The workspace root binds the three crates and declares common dependencies (Tokio + Axum, Reqwest, Sqlx, MaxMind DB, moka cache, Askama templates, base64, regex, etc.). The README confirms the intended operation: scheduled source refreshes, real-time filtering, and structured subscriptions served over HTTP.
 
 **Section sources**
-- [README.md:1-122](file://README.md#L1-L122)
-- [Cargo.toml:1-141](file://Cargo.toml#L1-L141)
+- [README.md:1-122](https://github.com/viktor45/fumox/blob/main/README.md#L1-L122)
+- [Cargo.toml:1-141](https://github.com/viktor45/fumox/blob/main/Cargo.toml#L1-L141)
 
 ## Project Structure
 
@@ -90,14 +90,14 @@ graph TB
 ```
 
 **Diagram sources**
-- [main.rs:12-53](file://crates/fumox-server/src/main.rs#L12-L53)
-- [scheduler.rs:1-28](file://crates/fumox-server/src/scheduler.rs#L1-L28)
-- [fetcher.rs:1-26](file://crates/fumox-server/src/fetcher.rs#L1-L26)
-- [ingest.rs:1-46](file://crates/fumox-server/src/ingest.rs#L1-L46)
-- [serve.rs:1-49](file://crates/fumox-server/src/serve.rs#L1-L49)
-- [cache.rs:1-29](file://crates/fumox-server/src/cache.rs#L1-L29)
-- [geo_download.rs:1-26](file://crates/fumox-server/src/geo_download.rs#L1-L26)
-- [main_probe.rs:1-36](file://crates/fumox-probe/src/main.rs#L1-L36)
+- [main.rs:12-53](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L12-L53)
+- [scheduler.rs:1-28](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L28)
+- [fetcher.rs:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L26)
+- [ingest.rs:1-46](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L46)
+- [serve.rs:1-49](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L49)
+- [cache.rs:1-29](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L1-L29)
+- [geo_download.rs:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L26)
+- [main_probe.rs:1-36](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L36)
 
 ## Core Components
 This document treats four principal data flows as the core subsystems:
@@ -112,8 +112,8 @@ This document treats four principal data flows as the core subsystems:
 These components are coordinated at process startup: the server bootstrap loads configuration, creates a pooled SQLite connection, applies migrations, initializes geo download, constructs the `Fetcher`, starts the scheduler task, and builds public and admin routers before binding listeners.
 
 **Section sources**
-- [main.rs:56-118](file://crates/fumox-server/src/main.rs#L56-L118)
-- [proxies_repo.rs:1-33](file://crates/fumox-core/src/repo/proxies.rs#L1-L33)
+- [main.rs:56-118](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L56-L118)
+- [proxies_repo.rs:1-33](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L33)
 
 ## Architecture Overview
 
@@ -159,12 +159,12 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [scheduler.rs:1-28](file://crates/fumox-server/src/scheduler.rs#L1-L28)
-- [fetcher.rs:27-125](file://crates/fumox-server/src/fetcher.rs#L27-L125)
-- [ingest.rs:57-127](file://crates/fumox-server/src/ingest.rs#L57-L127)
-- [serve.rs:1-49](file://crates/fumox-server/src/serve.rs#L1-L49)
-- [cache.rs:31-97](file://crates/fumox-server/src/cache.rs#L31-L97)
-- [fetch_log.rs:1-22](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L22)
+- [scheduler.rs:1-28](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L28)
+- [fetcher.rs:27-125](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L27-L125)
+- [ingest.rs:57-127](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L57-L127)
+- [serve.rs:1-49](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L49)
+- [cache.rs:31-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L31-L97)
+- [fetch_log.rs:1-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L22)
 
 The architecture has a clear split between asynchronous background work and synchronous HTTP request handling. Background tasks drive network-heavy ingestion and probing; HTTP handlers primarily assemble queries, transform rows into response formats, and either serve cached responses or trigger an inline render behind a leader wait. The probe is its own process and communicates with the server only indirectly through SQLite and, optionally, meow-rs.
 
@@ -220,10 +220,10 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [scheduler.rs:1-115](file://crates/fumox-server/src/scheduler.rs#L1-L115)
-- [fetcher.rs:1-153](file://crates/fumox-server/src/fetcher.rs#L1-L153)
-- [ingest.rs:57-181](file://crates/fumox-server/src/ingest.rs#L57-L181)
-- [proxies_repo.rs:1-44](file://crates/fumox-core/src/repo/proxies.rs#L1-L44)
+- [scheduler.rs:1-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L1-L115)
+- [fetcher.rs:1-153](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L153)
+- [ingest.rs:57-181](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L57-L181)
+- [proxies_repo.rs:1-44](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L44)
 
 ### Step-by-step trace
 
@@ -265,13 +265,13 @@ sequenceDiagram
 - **Dashboard** surfaces health information derived from the probe lanes described below.
 
 **Section sources**
-- [scheduler.rs:15-115](file://crates/fumox-server/src/scheduler.rs#L15-L115)
-- [scheduler.rs:117-200](file://crates/fumox-server/src/scheduler.rs#L117-L200)
-- [fetcher.rs:1-153](file://crates/fumox-server/src/fetcher.rs#L1-L153)
-- [ingest.rs:57-200](file://crates/fumox-server/src/ingest.rs#L57-L200)
-- [ingest_core.rs:1-71](file://crates/fumox-core/src/ingest.rs#L1-L71)
-- [fetch_log.rs:1-22](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L22)
-- [proxies_repo.rs:1-44](file://crates/fumox-core/src/repo/proxies.rs#L1-L44)
+- [scheduler.rs:15-115](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L115)
+- [scheduler.rs:117-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L117-L200)
+- [fetcher.rs:1-153](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L153)
+- [ingest.rs:57-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L57-L200)
+- [ingest_core.rs:1-71](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs#L1-L71)
+- [fetch_log.rs:1-22](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L22)
+- [proxies_repo.rs:1-44](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L1-L44)
 
 ## Data Flow: Subscription Requests
 
@@ -318,8 +318,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [serve.rs:46-132](file://crates/fumox-server/src/serve.rs#L46-L132)
-- [cache.rs:31-97](file://crates/fumox-server/src/cache.rs#L31-L97)
+- [serve.rs:46-132](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L46-L132)
+- [cache.rs:31-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L31-L97)
 
 ### Response-format decision logic
 
@@ -347,9 +347,9 @@ The handler documentation states that `?format=` is forbidden for subscription e
 Only positive 200 responses enter the processed cache. Negative outcomes for certain error classes (e.g., unrecoverable client errors) bypass caching and surface the upstream status code or appropriate warnings.
 
 **Section sources**
-- [serve.rs:1-49](file://crates/fumox-server/src/serve.rs#L1-L49)
-- [serve.rs:132-190](file://crates/fumox-server/src/serve.rs#L132-L190)
-- [cache.rs:31-122](file://crates/fumox-server/src/cache.rs#L31-L122)
+- [serve.rs:1-49](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L49)
+- [serve.rs:132-190](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L132-L190)
+- [cache.rs:31-122](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L31-L122)
 
 ## Data Flow: Health Checking
 
@@ -371,8 +371,8 @@ stateDiagram-v2
 ```
 
 **Diagram sources**
-- [main_probe.rs:1-36](file://crates/fumox-probe/src/main.rs#L1-L36)
-- [proxies_repo.rs:57-140](file://crates/fumox-core/src/repo/proxies.rs#L57-L140)
+- [main_probe.rs:1-36](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L36)
+- [proxies_repo.rs:57-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L57-L140)
 
 ### Four-pass cycle
 
@@ -425,7 +425,7 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [main_probe.rs:1-145](file://crates/fumox-probe/src/main.rs#L1-L145)
+- [main_probe.rs:1-145](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L145)
 
 ### meow-rs unavailability handling
 
@@ -435,11 +435,11 @@ When T2 is unavailable or the batch is aborted, rows are recorded as unverified 
 
 ### Speed tracing and history
 
-Speed measurement reads the proxy’s response body as a stream and counts bytes chunk-by-chunk without writing the payload to disk. Trace facts — egress IP, Cloudflare colocation, location country, WARP state — are attached to the proxy row. Each attempt is journaled under `probe_requests`, allowing historical inspection of why a proxy entered or left a given state lane.
+Speed measurement reads the proxy’s response body as a stream and counts bytes chunk-by-chunk without writing the payload to disk. Trace facts (egress IP, Cloudflare colocation, location country, WARP state) are attached to the proxy row. Each attempt is journaled under `probe_requests`, allowing historical inspection of why a proxy entered or left a given state lane.
 
 **Section sources**
-- [main_probe.rs:1-145](file://crates/fumox-probe/src/main.rs#L1-L145)
-- [proxies_repo.rs:100-180](file://crates/fumox-core/src/repo/proxies.rs#L100-L180)
+- [main_probe.rs:1-145](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L145)
+- [proxies_repo.rs:100-180](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L100-L180)
 
 ## Data Flow: Geo Enrichment
 
@@ -460,9 +460,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo_download.rs:1-26](file://crates/fumox-server/src/geo_download.rs#L1-L26)
-- [geo_download.rs:68-133](file://crates/fumox-server/src/geo_download.rs#L68-L133)
-- [main.rs:78-86](file://crates/fumox-server/src/main.rs#L78-L86)
+- [geo_download.rs:1-26](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L1-L26)
+- [geo_download.rs:68-133](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L68-L133)
+- [main.rs:78-86](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L78-L86)
 
 ### Per-host lookup
 
@@ -481,8 +481,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [geo_core.rs:1-29](file://crates/fumox-core/src/geo.rs#L1-L29)
-- [geo_core.rs:52-78](file://crates/fumox-core/src/geo.rs#L52-L78)
+- [geo_core.rs:1-29](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L29)
+- [geo_core.rs:52-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L52-L78)
 
 ### Detailed description
 
@@ -506,10 +506,10 @@ Concurrent lookups are bounded by `GEO_LOOKUP_CONCURRENCY = 32` so large feeds c
 | `meta` | Startup/download keys | Indicates whether geo databases were present and how download/backfill progress is tracked. |
 
 **Section sources**
-- [geo_download.rs:68-181](file://crates/fumox-server/src/geo_download.rs#L68-L181)
-- [geo_core.rs:1-78](file://crates/fumox-core/src/geo.rs#L1-L78)
-- [geo_core.rs:88-181](file://crates/fumox-core/src/geo.rs#L88-L181)
-- [proxies_repo.rs:34-78](file://crates/fumox-core/src/repo/proxies.rs#L34-L78)
+- [geo_download.rs:68-181](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L68-L181)
+- [geo_core.rs:1-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L1-L78)
+- [geo_core.rs:88-181](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L88-L181)
+- [proxies_repo.rs:34-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L34-L78)
 
 ## Synchronous vs Asynchronous Boundaries
 
@@ -526,11 +526,11 @@ Concurrent lookups are bounded by `GEO_LOOKUP_CONCURRENCY = 32` so large feeds c
 The scheduler is intentionally isolated from the public listener: a stuck feed or slow upstream cannot starve HTTP serving. Conversely, a blocked probe does not stop the subscription server; only its probe-related status transitions and traces are delayed.
 
 **Section sources**
-- [main.rs:56-118](file://crates/fumox-server/src/main.rs#L56-L118)
-- [scheduler.rs:15-87](file://crates/fumox-server/src/scheduler.rs#L15-L87)
-- [serve.rs:92-132](file://crates/fumox-server/src/serve.rs#L92-L132)
-- [cache.rs:31-97](file://crates/fumox-server/src/cache.rs#L31-L97)
-- [main_probe.rs:1-36](file://crates/fumox-probe/src/main.rs#L1-L36)
+- [main.rs:56-118](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L56-L118)
+- [scheduler.rs:15-87](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L87)
+- [serve.rs:92-132](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L92-L132)
+- [cache.rs:31-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L31-L97)
+- [main_probe.rs:1-36](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L1-L36)
 
 ## Error Handling and Inspection Points
 
@@ -572,11 +572,11 @@ The scheduler is intentionally isolated from the public listener: a stuck feed o
 | Geo name unchanged | Host resolved but not in any `.mmdb`, or resolver degraded | Verify MaxMind license and database validity; monitor resolver logs. |
 
 **Section sources**
-- [fetcher.rs:125-231](file://crates/fumox-server/src/fetcher.rs#L125-L231)
-- [fetch_log.rs:158-200](file://crates/fumox-core/src/repo/fetch_log.rs#L158-L200)
-- [serve.rs:1-49](file://crates/fumox-server/src/serve.rs#L1-L49)
-- [main_probe.rs:82-145](file://crates/fumox-probe/src/main.rs#L82-L145)
-- [geo_download.rs:129-181](file://crates/fumox-server/src/geo_download.rs#L129-L181)
+- [fetcher.rs:125-231](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L125-L231)
+- [fetch_log.rs:158-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L158-L200)
+- [serve.rs:1-49](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs#L1-L49)
+- [main_probe.rs:82-145](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L82-L145)
+- [geo_download.rs:129-181](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L129-L181)
 
 ## Performance Characteristics
 
@@ -596,13 +596,13 @@ The scheduler is intentionally isolated from the public listener: a stuck feed o
 The design favors predictable upper bounds over aggressive performance: scheduler permits, fetch budgets, response caps, concurrency caps, fixed caches, and strict redirect/size validation.
 
 **Section sources**
-- [scheduler.rs:15-87](file://crates/fumox-server/src/scheduler.rs#L15-L87)
-- [fetcher.rs:30-52](file://crates/fumox-server/src/fetcher.rs#L30-L52)
-- [geo_core.rs:68-78](file://crates/fumox-core/src/geo.rs#L68-L78)
-- [geo_download.rs:78-126](file://crates/fumox-server/src/geo_download.rs#L78-L126)
-- [cache.rs:59-97](file://crates/fumox-server/src/cache.rs#L59-L97)
-- [cache.rs:134-176](file://crates/fumox-server/src/cache.rs#L134-L176)
-- [main_probe.rs:126-145](file://crates/fumox-probe/src/main_probe.rs#L126-L145)
+- [scheduler.rs:15-87](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs#L15-L87)
+- [fetcher.rs:30-52](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L30-L52)
+- [geo_core.rs:68-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs#L68-L78)
+- [geo_download.rs:78-126](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs#L78-L126)
+- [cache.rs:59-97](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L59-L97)
+- [cache.rs:134-176](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/cache.rs#L134-L176)
+- [main_probe.rs:126-145](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs#L126-L145)
 
 ## Conclusion
 
@@ -610,7 +610,7 @@ The four principal data flows share a consistent design philosophy:
 
 1. **Source ingestion** is asynchronous, bounded, and fully journaled. It transforms heterogeneous feeds into normalized `ProxyEntry` values, persists them under stable fingerprints, and records both success and failure histories.
 2. **Subscription requests** are synchronous HTTP workflows backed by an in-memory, byte-capped rendered cache with stale-while-revalidate semantics and targeted invalidation keyed by source ownership.
-3. **Health checking** is a separate process with a stateful lifecycle. T1 reachability provides coarse survival information; optional T2 tunneling adds speed, geographic egress context, and richer diagnostics with robust fallback when meow-rs is unavailable.
+3. **Health checking** is a separate process with a stateful lifecycle. T1 reachability provides coarse survival information; optional T2 tunneling adds speed, geographic egress context, and richer diagnostics, with a fallback when meow-rs is unavailable.
 4. **Geo enrichment** is optional and best-effort. Download occurs at startup, with safe streaming, checksums, and atomic installation; runtime lookups are concurrent, address-sensitive, and strongly cached so they do not degrade subscription throughput.
 
 Operators diagnose ingestion and scheduling through the scheduler’s backoff logic and the global/per-source `fetch_log`; diagnostics for subscription quality come from response headers and warnings; health behavior is visible through dashboard statuses and `probe_requests` history; geo problems appear in startup logs and through the absence of `geo_*` fields on proxy rows. Together, these flows make Fumox a layered transformation pipeline: external feeds → normalized proxies → filtered subscriptions → measurable health states → enriched metadata.

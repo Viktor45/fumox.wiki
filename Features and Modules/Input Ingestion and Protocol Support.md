@@ -2,20 +2,20 @@
 
 <cite>
 **Referenced Files in This Document**
-- [ingest.rs](file://crates/fumox-server/src/ingest.rs)
-- [fetcher.rs](file://crates/fumox-server/src/fetcher.rs)
-- [sources.rs](file://crates/fumox-server/src/admin/handlers/sources.rs)
-- [parsers/mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
-- [parsers/uri.rs](file://crates/fumox-core/src/parsers/uri.rs)
-- [parsers/ss.rs](file://crates/fumox-core/src/parsers/ss.rs)
-- [parsers/vmess.rs](file://crates/fumox-core/src/parsers/vmess.rs)
-- [parsers/clash.rs](file://crates/fumox-core/src/parsers/clash.rs)
-- [parsers/singbox.rs](file://crates/fumox-core/src/parsers/singbox.rs)
-- [models.rs](file://crates/fumox-core/src/models.rs)
-- [repo/proxies.rs](file://crates/fumox-core/src/repo/proxies.rs)
-- [repo/sources.rs](file://crates/fumox-core/src/repo/sources.rs)
-- [repo/fetch_log.rs](file://crates/fumox-core/src/repo/fetch_log.rs)
-- [error.rs](file://crates/fumox-core/src/error.rs)
+- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
+- [fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
+- [sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs)
+- [parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [parsers/uri.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs)
+- [parsers/ss.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs)
+- [parsers/vmess.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs)
+- [parsers/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs)
+- [parsers/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs)
+- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
+- [repo/proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
+- [repo/sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
+- [repo/fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
+- [error.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/error.rs)
 </cite>
 
 ## Table of Contents
@@ -66,19 +66,19 @@ flowchart TB
 ```
 
 **Diagram sources**
-- [ingest.rs:77-112](file://crates/fumox-server/src/ingest.rs#L77-L112)
-- [fetcher.rs:316-408](file://crates/fumox-server/src/fetcher.rs#L316-L408)
-- [parsers/mod.rs:121-168](file://crates/fumox-core/src/parsers/mod.rs#L121-L168)
-- [repo/proxies.rs:254-306](file://crates/fumox-core/src/repo/proxies.rs#L254-L306)
-- [repo/fetch_log.rs:25-60](file://crates/fumox-core/src/repo/fetch_log.rs#L25-L60)
+- [ingest.rs:77-112](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L77-L112)
+- [fetcher.rs:316-408](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L316-L408)
+- [parsers/mod.rs:121-168](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L168)
+- [repo/proxies.rs:254-306](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L254-L306)
+- [repo/fetch_log.rs:25-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L25-L60)
 
 **Section sources**
-- [ingest.rs:1-17](file://crates/fumox-server/src/ingest.rs#L1-L17)
-- [fetcher.rs:1-35](file://crates/fumox-server/src/fetcher.rs#L1-L35)
+- [ingest.rs:1-17](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L1-L17)
+- [fetcher.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L35)
 
 ## Core Components
 
-### `ProxyEntry` — Normalized Record Shape
+### `ProxyEntry`: Normalized Record Shape
 
 Every parser, regardless of its source format, must produce a `ProxyEntry`. This is the canonical intermediate representation; neither Clash YAML nor sing-box JSON is persisted directly. Instead, their fields are mapped onto the same vocabulary: scheme, display name, host, port, credential, and a parameter map.
 
@@ -126,8 +126,8 @@ classDiagram
 ```
 
 **Diagram sources**
-- [models.rs:11-77](file://crates/fumox-core/src/models.rs#L11-L77)
-- [parsers/mod.rs:24-55](file://crates/fumox-core/src/parsers/mod.rs#L24-L55)
+- [models.rs:11-77](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L11-L77)
+- [parsers/mod.rs:24-55](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L24-L55)
 
 Key characteristics:
 
@@ -142,15 +142,15 @@ Key characteristics:
 | `raw_line` | Original subscription line used only by URI-format entries | Useful diagnostic data; secret-bearing values are intentionally preserved here |
 
 **Section sources**
-- [models.rs:11-77](file://crates/fumox-core/src/models.rs#L11-L77)
+- [models.rs:11-77](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L11-L77)
 
 ### Ingest Orchestrator
 
 `ingest_source` performs one complete source refresh. It has three main phases:
 
-1. **Freshness check** — If `force` is false and `last_fetched_at` plus `cache_ttl_seconds` is still fresh, the function returns immediately without network work.
-2. **Fetch and journal** — The fetch half tries once (possibly with internal retries). Network failures, server errors, oversized responses, and malformed payloads each become a journal row and a specific `IngestOutcome`.
-3. **Reconcile and journal** — After successful parsing, entries are merged with existing rows, dead links are removed, timestamps are updated, and a successful journal row is written only after reconciliation succeeds.
+1. **Freshness check**: if `force` is false and `last_fetched_at` plus `cache_ttl_seconds` is still fresh, the function returns immediately without network work.
+2. **Fetch and journal**: the fetch half tries once (possibly with internal retries). Network failures, server errors, oversized responses, and malformed payloads each become a journal row and a specific `IngestOutcome`.
+3. **Reconcile and journal**: after successful parsing, entries are merged with existing rows, dead links are removed, timestamps are updated, and a successful journal row is written only after reconciliation succeeds.
 
 There are four outcomes:
 
@@ -162,7 +162,7 @@ There are four outcomes:
 | `StorageFailed` | Parsing succeeded but the repository refused to store the payload | Database constraint or migration mismatch |
 
 **Section sources**
-- [ingest.rs:77-173](file://crates/fumox-server/src/ingest.rs#L77-L173)
+- [ingest.rs:77-173](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L77-L173)
 
 ### Fetcher
 
@@ -187,8 +187,8 @@ There are four outcomes:
 Successful response bodies are streamed and truncated at the configured `max_response_bytes`; this also protects against decompression bombs.
 
 **Section sources**
-- [fetcher.rs:1-35](file://crates/fumox-server/src/fetcher.rs#L1-L35)
-- [fetcher.rs:245-408](file://crates/fumox-server/src/fetcher.rs#L245-L408)
+- [fetcher.rs:1-35](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L1-L35)
+- [fetcher.rs:245-408](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L245-L408)
 
 ## Architecture Overview
 
@@ -230,11 +230,11 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [ingest.rs:77-219](file://crates/fumox-server/src/ingest.rs#L77-L219)
-- [fetcher.rs:316-589](file://crates/fumox-server/src/fetcher.rs#L316-L589)
-- [parsers/mod.rs:121-200](file://crates/fumox-core/src/parsers/mod.rs#L121-L200)
-- [repo/proxies.rs:254-306](file://crates/fumox-core/src/repo/proxies.rs#L254-L306)
-- [repo/fetch_log.rs:25-60](file://crates/fumox-core/src/repo/fetch_log.rs#L25-L60)
+- [ingest.rs:77-219](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs#L77-L219)
+- [fetcher.rs:316-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L316-L589)
+- [parsers/mod.rs:121-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L200)
+- [repo/proxies.rs:254-306](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L254-L306)
+- [repo/fetch_log.rs:25-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L25-L60)
 
 ## Detailed Component Analysis
 
@@ -242,10 +242,10 @@ sequenceDiagram
 
 The parser layer distinguishes three broad categories:
 
-1. **URI-list subscription** — One proxy per line, beginning with a recognized scheme.
-2. **Clash/Mihomo YAML** — Structured document under the top-level `proxies:` key.
-3. **Sing-box / Xray JSON** — Root object or array containing an `outbounds` array.
-4. **Base64-encoded payload** — Any bytes decoded into either Clash YAML or sing-box JSON.
+1. **URI-list subscription**: one proxy per line, beginning with a recognized scheme.
+2. **Clash/Mihomo YAML**: structured document under the top-level `proxies:` key.
+3. **Sing-box / Xray JSON**: root object or array containing an `outbounds` array.
+4. **Base64-encoded payload**: any bytes decoded into either Clash YAML or sing-box JSON.
 
 A base64 blob is detected before generic URI-line parsing: after decoding, the text is attempted as structured JSON first, then as YAML. If either succeeds, the corresponding structured parser handles it; otherwise, it falls back to line-by-line scanning.
 
@@ -268,13 +268,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [parsers/mod.rs:34-66](file://crates/fumox-core/src/parsers/mod.rs#L34-L66)
-- [parsers/mod.rs:121-200](file://crates/fumox-core/src/parsers/mod.rs#L121-L200)
-- [parsers/clash.rs:224-275](file://crates/fumox-core/src/parsers/clash.rs#L224-L275)
-- [parsers/singbox.rs:128-169](file://crates/fumox-core/src/parsers/singbox.rs#L128-L169)
+- [parsers/mod.rs:34-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L34-L66)
+- [parsers/mod.rs:121-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L200)
+- [parsers/clash.rs:224-275](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L224-L275)
+- [parsers/singbox.rs:128-169](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L128-L169)
 
 **Section sources**
-- [parsers/mod.rs:121-200](file://crates/fumox-core/src/parsers/mod.rs#L121-L200)
+- [parsers/mod.rs:121-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L200)
 
 ### Line-Oriented URI Schemes
 
@@ -297,16 +297,16 @@ For line-oriented formats, every non-comment line is scanned for `scheme://`. Su
 Unrecognized schemes and lines without `://` are counted as `Unrecognized`, not fatal. A deliberately excluded `happ://` scheme produces `Discarded`.
 
 **Section sources**
-- [parsers/uri.rs:34-140](file://crates/fumox-core/src/parsers/uri.rs#L34-L140)
-- [parsers/uri.rs:180-251](file://crates/fumox-core/src/parsers/uri.rs#L180-L251)
-- [parsers/mod.rs:121-168](file://crates/fumox-core/src/parsers/mod.rs#L121-L168)
+- [parsers/uri.rs:34-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L34-L140)
+- [parsers/uri.rs:180-251](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L180-L251)
+- [parsers/mod.rs:121-168](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L168)
 
 ### Shadowsocks Parser
 
 Shadowsocks supports two real-world families of lines:
 
-1. **SIP002** — `ss://base64(method:password)@host:port[/path]?query#fragment`
-2. **Legacy** — `ss://base64(method:password@host:port)`
+1. **SIP002**: `ss://base64(method:password)@host:port[/path]?query#fragment`
+2. **Legacy**: `ss://base64(method:password@host:port)`
 
 The SIP002 userinfo can be:
 
@@ -319,8 +319,8 @@ The legacy form encodes the entire `method:password@host:port` tuple.
 Output serialization uses SIP002 standard base64 without padding. Note that this is a **semantic round-trip**, not byte-for-byte: the canonical credential (`cipher:password`) may differ from how the original producer encoded its base64 blob.
 
 **Section sources**
-- [parsers/ss.rs:1-124](file://crates/fumox-core/src/parsers/ss.rs#L1-L124)
-- [parsers/ss.rs:187-259](file://crates/fumox-core/src/parsers/ss.rs#L187-L259)
+- [parsers/ss.rs:1-124](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L1-L124)
+- [parsers/ss.rs:187-259](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L187-L259)
 
 ### vmess Parser
 
@@ -345,8 +345,8 @@ Common invalidations:
 - Parameter values contain newline characters
 
 **Section sources**
-- [parsers/vmess.rs:1-34](file://crates/fumox-core/src/parsers/vmess.rs#L1-L34)
-- [parsers/vmess.rs:56-158](file://crates/fumox-core/src/parsers/vmess.rs#L56-L158)
+- [parsers/vmess.rs:1-34](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L1-L34)
+- [parsers/vmess.rs:56-158](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L56-L158)
 
 ### Clash/Mihomo YAML
 
@@ -370,8 +370,8 @@ Important Clash-specific normalization:
 - Entries have no original subscription line; serialized output falls back to canonical URIs.
 
 **Section sources**
-- [parsers/clash.rs:1-53](file://crates/fumox-core/src/parsers/clash.rs#L1-L53)
-- [parsers/clash.rs:224-335](file://crates/fumox-core/src/parsers/clash.rs#L224-L335)
+- [parsers/clash.rs:1-53](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L1-L53)
+- [parsers/clash.rs:224-335](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L224-L335)
 
 ### Sing-box / Xray JSON
 
@@ -387,8 +387,8 @@ The sing-box parser also accepts a bare array of config objects, matching the v2
 - All output goes through counts and summaries rather than per-element logging of sensitive endpoints.
 
 **Section sources**
-- [parsers/singbox.rs:1-58](file://crates/fumox-core/src/parsers/singbox.rs#L1-L58)
-- [parsers/singbox.rs:104-179](file://crates/fumox-core/src/parsers/singbox.rs#L104-L179)
+- [parsers/singbox.rs:1-58](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L1-L58)
+- [parsers/singbox.rs:104-179](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L104-L179)
 
 ## Supported Formats and Protocols
 
@@ -424,9 +424,9 @@ When a source declares `encoding`, Fumox attempts base64 decoding first. If the 
 The `Scheme` enum and its alias table are the authoritative registry for protocol names used throughout the system, database, and UI.
 
 **Section sources**
-- [models.rs:11-77](file://crates/fumox-core/src/models.rs#L11-L77)
-- [parsers/uri.rs:34-251](file://crates/fumox-core/src/parsers/uri.rs#L34-L251)
-- [parsers/clash.rs:72-176](file://crates/fumox-core/src/parsers/clash.rs#L72-L176)
+- [models.rs:11-77](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L11-L77)
+- [parsers/uri.rs:34-251](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L34-L251)
+- [parsers/clash.rs:72-176](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L72-L176)
 
 ### Concrete Source Format Examples
 
@@ -596,9 +596,9 @@ Key expectations:
 - May advertise UDP capability.
 
 **Section sources**
-- [parsers/uri.rs:34-251](file://crates/fumox-core/src/parsers/uri.rs#L34-L251)
-- [parsers/ss.rs:1-124](file://crates/fumox-core/src/parsers/ss.rs#L1-L124)
-- [parsers/vmess.rs:56-158](file://crates/fumox-core/src/parsers/vmess.rs#L56-L158)
+- [parsers/uri.rs:34-251](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs#L34-L251)
+- [parsers/ss.rs:1-124](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L1-L124)
+- [parsers/vmess.rs:56-158](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L56-L158)
 
 ## Per-Source Headers, Access Tokens, and Security
 
@@ -619,9 +619,9 @@ Headers are only forwarded while the active connection hop belongs to the config
 **Admin panel location:** create or edit a source, then configure per-source request headers in the source form.
 
 **Section sources**
-- [admin handlers/sources.rs:231-249](file://crates/fumox-server/src/admin/handlers/sources.rs#L231-L249)
-- [admin handlers/sources.rs:429-486](file://crates/fumox-server/src/admin/handlers/sources.rs#L429-L486)
-- [fetcher.rs:397-408](file://crates/fumox-server/src/fetcher.rs#L397-L408)
+- [admin handlers/sources.rs:231-249](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L231-L249)
+- [admin handlers/sources.rs:429-486](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L429-L486)
+- [fetcher.rs:397-408](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L397-L408)
 
 ### Source-Level Access Token
 
@@ -638,9 +638,9 @@ This means operator-visible tokens and profile-consumption tokens are distinct: 
 **Admin panel location:** source form access-token field, shown alongside URL and header fields.
 
 **Section sources**
-- [admin handlers/sources.rs:114-126](file://crates/fumox-server/src/admin/handlers/sources.rs#L114-L126)
-- [admin handlers/sources.rs:283-315](file://crates/fumox-server/src/admin/handlers/sources.rs#L283-L315)
-- [repo/sources.rs:134-156](file://crates/fumox-core/src/repo/sources.rs#L134-L156)
+- [admin handlers/sources.rs:114-126](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L114-L126)
+- [admin handlers/sources.rs:283-315](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L283-L315)
+- [repo/sources.rs:134-156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L134-L156)
 
 ### SSRF Protection
 
@@ -669,11 +669,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:470-589](file://crates/fumox-server/src/fetcher.rs#L470-L589)
+- [fetcher.rs:470-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L470-L589)
 
 **Section sources**
-- [fetcher.rs:245-408](file://crates/fumox-server/src/fetcher.rs#L245-L408)
-- [fetcher.rs:470-589](file://crates/fumox-server/src/fetcher.rs#L470-L589)
+- [fetcher.rs:245-408](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L245-L408)
+- [fetcher.rs:470-589](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L470-L589)
 
 ## Retry and Backoff Behavior
 
@@ -701,7 +701,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [fetcher.rs:336-408](file://crates/fumox-server/src/fetcher.rs#L336-L408)
+- [fetcher.rs:336-408](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L336-L408)
 
 ### Important Limits
 
@@ -717,7 +717,7 @@ flowchart TD
 When a retry fails, the log includes a redacted URL, attempt count, calculated backoff in milliseconds, and the failure cause. Successful responses carry the total number of attempts made.
 
 **Section sources**
-- [fetcher.rs:316-408](file://crates/fumox-server/src/fetcher.rs#L316-L408)
+- [fetcher.rs:316-408](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs#L316-L408)
 
 ## Validation and Persistence
 
@@ -740,11 +740,11 @@ The parser layer enforces several safety guarantees before producing a `ProxyEnt
 These checks are soft: malformed lines are logged and skipped. Only truly invalid top-level payloads can make the structured parsers fail their root call.
 
 **Section sources**
-- [parsers/mod.rs:24-66](file://crates/fumox-core/src/parsers/mod.rs#L24-L66)
-- [parsers/mod.rs:121-200](file://crates/fumox-core/src/parsers/mod.rs#L121-L200)
-- [parsers/vmess.rs:126-158](file://crates/fumox-core/src/parsers/vmess.rs#L126-L158)
-- [parsers/clash.rs:224-237](file://crates/fumox-core/src/parsers/clash.rs#L224-L237)
-- [parsers/singbox.rs:82-87](file://crates/fumox-core/src/parsers/singbox.rs#L82-L87)
+- [parsers/mod.rs:24-66](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L24-L66)
+- [parsers/mod.rs:121-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L200)
+- [parsers/vmess.rs:126-158](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L126-L158)
+- [parsers/clash.rs:224-237](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs#L224-L237)
+- [parsers/singbox.rs:82-87](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L82-L87)
 
 ### Reconciliation and Link Lifetime
 
@@ -774,8 +774,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [repo/proxies.rs:254-306](file://crates/fumox-core/src/repo/proxies.rs#L254-L306)
-- [repo/proxies.rs:340-461](file://crates/fumox-core/src/repo/proxies.rs#L340-L461)
+- [repo/proxies.rs:254-306](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L254-L306)
+- [repo/proxies.rs:340-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L340-L461)
 
 ### Foreign-Source Link Ownership
 
@@ -784,8 +784,8 @@ If two sources advertise the same server, Fumox merges them by fingerprint. To a
 This is why duplicate-looking feeds do not constantly erase each other’s metadata.
 
 **Section sources**
-- [repo/proxies.rs:206-247](file://crates/fumox-core/src/repo/proxies.rs#L206-L247)
-- [repo/proxies.rs:340-461](file://crates/fumox-core/src/repo/proxies.rs#L340-L461)
+- [repo/proxies.rs:206-247](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L206-L247)
+- [repo/proxies.rs:340-461](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L340-L461)
 
 ### Persisted Data Model
 
@@ -799,10 +799,10 @@ The persistence schema separates recognized and unknown parameters into two JSON
 | Models | Database-independent enums and domain values read by both server and probe |
 
 **Section sources**
-- [repo/sources.rs:1-156](file://crates/fumox-core/src/repo/sources.rs#L1-L156)
-- [repo/proxies.rs:18-200](file://crates/fumox-core/src/repo/proxies.rs#L18-L200)
-- [repo/fetch_log.rs:1-60](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L60)
-- [models.rs:11-186](file://crates/fumox-core/src/models.rs#L11-L186)
+- [repo/sources.rs:1-156](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs#L1-L156)
+- [repo/proxies.rs:18-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs#L18-L200)
+- [repo/fetch_log.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L60)
+- [models.rs:11-186](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs#L11-L186)
 
 ## Error Diagnosis Guide
 
@@ -838,8 +838,8 @@ The fetch journal stores:
 On the source card, the recent fetch log shows the latest twenty entries. On the global journal screen, rows are ordered newest first and paginated by `fetched_at` and primary-key tiebreakers.
 
 **Section sources**
-- [repo/fetch_log.rs:1-60](file://crates/fumox-core/src/repo/fetch_log.rs#L1-L60)
-- [admin handlers/sources.rs:80-98](file://crates/fumox-server/src/admin/handlers/sources.rs#L80-L98)
+- [repo/fetch_log.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs#L1-L60)
+- [admin handlers/sources.rs:80-98](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L80-L98)
 
 ### Diagnosing Parser Problems
 
@@ -859,11 +859,11 @@ Common parser warning locations:
 - Structured parsers emit per-payload summary warnings listing entries produced versus unsupported/invalid/skipped items.
 
 **Section sources**
-- [parsers/mod.rs:60-120](file://crates/fumox-core/src/parsers/mod.rs#L60-L120)
-- [parsers/mod.rs:121-200](file://crates/fumox-core/src/parsers/mod.rs#L121-L200)
-- [parsers/vmess.rs:56-125](file://crates/fumox-core/src/parsers/vmess.rs#L56-L125)
-- [parsers/ss.rs:78-124](file://crates/fumox-core/src/parsers/ss.rs#L78-L124)
-- [parsers/singbox.rs:128-179](file://crates/fumox-core/src/parsers/singbox.rs#L128-L179)
+- [parsers/mod.rs:60-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L60-L120)
+- [parsers/mod.rs:121-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs#L121-L200)
+- [parsers/vmess.rs:56-125](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs#L56-L125)
+- [parsers/ss.rs:78-124](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs#L78-L124)
+- [parsers/singbox.rs:128-179](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs#L128-L179)
 
 ## Conclusion
 

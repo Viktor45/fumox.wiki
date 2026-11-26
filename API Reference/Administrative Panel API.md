@@ -2,17 +2,17 @@
 
 <cite>
 **Referenced Files in This Document**
-- [main.rs](file://crates/fumox-server/src/main.rs)
-- [mod.rs](file://crates/fumox-server/src/admin/mod.rs)
-- [auth.rs](file://crates/fumox-server/src/admin/auth.rs)
-- [security.rs](file://crates/fumox-server/src/admin/security.rs)
-- [sources.rs](file://crates/fumox-server/src/admin/handlers/sources.rs)
-- [profiles.rs](file://crates/fumox-server/src/admin/handlers/profiles.rs)
-- [settings.rs](file://crates/fumox-server/src/admin/handlers/settings.rs)
-- [pipeline.rs](file://crates/fumox-server/src/admin/handlers/pipeline.rs)
-- [logs.rs](file://crates/fumox-server/src/admin/handlers/logs.rs)
-- [import_export.rs](file://crates/fumox-server/src/admin/handlers/import_export.rs)
-- [README.md](file://README.md)
+- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
+- [auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
+- [security.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs)
+- [sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs)
+- [profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs)
+- [settings.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs)
+- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs)
+- [logs.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs)
+- [import_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
 </cite>
 
 ## Table of Contents
@@ -59,12 +59,12 @@ graph TB
 ```
 
 **Diagram sources**
-- [mod.rs:842-1022](file://crates/fumox-server/src/admin/mod.rs#L842-L1022)
-- [security.rs:18-51](file://crates/fumox-server/src/admin/security.rs#L18-L51)
+- [mod.rs:842-1022](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L842-L1022)
+- [security.rs:18-51](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs#L18-L51)
 
 **Section sources**
-- [main.rs:129-200](file://crates/fumox-server/src/main.rs#L129-L200)
-- [mod.rs:842-1022](file://crates/fumox-server/src/admin/mod.rs#L842-L1022)
+- [main.rs:129-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L129-L200)
+- [mod.rs:842-1022](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L842-L1022)
 
 ## Core Components
 - **Single-user identity**: The admin session derives an HMAC key from the effective `[admin].token`. Rotating the token recalculates the effective session key and bumps a server-side revocation epoch, invalidating all previously issued sessions.
@@ -77,10 +77,10 @@ graph TB
 - **Template renderer**: Askama renders every page; template errors become logged 500 HTML responses, never leaked into fragments.
 
 **Section sources**
-- [auth.rs:1-200](file://crates/fumox-server/src/admin/auth.rs#L1-L200)
-- [mod.rs:587-675](file://crates/fumox-server/src/admin/mod.rs#L587-L675)
-- [mod.rs:1008-1085](file://crates/fumox-server/src/admin/mod.rs#L1008-L1085)
-- [security.rs:18-51](file://crates/fumox-server/src/admin/security.rs#L18-L51)
+- [auth.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L200)
+- [mod.rs:587-675](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L587-L675)
+- [mod.rs:1008-1085](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1008-L1085)
+- [security.rs:18-51](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs#L18-L51)
 
 ## Architecture Overview
 The admin panel is a server-rendered interface backed by SQLite through `fumox-core`. It does not expose a conventional REST JSON-only API; most endpoints render HTML forms, fragments, lists, or templates. Programmatic consumers should therefore treat them as HTML/form endpoints rather than JSON APIs, unless explicitly documented below as returning JSON.
@@ -107,9 +107,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [mod.rs:842-1022](file://crates/fumox-server/src/admin/mod.rs#L842-L1022)
-- [auth.rs:130-200](file://crates/fumox-server/src/admin/auth.rs#L130-L200)
-- [main.rs:129-200](file://crates/fumox-server/src/main.rs#L129-L200)
+- [mod.rs:842-1022](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L842-L1022)
+- [auth.rs:130-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L130-L200)
+- [main.rs:129-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L129-L200)
 
 ## Authentication and Security
 
@@ -155,8 +155,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [mod.rs:887-899](file://crates/fumox-server/src/admin/mod.rs#L887-L899)
-- [auth.rs:160-200](file://crates/fumox-server/src/admin/auth.rs#L160-L200)
+- [mod.rs:887-899](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L887-L899)
+- [auth.rs:160-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L160-L200)
 
 #### `GET /admin/login`
 - **Purpose:** Render login page.
@@ -187,9 +187,9 @@ sequenceDiagram
 - **Common pitfall:** Sending a JSON body instead of `application/x-www-form-urlencoded` causes form parsing to fail.
 
 **Section sources**
-- [mod.rs:887-899](file://crates/fumox-server/src/admin/mod.rs#L887-L899)
-- [auth.rs:160-200](file://crates/fumox-server/src/auth.rs#L160-L200)
-- [README.md:85-109](file://README.md#L85-L109)
+- [mod.rs:887-899](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L887-L899)
+- [auth.rs:160-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L160-L200)
+- [README.md:85-109](https://github.com/viktor45/fumox/blob/main/README.md#L85-L109)
 
 ### Logout
 #### `POST /admin/logout`
@@ -204,8 +204,8 @@ sequenceDiagram
 - **Stateful note:** Even if epoch persistence fails, the response clears the local cookie, breaking the calling tab.
 
 **Section sources**
-- [auth.rs:1-200](file://crates/fumox-server/src/admin/auth.rs#L1-L200)
-- [mod.rs:920-951](file://crates/fumox-server/src/admin/mod.rs#L920-L951)
+- [auth.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L200)
+- [mod.rs:920-951](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L920-L951)
 
 ### Flash messages
 #### `GET /admin/flash`
@@ -217,7 +217,7 @@ sequenceDiagram
 - **Use case:** Plain-browser redirects cannot attach arbitrary session text securely; this endpoint lets the refreshed page display one toast from a previous action.
 
 **Section sources**
-- [mod.rs:502-587](file://crates/fumox-server/src/admin/mod.rs#L502-L587)
+- [mod.rs:502-587](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L502-L587)
 
 ## Administrative Routes
 
@@ -241,7 +241,7 @@ sequenceDiagram
 All routes except `/admin/login` and static asset GETs reside under the authentication+CSRF stack.
 
 **Section sources**
-- [mod.rs:587-951](file://crates/fumox-server/src/admin/mod.rs#L587-L951)
+- [mod.rs:587-951](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L587-L951)
 
 ## Detailed Endpoint Reference
 
@@ -271,7 +271,7 @@ Sets the dashboard top-N count cookie. Requires authentication and CSRF.
 These preference setters are intentionally listed alongside session-management concerns because they mutate cookies used across the panel but do not create persistent backend records.
 
 **Section sources**
-- [mod.rs:920-951](file://crates/fumox-server/src/admin/mod.rs#L920-L951)
+- [mod.rs:920-951](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L920-L951)
 
 ### Sources
 
@@ -350,9 +350,9 @@ Execute the fetch pipeline without storing results, sharing the process’s fetc
 - **Failure behavior:** Errors appear as a rendered region rather than raw stack traces; malformed internal previews are handled gracefully.
 
 **Section sources**
-- [mod.rs:587-631](file://crates/fumox-server/src/admin/mod.rs#L587-L631)
-- [sources.rs:1-200](file://crates/fumox-server/src/admin/handlers/sources.rs#L1-L200)
-- [sources.rs:200-600](file://crates/fumox-server/src/admin/handlers/sources.rs#L200-L600)
+- [mod.rs:587-631](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L587-L631)
+- [sources.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L1-L200)
+- [sources.rs:200-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs#L200-L600)
 
 ### Profiles
 
@@ -398,9 +398,9 @@ Toggle profile enablement.
 Delete profile.
 
 **Section sources**
-- [mod.rs:587-631](file://crates/fumox-server/src/admin/mod.rs#L587-L631)
-- [profiles.rs:1-200](file://crates/fumox-server/src/admin/handlers/profiles.rs#L1-L200)
-- [profiles.rs:200-600](file://crates/fumox-server/src/admin/handlers/profiles.rs#L200-L600)
+- [mod.rs:587-631](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L587-L631)
+- [profiles.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L1-L200)
+- [profiles.rs:200-600](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs#L200-L600)
 
 ### Settings editor
 
@@ -434,9 +434,9 @@ Atomic write of the edited TOML and reload the in-memory configuration.
 - **Idempotency:** Writing the same valid TOML twice is idempotent. Stale fingerprints are rejected to avoid overwriting another editor’s changes.
 
 **Section sources**
-- [mod.rs:232-355](file://crates/fumox-server/src/admin/mod.rs#L232-L355)
-- [settings.rs:1-200](file://crates/fumox-server/src/admin/handlers/settings.rs#L1-L200)
-- [settings.rs:200-400](file://crates/fumox-server/src/admin/handlers/settings.rs#L200-L400)
+- [mod.rs:232-355](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L232-L355)
+- [settings.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L1-L200)
+- [settings.rs:200-400](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L200-L400)
 
 ### Pipeline editor actions
 
@@ -453,8 +453,8 @@ These endpoints drive the inline builder widget and do not directly persist sour
 - **Status codes:** Always `200 OK` with `text/html`; rendering errors go through the same `render_html` 500 path rather than a custom error protocol.
 
 **Section sources**
-- [mod.rs:657-671](file://crates/fumox-server/src/admin/mod.rs#L657-L671)
-- [pipeline.rs:1-248](file://crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L248)
+- [mod.rs:657-671](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L657-L671)
+- [pipeline.rs:1-248](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs#L1-L248)
 
 ### Log viewing
 
@@ -478,8 +478,8 @@ Global fetch journal screen.
 Also accessed from source detail logs via the shared helper, which uses the same cursor encoding and paging helpers.
 
 **Section sources**
-- [mod.rs:652-656](file://crates/fumox-server/src/admin/mod.rs#L652-L656)
-- [logs.rs:1-200](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L200)
+- [mod.rs:652-656](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L652-L656)
+- [logs.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L200)
 
 ### Import and export
 
@@ -516,8 +516,8 @@ Import configuration from uploaded JSON.
 Get/post confirmation page to rotate the capability token used by public alive-ready export links. Rotation invalidates previously published links.
 
 **Section sources**
-- [mod.rs:657-671](file://crates/fumox-server/src/admin/mod.rs#L657-L671)
-- [import_export.rs:1-200](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L200)
+- [mod.rs:657-671](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L657-L671)
+- [import_export.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L200)
 
 ### Dashboard top-N queries
 Dashboard aggregation endpoints are wired through the admin router and the `dash_top_n` module. Their presentation lives in the admin UI; the exact JSON payloads are generated for dashboard cards.
@@ -525,8 +525,8 @@ Dashboard aggregation endpoints are wired through the admin router and the `dash
 Because these routes are grouped under protected administration, they share the session and CSRF middleware boundary, but their concrete response contracts are tied to the dashboard view layer.
 
 **Section sources**
-- [mod.rs:1-150](file://crates/fumox-server/src/admin/mod.rs#L1-L150)
-- [mod.rs:920-951](file://crates/fumox-server/src/admin/mod.rs#L920-L951)
+- [mod.rs:1-150](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1-L150)
+- [mod.rs:920-951](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L920-L951)
 
 ### Event-stream subscription (SSE)
 
@@ -545,8 +545,8 @@ Subscribe to a Server-Sent Events stream delivering scheduler and fetch lifecycl
 - **Shutdown:** Long-running streams contribute to process drain behavior; a drain deadline prevents the process from waiting forever.
 
 **Section sources**
-- [mod.rs:868-881](file://crates/fumox-server/src/admin/mod.rs#L868-L881)
-- [main.rs:44-83](file://crates/fumox-server/src/main.rs#L44-L83)
+- [mod.rs:868-881](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L868-L881)
+- [main.rs:44-83](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L44-L83)
 
 ### Static assets
 | URL | Method | Content-Type | Caching |
@@ -558,14 +558,14 @@ Subscribe to a Server-Sent Events stream delivering scheduler and fetch lifecycl
 Dynamic responses receive `no-store` unless the handler overrides `Cache-Control`.
 
 **Section sources**
-- [mod.rs:1023-1085](file://crates/fumox-server/src/admin/mod.rs#L1023-L1085)
-- [security.rs:18-51](file://crates/fumox-server/src/admin/security.rs#L18-L51)
+- [mod.rs:1023-1085](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L1023-L1085)
+- [security.rs:18-51](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs#L18-L51)
 
 ### Templates and additional rendered screens
 Several template-backed pages exist:
-- `/admin` — dashboard.
-- `/admin/proxies`, `/admin/proxies/{id}` — proxy inventory and detail.
-- `/admin/probe` — probe overview.
+- `/admin`: dashboard.
+- `/admin/proxies`, `/admin/proxies/{id}`: proxy inventory and detail.
+- `/admin/probe`: probe overview.
 - `/admin/profiles/*` and `/admin/sources/*` forms and details.
 - `/admin/settings*`, `/admin/import*`.
 - `/admin/logs/fetch`.
@@ -573,7 +573,7 @@ Several template-backed pages exist:
 These are primarily HTML templates; automation code should not rely on their DOM structure unless integrating specifically through the admin panel as a real browser.
 
 **Section sources**
-- [mod.rs:587-671](file://crates/fumox-server/src/admin/mod.rs#L587-L671)
+- [mod.rs:587-671](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L587-L671)
 
 ## Error Formats and Common Pitfalls
 
@@ -606,9 +606,9 @@ Typical outcomes:
 - Hard validation errors abort the entire transaction; partial success is not committed.
 
 **Section sources**
-- [mod.rs:842-1022](file://crates/fumox-server/src/admin/mod.rs#L842-L1022)
-- [auth.rs:1-200](file://crates/fumox-server/src/admin/auth.rs#L1-L200)
-- [import_export.rs:1-120](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L120)
+- [mod.rs:842-1022](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs#L842-L1022)
+- [auth.rs:1-200](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs#L1-L200)
+- [import_export.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L120)
 
 ## Client Automation Guidance
 
@@ -622,7 +622,7 @@ Treat the panel as a stateful multi-step workflow:
 6. Handle HTML error pages rather than JSON error structures.
 7. Retry only on retriable conditions: timeouts, rate-limited responses, and recoverable network failures.
 
-### Creating a source — sample automation scenario
+### Creating a source: sample automation scenario
 ```http
 GET /admin/sources/new HTTP/1.1
 Host: admin.example.com
@@ -641,7 +641,7 @@ name=Test%20feed&slug=test-feed&url=https://example.com/list.json&encoding=auto&
 ```
 Expected result: a redirect to `/admin/sources/{id}`; follow the final location to confirm creation.
 
-### Editing settings — sample automation scenario
+### Editing settings: sample automation scenario
 ```http
 GET /admin/settings/edit HTTP/1.1
 Host: admin.example.com
@@ -658,7 +658,7 @@ server.bind=0.0.0.0:8081&server.rate_limit.limit=100&server.rate_limit.unit=min&
 ```
 Validate the presence of the saved configuration in subsequent GET requests. If the fingerprint changed externally, reject the save and ask the operator to reload the form.
 
-### Running a pipeline dry run — sample automation scenario
+### Running a pipeline dry run: sample automation scenario
 ```http
 POST /admin/sources/<source-id>/dry-run HTTP/1.1
 Host: admin.example.com
@@ -695,7 +695,7 @@ Process event frames sequentially. On TCP or HTTP-level disconnect, reconnect wi
 [No sources needed since this section provides general guidance]
 
 ## Conclusion
-The administrative panel is deliberately simple and powerful: one token, one operator, and direct control over sources, profiles, pipelines, settings, logs, imports, exports, and live scheduling events. Its security model relies on an HMAC-signed, epoch-backed session cookie and a CSRF token derived from that session.
+The administrative panel is deliberately simple: one token, one operator, and direct control over sources, profiles, pipelines, settings, logs, imports, exports, and live scheduling events. Its security model relies on an HMAC-signed, epoch-backed session cookie and a CSRF token derived from that session.
 
 Automated consumers should prioritize correctness and resilience over mimicking the human browser exactly: authenticate once, preserve cookies, submit form-encoded data, respect CSRF for HTML flows, handle HTML errors and redirects, protect export artifacts, and plan for epoch bumps, cookie expirations, and reverse-proxy forwarding requirements.
 

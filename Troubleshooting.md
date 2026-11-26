@@ -2,19 +2,19 @@
 
 <cite>
 **Referenced Files in This Document**
-- [README.md](file://README.md)
-- [USERGUIDE.md](file://USERGUIDE.md)
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker/README.md](file://docker/README.md)
-- [scripts/container-smoke.sh](file://scripts/container-smoke.sh)
-- [scripts/smoke-up.sh](file://scripts/smoke-up.sh)
-- [scripts/repair-geo-stamps.sh](file://scripts/repair-geo-stamps.sh)
-- [scripts/revive-xhttp-proxies.sh](file://scripts/revive-xhttp-proxies.sh)
-- [crates/fumox-core/src/ingest.rs](file://crates/fumox-core/src/ingest.rs)
-- [crates/fumox-core/src/parsers/mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
-- [crates/fumox-core/src/repo/probes.rs](file://crates/fumox-core/src/repo/probes.rs)
-- [crates/fumox-server/src/main.rs](file://crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/admin/handlers/logs.rs](file://crates/fumox-server/src/admin/handlers/logs.rs)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
+- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
+- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
+- [scripts/repair-geo-stamps.sh](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh)
+- [scripts/revive-xhttp-proxies.sh](https://github.com/viktor45/fumox/blob/main/scripts/revive-xhttp-proxies.sh)
+- [crates/fumox-core/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [crates/fumox-core/src/parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
+- [crates/fumox-core/src/repo/probes.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs)
+- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
+- [crates/fumox-server/src/admin/handlers/logs.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs)
 </cite>
 
 ## Table of Contents
@@ -43,9 +43,9 @@ Two background processes cooperate through a shared SQLite database:
 The existing troubleshooting matrix in the user guide should be treated as a quick lookup while this document expands causes, diagnostics, and safe remediation procedures for operators and developers.
 
 **Section sources**
-- [USERGUIDE.md:95-129](file://USERGUIDE.md#L95-L129)
-- [docker-compose.yml:1-28](file://docker-compose.yml#L1-L28)
-- [docker-compose.yml:60-145](file://docker-compose.yml#L60-L145)
+- [USERGUIDE.md:95-129](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L95-L129)
+- [docker-compose.yml:1-28](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L28)
+- [docker-compose.yml:60-145](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L60-L145)
 
 ## Project Structure
 Fumox is a Cargo workspace containing three runtime parts:
@@ -71,12 +71,12 @@ flowchart TB
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:95-129](file://USERGUIDE.md#L95-L129)
-- [USERGUIDE.md:136-185](file://USERGUIDE.md#L136-L185)
+- [USERGUIDE.md:95-129](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L95-L129)
+- [USERGUIDE.md:136-185](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L136-L185)
 
 **Section sources**
-- [USERGUIDE.md:61-129](file://USERGUIDE.md#L61-L129)
-- [README.md:1-47](file://README.md#L1-L47)
+- [USERGUIDE.md:61-129](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L61-L129)
+- [README.md:1-47](https://github.com/viktor45/fumox/blob/main/README.md#L1-L47)
 
 ## Core Components
 This section maps symptoms to subsystem ownership so you know where to focus your investigation.
@@ -93,8 +93,8 @@ This section maps symptoms to subsystem ownership so you know where to focus you
 | Database layer | Schema migrations, WAL mode, retention cleanup, lock-safe concurrent reads/writes | Migration checksum mismatch, `SQLITE_BUSY`, locked migrations file |
 
 **Section sources**
-- [USERGUIDE.md:136-200](file://USERGUIDE.md#L136-L200)
-- [USERGUIDE.md:1600-1650](file://USERGUIDE.md#L1600-L1650)
+- [USERGUIDE.md:136-200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L136-L200)
+- [USERGUIDE.md:1600-1650](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1600-L1650)
 
 ## Architecture Overview
 
@@ -124,9 +124,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:136-200](file://USERGUIDE.md#L136-L200)
-- [crates/fumox-server/src/main.rs:75-80](file://crates/fumox-server/src/main.rs#L75-L80)
-- [crates/fumox-server/src/main.rs:243-297](file://crates/fumox-server/src/main.rs#L243-L297)
+- [USERGUIDE.md:136-200](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L136-L200)
+- [crates/fumox-server/src/main.rs:75-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L75-L80)
+- [crates/fumox-server/src/main.rs:243-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L243-L297)
 
 ## Symptom-based Troubleshooting
 
@@ -170,10 +170,10 @@ curl http://127.0.0.1:8080/healthz
 6. Disable or quarantine the source temporarily if it is consistently broken while you work on a replacement.
 
 **Section sources**
-- [USERGUIDE.md:1600-1650](file://USERGUIDE.md#L1600-L1650)
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
-- [crates/fumox-server/src/admin/handlers/logs.rs:1-60](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L60)
-- [crates/fumox-server/src/main.rs:243-297](file://crates/fumox-server/src/main.rs#L243-L297)
+- [USERGUIDE.md:1600-1650](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1600-L1650)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
+- [crates/fumox-server/src/admin/handlers/logs.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L60)
+- [crates/fumox-server/src/main.rs:243-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L243-L297)
 
 ### Symptom: Subscription responses fail, are empty, or carry warning/stale indicators
 
@@ -216,8 +216,8 @@ curl -H "Authorization: Bearer TOKEN_VALUE" http://127.0:0.1:8080/sub/test-profi
 6. If the cache appears inconsistent, trigger a controlled restart so the server rebuilds its subscription cache.
 
 **Section sources**
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
-- [docker-compose.yml:84-130](file://docker-compose.yml#L84-L130)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
+- [docker-compose.yml:84-130](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L84-L130)
 
 ### Symptom: Proxies are unhealthy, stay quarantined, or never become ready
 
@@ -260,10 +260,10 @@ podman logs --latest -f fumox-probe
 6. After fixing underlying infrastructure, restart services so reconnection and lane assignments happen cleanly.
 
 **Section sources**
-- [USERGUIDE.md:1600-1680](file://USERGUIDE.md#L1600-L1680)
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
-- [docker-compose.yml:100-170](file://docker-compose.yml#L100-L170)
-- [scripts/revive-xhttp-proxies.sh:1-75](file://scripts/revive-xhttp-proxies.sh#L1-L75)
+- [USERGUIDE.md:1600-1680](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1600-L1680)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
+- [docker-compose.yml:100-170](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L100-L170)
+- [scripts/revive-xhttp-proxies.sh:1-75](https://github.com/viktor45/fumox/blob/main/scripts/revive-xhttp-proxies.sh#L1-L75)
 
 ### Symptom: The administration UI is slow
 
@@ -305,9 +305,9 @@ docker compose logs --tail=500 fumox-server
 6. Reproduce the issue with minimal sources and pipelines, then add them back one at a time.
 
 **Section sources**
-- [crates/fumox-server/src/admin/handlers/logs.rs:1-60](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L60)
-- [USERGUIDE.md:1600-1680](file://USERGUIDE.md#L1600-L1680)
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
+- [crates/fumox-server/src/admin/handlers/logs.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L60)
+- [USERGUIDE.md:1600-1680](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1600-L1680)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
 
 ### Symptom: Missing or stale MaxMind databases
 
@@ -349,10 +349,10 @@ sqlite3 /app/data/fumox.db "PRAGMA integrity_check;"
 6. Remember that `GeoLite2-Country.mmdb` is ignored; `GeoLite2-City.mmdb` carries the country information needed.
 
 **Section sources**
-- [README.md:31-58](file://README.md#L31-L58)
-- [USERGUIDE.md:1600-1650](file://USERGUIDE.md#L1600-L1650)
-- [docker-compose.yml:76-120](file://docker-compose.yml#L76-L120)
-- [docker/README.md:54-86](file://docker/README.md#L54-L86)
+- [README.md:31-58](https://github.com/viktor45/fumox/blob/main/README.md#L31-L58)
+- [USERGUIDE.md:1600-1650](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1600-L1650)
+- [docker-compose.yml:76-120](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L76-L120)
+- [docker/README.md:54-86](https://github.com/viktor45/fumox/blob/main/docker/README.md#L54-L86)
 
 ### Symptom: Admin authentication issues
 
@@ -393,10 +393,10 @@ curl -v -H "Sec-Fetch-Site: same-origin" http://127.0.0.1:8081/admin
 5. When rotating tokens, plan for a quiet window because active sessions are invalidated.
 
 **Section sources**
-- [README.md:59-92](file://README.md#L59-L92)
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
-- [docker-compose.yml:76-120](file://docker-compose.yml#L76-L120)
-- [docker/README.md:86-134](file://docker/README.md#L86-L134)
+- [README.md:59-92](https://github.com/viktor45/fumox/blob/main/README.md#L59-L92)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
+- [docker-compose.yml:76-120](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L76-L120)
+- [docker/README.md:86-134](https://github.com/viktor45/fumox/blob/main/docker/README.md#L86-L134)
 
 ### Symptom: Database migration errors
 
@@ -439,9 +439,9 @@ journalctl -u fumox-server -u fumox-probe --since="10 minutes ago"
 6. Resume normal operation and monitor logs for migration and health readiness.
 
 **Section sources**
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
-- [scripts/revive-xhttp-proxies.sh:1-60](file://scripts/revive-xhttp-proxies.sh#L1-L60)
-- [docker-compose.yml:120-145](file://docker-compose.yml#L120-L145)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
+- [scripts/revive-xhttp-proxies.sh:1-60](https://github.com/viktor45/fumox/blob/main/scripts/revive-xhttp-proxies.sh#L1-L60)
+- [docker-compose.yml:120-145](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L120-L145)
 
 ## Where to Look for Logs and Diagnostics
 
@@ -465,14 +465,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-server/src/main.rs:243-297](file://crates/fumox-server/src/main.rs#L243-L297)
-- [crates/fumox-server/src/admin/handlers/logs.rs:1-60](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L60)
-- [USERGUIDE.md:1765-1800](file://USERGUIDE.md#L1765-L1800)
+- [crates/fumox-server/src/main.rs:243-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L243-L297)
+- [crates/fumox-server/src/admin/handlers/logs.rs:1-60](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L60)
+- [USERGUIDE.md:1765-1800](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1765-L1800)
 
 **Section sources**
-- [crates/fumox-server/src/main.rs:42-80](file://crates/fumox-server/src/main.rs#L42-L80)
-- [crates/fumox-server/src/admin/handlers/logs.rs:1-140](file://crates/fumox-server/src/admin/handlers/logs.rs#L1-L140)
-- [USERGUIDE.md:1765-1800](file://USERGUIDE.md#L1765-L1800)
+- [crates/fumox-server/src/main.rs:42-80](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs#L42-L80)
+- [crates/fumox-server/src/admin/handlers/logs.rs:1-140](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs#L1-L140)
+- [USERGUIDE.md:1765-1800](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1765-L1800)
 
 ## Repair Utilities Reference
 
@@ -524,9 +524,9 @@ This tool:
 - Has a one-off configuration shortcut for the server, but prefer the explicit repair utility.
 
 **Section sources**
-- [scripts/revive-xhttp-proxies.sh:1-75](file://scripts/revive-xhttp-proxies.sh#L1-L75)
-- [scripts/repair-geo-stamps.sh:1-70](file://scripts/repair-geo-stamps.sh#L1-L70)
-- [USERGUIDE.md:1800-1865](file://USERGUIDE.md#L1800-L1865)
+- [scripts/revive-xhttp-proxies.sh:1-75](https://github.com/viktor45/fumox/blob/main/scripts/revive-xhttp-proxies.sh#L1-L75)
+- [scripts/repair-geo-stamps.sh:1-70](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh#L1-L70)
+- [USERGUIDE.md:1800-1865](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1800-L1865)
 
 ## Differentiating Failures Across Components
 
@@ -586,13 +586,13 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [USERGUIDE.md:61-129](file://USERGUIDE.md#L61-L129)
-- [crates/fumox-core/src/ingest.rs](file://crates/fumox-core/src/ingest.rs)
-- [crates/fumox-core/src/parsers/mod.rs](file://crates/fumox-core/src/parsers/mod.rs)
+- [USERGUIDE.md:61-129](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L61-L129)
+- [crates/fumox-core/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
+- [crates/fumox-core/src/parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
 
 **Section sources**
-- [USERGUIDE.md:61-129](file://USERGUIDE.md#L61-L129)
-- [USERGUIDE.md:1866-1934](file://USERGUIDE.md#L1866-L1934)
+- [USERGUIDE.md:61-129](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L61-L129)
+- [USERGUIDE.md:1866-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1866-L1934)
 
 ## Safe Restart, Cache Clearing, and Reproducible Logs
 
@@ -648,11 +648,11 @@ scripts/smoke-up.sh [--no-build] [--show-token]
 ```
 
 **Section sources**
-- [USERGUIDE.md:1900-1934](file://USERGUIDE.md#L1900-L1934)
-- [scripts/container-smoke.sh:1-50](file://scripts/container-smoke.sh#L1-L50)
-- [scripts/container-smoke.sh:52-128](file://scripts/container-smoke.sh#L52-L128)
-- [scripts/smoke-up.sh:1-40](file://scripts/smoke-up.sh#L1-L40)
-- [scripts/smoke-up.sh:42-110](file://scripts/smoke-up.sh#L42-L110)
+- [USERGUIDE.md:1900-1934](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L1900-L1934)
+- [scripts/container-smoke.sh:1-50](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L50)
+- [scripts/container-smoke.sh:52-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L52-L128)
+- [scripts/smoke-up.sh:1-40](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L40)
+- [scripts/smoke-up.sh:42-110](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L42-L110)
 
 ## Conclusion
-Use the symptom sections above to identify the boundary between network connectivity, configuration, ingestion, parsing, health checking, formatting, geolocation, administration, and database operations. Favor immutable deployment artifacts, predictable volumes, explicit reverse-proxy trust configuration, and reproducible logs. Before mutating the database, always back up with a WAL-safe operation and stop the relevant processes. After repairs, restart the affected services so background jobs—source scheduling, geo backfill, retention sweeps, and proxy health lanes—begin fresh.
+Use the symptom sections above to identify the boundary between network connectivity, configuration, ingestion, parsing, health checking, formatting, geolocation, administration, and database operations. Favor immutable deployment artifacts, predictable volumes, explicit reverse-proxy trust configuration, and reproducible logs. Before mutating the database, always back up with a WAL-safe operation and stop the relevant processes. After repairs, restart the affected services so background jobs, including source scheduling, geo backfill, retention sweeps, and proxy health lanes, begin fresh.

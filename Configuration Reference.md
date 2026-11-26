@@ -2,9 +2,9 @@
 
 <cite>
 **Referenced Files in This Document **
-- [config/app.toml](file://config/app.toml)
-- [crates/fumox-core/src/config.rs](file://crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/config_writer.rs](file://crates/fumox-core/src/config_writer.rs)
+- [config/app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
+- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [crates/fumox-core/src/config_writer.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs)
 </cite>
 
 ## Table of Contents
@@ -51,7 +51,7 @@ This document is a configuration reference for Fumox. It covers every top-level 
 All settings have built-in defaults. A project default may differ from a value written in `config/app.toml`: the file documents this project's shipped defaults; the code's built-in fallback is consulted when the key is absent.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:59-78](file://crates/fumox-core/src/config.rs#L59-L78)
+- [crates/fumox-core/src/config.rs:59-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L59-L78)
 
 ## Configuration File and Resolution Order
 
@@ -81,7 +81,7 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/config.rs:113-154](file://crates/fumox-core/src/config.rs#L113-L154)
+- [crates/fumox-core/src/config.rs:113-154](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L113-L154)
 
 ### Environment Override Format
 
@@ -101,9 +101,9 @@ Important notes:
 - Once an environment variable shadows a setting, the admin settings editor marks that field read-only; editing it through the UI cannot persist into the file.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:1-12](file://crates/fumox-core/src/config.rs#L1-L12)
-- [crates/fumox-core/src/config.rs:550-580](file://crates/fumox-core/src/config.rs#L550-L580)
-- [crates/fumox-core/src/config.rs:598-725](file://crates/fumox-core/src/config.rs#L598-L725)
+- [crates/fumox-core/src/config.rs:1-12](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L12)
+- [crates/fumox-core/src/config.rs:550-580](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L550-L580)
+- [crates/fumox-core/src/config.rs:598-725](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L598-L725)
 
 ## Schema Overview
 
@@ -152,21 +152,21 @@ classDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/config.rs:59-78](file://crates/fumox-core/src/config.rs#L59-L78)
-- [crates/fumox-core/src/config.rs:816-858](file://crates/fumox-core/src/config.rs#L816-L858)
-- [crates/fumox-core/src/config.rs:927-949](file://crates/fumox-core/src/config.rs#L927-L949)
-- [crates/fumox-core/src/config.rs:966-996](file://crates/fumox-core/src/config.rs#L966-L996)
-- [crates/fumox-core/src/config.rs:877-901](file://crates/fumox-core/src/config.rs#L877-L901)
-- [crates/fumox-core/src/config.rs:1017-1062](file://crates/fumox-core/src/config.rs#L1017-L1062)
-- [crates/fumox-core/src/config.rs:1116-1186](file://crates/fumox-core/src/config.rs#L1116-L1186)
-- [crates/fumox-core/src/config.rs:1236-1288](file://crates/fumox-core/src/config.rs#L1236-L1288)
-- [crates/fumox-core/src/config.rs:1353-1425](file://crates/fumox-core/src/config.rs#L1353-L1425)
-- [crates/fumox-core/src/config.rs:1450-1493](file://crates/fumox-core/src/config.rs#L1450-L1493)
-- [crates/fumox-core/src/config.rs:1532-1549](file://crates/fumox-core/src/config.rs#L1532-L1549)
-- [crates/fumox-core/src/config.rs:1595-1609](file://crates/fumox-core/src/config.rs#L1595-L1609)
+- [crates/fumox-core/src/config.rs:59-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L59-L78)
+- [crates/fumox-core/src/config.rs:816-858](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L816-L858)
+- [crates/fumox-core/src/config.rs:927-949](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L927-L949)
+- [crates/fumox-core/src/config.rs:966-996](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L966-L996)
+- [crates/fumox-core/src/config.rs:877-901](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L877-L901)
+- [crates/fumox-core/src/config.rs:1017-1062](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1062)
+- [crates/fumox-core/src/config.rs:1116-1186](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1116-L1186)
+- [crates/fumox-core/src/config.rs:1236-1288](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1236-L1288)
+- [crates/fumox-core/src/config.rs:1353-1425](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1353-L1425)
+- [crates/fumox-core/src/config.rs:1450-1493](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1450-L1493)
+- [crates/fumox-core/src/config.rs:1532-1549](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1532-L1549)
+- [crates/fumox-core/src/config.rs:1595-1609](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1595-L1609)
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:59-78](file://crates/fumox-core/src/config.rs#L59-L78)
+- [crates/fumox-core/src/config.rs:59-78](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L59-L78)
 
 ## Server Settings
 
@@ -193,9 +193,9 @@ Environment override syntax examples:
 - `FUMOX_SERVER__RATE_LIMIT="500/min"`
 
 **Section sources**
-- [config/app.toml:22-62](file://config/app.toml#L22-L62)
-- [crates/fumox-core/src/config.rs:816-858](file://crates/fumox-core/src/config.rs#L816-L858)
-- [crates/fumox-core/src/config.rs:466-492](file://crates/fumox-core/src/config.rs#L466-L492)
+- [config/app.toml:22-62](https://github.com/viktor45/fumox/blob/main/config/app.toml#L22-L62)
+- [crates/fumox-core/src/config.rs:816-858](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L816-L858)
+- [crates/fumox-core/src/config.rs:466-492](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L466-L492)
 
 ## Database Settings
 
@@ -218,9 +218,9 @@ Environment override syntax examples:
 - `FUMOX_DATABASE__MAX_CONNECTIONS=16`
 
 **Section sources**
-- [config/app.toml:66-117](file://config/app.toml#L66-L117)
-- [crates/fumox-core/src/config.rs:915-951](file://crates/fumox-core/src/config.rs#L915-L951)
-- [crates/fumox-core/src/config.rs:927-949](file://crates/fumox-core/src/config.rs#L927-L949)
+- [config/app.toml:66-117](https://github.com/viktor45/fumox/blob/main/config/app.toml#L66-L117)
+- [crates/fumox-core/src/config.rs:915-951](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L915-L951)
+- [crates/fumox-core/src/config.rs:927-949](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L927-L949)
 
 ## Fetcher (Fetch) Settings
 
@@ -244,8 +244,8 @@ Environment override syntax examples:
 - `FUMOX_FETCH__IP_FAMILY="ipv4"`
 
 **Section sources**
-- [config/app.toml:121-161](file://config/app.toml#L121-L161)
-- [crates/fumox-core/src/config.rs:966-996](file://crates/fumox-core/src/config.rs#L966-L996)
+- [config/app.toml:121-161](https://github.com/viktor45/fumox/blob/main/config/app.toml#L121-L161)
+- [crates/fumox-core/src/config.rs:966-996](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L966-L996)
 
 ## Ingestion Settings
 
@@ -266,9 +266,9 @@ Environment override syntax examples:
 - `FUMOX_INGEST__REMOVED_AS_UNKNOWN=true`
 
 **Section sources**
-- [config/app.toml:162-206](file://config/app.toml#L162-L206)
-- [crates/fumox-core/src/config.rs:877-901](file://crates/fumox-core/src/config.rs#L877-L901)
-- [crates/fumox-core/src/config.rs:493-516](file://crates/fumox-core/src/config.rs#L493-L516)
+- [config/app.toml:162-206](https://github.com/viktor45/fumox/blob/main/config/app.toml#L162-L206)
+- [crates/fumox-core/src/config.rs:877-901](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L877-L901)
+- [crates/fumox-core/src/config.rs:493-516](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L493-L516)
 
 ## Geo Enrichment Settings
 
@@ -289,9 +289,9 @@ Important operational note for Docker Compose deployments:
 The compose stack overrides `geo.db_dir` through the `FUMOX_GEO__DB_DIR` environment variable, so the TOML value is not applied there. Database files belong in the `fumox-geo` volume mounted at `/shared/geo`.
 
 **Section sources**
-- [config/app.toml:208-275](file://config/app.toml#L208-L275)
-- [crates/fumox-core/src/config.rs:1017-1062](file://crates/fumox-core/src/config.rs#L1017-L1062)
-- [crates/fumox-core/src/config.rs:1082-1101](file://crates/fumox-core/src/config.rs#L1082-L1101)
+- [config/app.toml:208-275](https://github.com/viktor45/fumox/blob/main/config/app.toml#L208-L275)
+- [crates/fumox-core/src/config.rs:1017-1062](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1017-L1062)
+- [crates/fumox-core/src/config.rs:1082-1101](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1082-L1101)
 
 ## Network and Speed Measurement Settings
 
@@ -317,10 +317,10 @@ Environment override syntax examples:
 - `FUMOX_NETWORK__TRACE_URL="https://custom-trace.example.org/trace"`
 
 **Section sources**
-- [config/app.toml:277-408](file://config/app.toml#L277-L408)
-- [crates/fumox-core/src/config.rs:1116-1186](file://crates/fumox-core/src/config.rs#L1116-L1186)
-- [crates/fumox-core/src/config.rs:236-297](file://crates/fumox-core/src/config.rs#L236-L297)
-- [crates/fumox-core/src/config.rs:155-163](file://crates/fumox-core/src/config.rs#L155-L163)
+- [config/app.toml:277-408](https://github.com/viktor45/fumox/blob/main/config/app.toml#L277-L408)
+- [crates/fumox-core/src/config.rs:1116-1186](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1116-L1186)
+- [crates/fumox-core/src/config.rs:236-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L236-L297)
+- [crates/fumox-core/src/config.rs:155-163](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L155-L163)
 
 ## Admin Panel Settings
 
@@ -353,9 +353,9 @@ Environment override syntax examples:
 - `FUMOX_ADMIN__ALLOWED_HOSTS='["fumox.example.com"]'`
 
 **Section sources**
-- [config/app.toml:409-453](file://config/app.toml#L409-L453)
-- [crates/fumox-core/src/config.rs:1236-1288](file://crates/fumox-core/src/config.rs#L1236-L1288)
-- [crates/fumox-core/src/config.rs:165-194](file://crates/fumox-core/src/config.rs#L165-L194)
+- [config/app.toml:409-453](https://github.com/viktor45/fumox/blob/main/config/app.toml#L409-L453)
+- [crates/fumox-core/src/config.rs:1236-1288](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1236-L1288)
+- [crates/fumox-core/src/config.rs:165-194](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L165-L194)
 
 ## Probe Settings
 
@@ -385,8 +385,8 @@ Environment override syntax examples:
 - `FUMOX_PROBE__ALLOW_PRIVATE_TARGETS=false`
 
 **Section sources**
-- [config/app.toml:455-615](file://config/app.toml#L455-L615)
-- [crates/fumox-core/src/config.rs:1353-1425](file://crates/fumox-core/src/config.rs#L1353-L1425)
+- [config/app.toml:455-615](https://github.com/viktor45/fumox/blob/main/config/app.toml#L455-L615)
+- [crates/fumox-core/src/config.rs:1353-1425](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1353-L1425)
 
 ## Meow Proxy Kernel Settings
 
@@ -410,9 +410,9 @@ Environment override syntax examples:
 - `FUMOX_MEOW__TEST_URL='["https://example.test/ok"]'`
 
 **Section sources**
-- [config/app.toml:616-664](file://config/app.toml#L616-L664)
-- [crates/fumox-core/src/config.rs:1450-1493](file://crates/fumox-core/src/config.rs#L1450-L1493)
-- [crates/fumox-core/src/config.rs:1605-1690](file://crates/fumox-core/src/config.rs#L1605-L1690)
+- [config/app.toml:616-664](https://github.com/viktor45/fumox/blob/main/config/app.toml#L616-L664)
+- [crates/fumox-core/src/config.rs:1450-1493](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1450-L1493)
+- [crates/fumox-core/src/config.rs:1605-1690](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1605-L1690)
 
 ## Retention Settings
 
@@ -431,9 +431,9 @@ Environment override syntax examples:
 - `FUMOX_RETENTION__REMOVED_PROXIES_DAYS=90`
 
 **Section sources**
-- [config/app.toml:666-686](file://config/app.toml#L666-L686)
-- [crates/fumox-core/src/config.rs:1532-1549](file://crates/fumox-core/src/config.rs#L1532-L1549)
-- [crates/fumox-core/src/config.rs:441-451](file://crates/fumox-core/src/config.rs#L441-L451)
+- [config/app.toml:666-686](https://github.com/viktor45/fumox/blob/main/config/app.toml#L666-L686)
+- [crates/fumox-core/src/config.rs:1532-1549](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1532-L1549)
+- [crates/fumox-core/src/config.rs:441-451](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L441-L451)
 
 ## Logging Settings
 
@@ -450,8 +450,8 @@ Environment override syntax example:
 - `FUMOX_LOG__PROBE="warn"`
 
 **Section sources**
-- [config/app.toml:688-712](file://config/app.toml#L688-L712)
-- [crates/fumox-core/src/config.rs:1557-1609](file://crates/fumox-core/src/config.rs#L1557-L1609)
+- [config/app.toml:688-712](https://github.com/viktor45/fumox/blob/main/config/app.toml#L688-L712)
+- [crates/fumox-core/src/config.rs:1557-1609](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1557-L1609)
 
 ## Validation Rules and Cross-Field Checks
 
@@ -538,14 +538,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/config.rs:165-194](file://crates/fumox-core/src/config.rs#L165-L194)
-- [crates/fumox-core/src/config.rs:298-317](file://crates/fumox-core/src/config.rs#L298-L317)
-- [crates/fumox-core/src/config.rs:466-516](file://crates/fumox-core/src/config.rs#L466-L516)
+- [crates/fumox-core/src/config.rs:165-194](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L165-L194)
+- [crates/fumox-core/src/config.rs:298-317](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L298-L317)
+- [crates/fumox-core/src/config.rs:466-516](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L466-L516)
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:165-194](file://crates/fumox-core/src/config.rs#L165-L194)
-- [crates/fumox-core/src/config.rs:204-297](file://crates/fumox-core/src/config.rs#L204-L297)
-- [crates/fumox-core/src/config.rs:298-516](file://crates/fumox-core/src/config.rs#L298-L516)
+- [crates/fumox-core/src/config.rs:165-194](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L165-L194)
+- [crates/fumox-core/src/config.rs:204-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L204-L297)
+- [crates/fumox-core/src/config.rs:298-516](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L298-L516)
 
 ## Environment Variables, Secrets, and SSRF Controls
 
@@ -583,8 +583,8 @@ These are the only secrets embedded in the application configuration model docum
 - Set `admin.secure_cookies=true` only when the admin listener is reached via TLS terminated at a reverse proxy.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:727-740](file://crates/fumox-core/src/config.rs#L727-L740)
-- [crates/fumox-core/src/config.rs:165-297](file://crates/fumox-core/src/config.rs#L165-L297)
+- [crates/fumox-core/src/config.rs:727-740](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L727-L740)
+- [crates/fumox-core/src/config.rs:165-297](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L165-L297)
 
 ## Hot Reload and Restart Behavior
 
@@ -608,7 +608,7 @@ This is important for:
 - Adjusting rate limits after deployment changes.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:550-580](file://crates/fumox-core/src/config.rs#L550-L580)
+- [crates/fumox-core/src/config.rs:550-580](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L550-L580)
 
 ## Saving Through the Admin Interface
 
@@ -651,9 +651,9 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [crates/fumox-core/src/config_writer.rs:1-30](file://crates/fumox-core/src/config_writer.rs#L1-L30)
-- [crates/fumox-core/src/config_writer.rs:69-146](file://crates/fumox-core/src/config_writer.rs#L69-L146)
-- [crates/fumox-core/src/config_writer.rs:200-240](file://crates/fumox-core/src/config_writer.rs#L200-L240)
+- [crates/fumox-core/src/config_writer.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L1-L30)
+- [crates/fumox-core/src/config_writer.rs:69-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L69-L146)
+- [crates/fumox-core/src/config_writer.rs:200-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L200-L240)
 
 Safe migration procedure for `config/app.toml`:
 
@@ -665,9 +665,9 @@ Safe migration procedure for `config/app.toml`:
 6. Do not leave `admin.token` at the placeholder when the listener is publicly reachable.
 
 **Section sources**
-- [crates/fumox-core/src/config_writer.rs:1-30](file://crates/fumox-core/src/config_writer.rs#L1-L30)
-- [crates/fumox-core/src/config_writer.rs:69-146](file://crates/fumox-core/src/config_writer.rs#L69-L146)
-- [crates/fumox-core/src/config_writer.rs:200-240](file://crates/fumox-core/src/config_writer.rs#L200-L240)
+- [crates/fumox-core/src/config_writer.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L1-L30)
+- [crates/fumox-core/src/config_writer.rs:69-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L69-L146)
+- [crates/fumox-core/src/config_writer.rs:200-240](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L200-L240)
 
 ## Examples: Minimal and Hardened Production Configurations
 
@@ -747,10 +747,10 @@ Additional diagnostics:
 - For `SQLITE_BUSY`, raise `database.busy_timeout_ms` or reduce contention across processes rather than disabling locking.
 
 **Section sources**
-- [crates/fumox-core/src/config.rs:727-740](file://crates/fumox-core/src/config.rs#L727-L740)
-- [crates/fumox-core/src/config.rs:667-725](file://crates/fumox-core/src/config.rs#L667-L725)
-- [crates/fumox-core/src/config.rs:298-516](file://crates/fumox-core/src/config.rs#L298-L516)
-- [crates/fumox-core/src/config_writer.rs:69-146](file://crates/fumox-core/src/config_writer.rs#L69-L146)
+- [crates/fumox-core/src/config.rs:727-740](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L727-L740)
+- [crates/fumox-core/src/config.rs:667-725](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L667-L725)
+- [crates/fumox-core/src/config.rs:298-516](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L298-L516)
+- [crates/fumox-core/src/config_writer.rs:69-146](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L69-L146)
 
 ## Conclusion
 

@@ -2,14 +2,14 @@
 
 <cite>
 **Referenced Files in This Document**
-- [config.rs](file://crates/fumox-core/src/config.rs)
-- [config_writer.rs](file://crates/fumox-core/src/config_writer.rs)
-- [settings.rs](file://crates/fumox-server/src/admin/handlers/settings.rs)
-- [settings.html](file://crates/fumox-server/templates/settings.html)
-- [settings_edit.html](file://crates/fumox-server/templates/settings_edit.html)
-- [import_export.rs](file://crates/fumox-server/src/admin/handlers/import_export.rs)
-- [app.js](file://crates/fumox-server/static/app.js)
-- [USERGUIDE.md](file://USERGUIDE.md)
+- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
+- [config_writer.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs)
+- [settings.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs)
+- [settings.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings.html)
+- [settings_edit.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html)
+- [import_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs)
+- [app.js](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/static/app.js)
+- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
 </cite>
 
 ## Table of Contents
@@ -48,9 +48,9 @@ These tools operate on two distinct layers:
 The settings editor does **not** restart Fumox processes automatically. Changes made through the editor are immediately visible to requests served by the running server, but startup-frozen options such as listener sockets require a restart to take effect.
 
 **Section sources**
-- [config.rs:1-30](file://crates/fumox-core/src/config.rs#L1-L30)
-- [settings.rs:1-24](file://crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
-- [USERGUIDE.md:60-120](file://USERGUIDE.md#L60-L120)
+- [config.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L30)
+- [settings.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
+- [USERGUIDE.md:60-120](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md#L60-L120)
 
 ## Project Structure Relevant to These Tools
 The documentation objective is implemented by four primary areas:
@@ -68,10 +68,10 @@ graph TB
 ```
 
 **Diagram sources**
-- [settings.rs:1-24](file://crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
-- [config.rs:1-30](file://crates/fumox-core/src/config.rs#L1-L30)
-- [config_writer.rs:1-30](file://crates/fumox-core/src/config_writer.rs#L1-L30)
-- [import_export.rs:1-40](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
+- [settings.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
+- [config.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L30)
+- [config_writer.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L1-L30)
+- [import_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
 
 The following files are the main implementation anchors:
 
@@ -86,11 +86,11 @@ The following files are the main implementation anchors:
 | `app.js` | Handles UI interactions including toast messages, dialogs, pipeline widgets, and import payload loading |
 
 **Section sources**
-- [settings.rs:1-24](file://crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
-- [import_export.rs:1-40](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
-- [config_writer.rs:1-30](file://crates/fumox-core/src/config_writer.rs#L1-L30)
-- [settings.html:1-14](file://crates/fumox-server/templates/settings.html#L1-L14)
-- [settings_edit.html:1-24](file://crates/fumox-server/templates/settings_edit.html#L1-L24)
+- [settings.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
+- [import_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
+- [config_writer.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L1-L30)
+- [settings.html:1-14](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings.html#L1-L14)
+- [settings_edit.html:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html#L1-L24)
 
 ## Settings Overview
 The settings overview presents the **effective configuration**: values resolved after applying built-in defaults, the TOML file, and environment variables. It is organized by subsystem rather than by raw TOML section.
@@ -121,8 +121,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [settings.rs:26-112](file://crates/fumox-server/src/admin/handlers/settings.rs#L26-L112)
-- [settings.html:10-40](file://crates/fumox-server/templates/settings.html#L10-L40)
+- [settings.rs:26-112](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L26-L112)
+- [settings.html:10-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings.html#L10-L40)
 
 Important behaviors:
 
@@ -133,8 +133,8 @@ Important behaviors:
 | Config exists and is writable | Editing path and permission status; links to edit or create defaults |
 
 **Section sources**
-- [settings.rs:26-112](file://crates/fumox-server/src/admin/handlers/settings.rs#L26-L112)
-- [settings.html:10-40](file://crates/fumox-server/templates/settings.html#L10-L40)
+- [settings.rs:26-112](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L26-L112)
+- [settings.html:10-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings.html#L10-L40)
 
 ## Environment Variable Precedence and Validation
 Fumox uses a layered configuration model:
@@ -189,14 +189,14 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [config.rs:150-198](file://crates/fumox-core/src/config.rs#L150-L198)
-- [config.rs:305-440](file://crates/fumox-core/src/config.rs#L305-L440)
+- [config.rs:150-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L150-L198)
+- [config.rs:305-440](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L305-L440)
 
 **Section sources**
-- [config.rs:1-30](file://crates/fumox-core/src/config.rs#L1-L30)
-- [config.rs:66-110](file://crates/fumox-core/src/config.rs#L66-L110)
-- [config.rs:150-198](file://crates/fumox-core/src/config.rs#L150-L198)
-- [config.rs:305-440](file://crates/fumox-core/src/config.rs#L305-L440)
+- [config.rs:1-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L1-L30)
+- [config.rs:66-110](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L66-L110)
+- [config.rs:150-198](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L150-L198)
+- [config.rs:305-440](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L305-L440)
 
 ## Comment-Preserving Settings Editor
 The settings editor is intentionally different from a normal form-to-struct round-trip. Instead of dumping a generated TOML structure, it:
@@ -223,8 +223,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [config_writer.rs:220-350](file://crates/fumox-core/src/config_writer.rs#L220-L350)
-- [settings_edit.html:57-90](file://crates/fumox-server/templates/settings_edit.html#L57-L90)
+- [config_writer.rs:220-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L220-L350)
+- [settings_edit.html:57-90](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html#L57-L90)
 
 ### Field-Level Validation Messages
 When a field fails validation:
@@ -238,9 +238,9 @@ When a field fails validation:
 Some settings are disabled in the editor because their values are effectively frozen at process start. The editor detects and marks these fields, explaining why the value may still differ from the effective runtime value shown elsewhere.
 
 **Section sources**
-- [config_writer.rs:220-350](file://crates/fumox-core/src/config_writer.rs#L220-L350)
-- [settings_edit.html:57-120](file://crates/fumox-server/templates/settings_edit.html#L57-L120)
-- [app.js:320-370](file://crates/fumox-server/static/app.js#L320-L370)
+- [config_writer.rs:220-350](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L220-L350)
+- [settings_edit.html:57-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html#L57-L120)
+- [app.js:320-370](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/static/app.js#L320-L370)
 
 ## Persistence and Rollback Behavior
 The settings editor does not perform partial persistence. Every save performs several checks before replacing the live file:
@@ -271,8 +271,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [config_writer.rs:300-420](file://crates/fumox-core/src/config_writer.rs#L300-L420)
-- [config_writer.rs:720-996](file://crates/fumox-core/src/config_writer.rs#L720-L996)
+- [config_writer.rs:300-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L300-L420)
+- [config_writer.rs:720-996](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L720-L996)
 
 ### Concurrency Safeguards
 The editor holds an exclusive lock while reading and saving. On Unix-like systems, this is an advisory lock in a sibling file. On non-Unix platforms, a process-wide mutex guards editor writes. Additionally, the file fingerprint prevents a stale form from overwriting changes made externally.
@@ -281,9 +281,9 @@ The editor holds an exclusive lock while reading and saving. On Unix-like system
 If atomic rename fails but direct write also fails, the temporary file containing the uncommitted content remains on disk and its path is logged. Operators should not delete it manually except as instructed in logs.
 
 **Section sources**
-- [config_writer.rs:220-420](file://crates/fumox-core/src/config_writer.rs#L220-L420)
-- [config_writer.rs:600-760](file://crates/fumox-core/src/config_writer.rs#L600-L760)
-- [config_writer.rs:900-996](file://crates/fumox-core/src/config_writer.rs#L900-L996)
+- [config_writer.rs:220-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L220-L420)
+- [config_writer.rs:600-760](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L600-L760)
+- [config_writer.rs:900-996](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L900-L996)
 
 ## Using the Settings Editor
 Use the settings editor to update long-lived deployment settings. Do not treat it as a one-time runtime toggle unless you understand that some settings are only applied at startup.
@@ -317,8 +317,8 @@ A refusal means **none** of the submitted changes were applied. Common causes ar
 - Keep a backup of `config/app.toml` before large bulk edits.
 
 **Section sources**
-- [settings_edit.html:140-174](file://crates/fumox-server/templates/settings_edit.html#L140-L174)
-- [app.js:400-536](file://crates/fumox-server/static/app.js#L400-L536)
+- [settings_edit.html:140-174](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html#L140-L174)
+- [app.js:400-536](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/static/app.js#L400-L536)
 
 ## Configuration File Locations and Write Security
 The most important path is the TOML configuration file referenced by the editor:
@@ -338,9 +338,9 @@ It also attempts to mirror owner and group ownership. If ownership cannot be mir
 When the configuration directory is mounted read-only or `FUMOX_CONFIG_ACCESS=ro`, the editor cannot acquire useful write capability. The overview displays the same read-only banner the editor does, preventing confusion about whether the panel is editable.
 
 **Section sources**
-- [config.rs:120-170](file://crates/fumox-core/src/config.rs#L120-L170)
-- [settings.rs:57-112](file://crates/fumox-server/src/admin/handlers/settings.rs#L57-L112)
-- [config_writer.rs:700-820](file://crates/fumox-core/src/config_writer.rs#L700-L820)
+- [config.rs:120-170](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L120-L170)
+- [settings.rs:57-112](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L57-L112)
+- [config_writer.rs:700-820](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L700-L820)
 
 ## Export: Current Application State
 Export serializes Fumox’s operational configuration state for two purposes:
@@ -376,7 +376,7 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [import_export.rs:280-370](file://crates/fumox-server/src/admin/handlers/import_export.rs#L280-L370)
+- [import_export.rs:280-370](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L280-L370)
 
 ### What the Export Includes
 | Item | Included | Notes |
@@ -412,8 +412,8 @@ The export includes source request headers **as stored**, including secrets. The
 The access tokens themselves are hashes, so they do not leak working credentials across deployments, although the same working token continues to work when imported into a matching deployment.
 
 **Section sources**
-- [import_export.rs:1-120](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L120)
-- [import_export.rs:240-370](file://crates/fumox-server/src/admin/handlers/import_export.rs#L240-L370)
+- [import_export.rs:1-120](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L120)
+- [import_export.rs:240-370](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L240-L370)
 
 ## Import: Backups, Conflicts, and Safe Restore
 Import is designed primarily as a **“create new”** operation, not a destructive restore. Existing rows are never overwritten.
@@ -457,8 +457,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [import_export.rs:1-40](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
-- [import_export.rs:201-370](file://crates/fumox-server/src/admin/handlers/import_export.rs#L201-L370)
+- [import_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
+- [import_export.rs:201-370](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L201-L370)
 
 ### Import Validation Model
 Validation mirrors source and profile forms. Important characteristics:
@@ -469,8 +469,8 @@ Validation mirrors source and profile forms. Important characteristics:
 - Large imports can exceed row or byte limits.
 
 **Section sources**
-- [import_export.rs:1-40](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
-- [import_export.rs:201-500](file://crates/fumox-server/src/admin/handlers/import_export.rs#L201-L500)
+- [import_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
+- [import_export.rs:201-500](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L201-L500)
 
 ## Version Compatibility and Import Limits
 ### Schema Version
@@ -493,8 +493,8 @@ When an export exceeds the import-capable size, the exported file itself carries
 - Retain only the minimal number of backup files required by your retention policy.
 
 **Section sources**
-- [import_export.rs:1-40](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
-- [import_export.rs:300-400](file://crates/fumox-server/src/admin/handlers/import_export.rs#L300-L400)
+- [import_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
+- [import_export.rs:300-400](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L300-L400)
 
 ## Validation Errors and Common Pitfalls
 ### TOML Validation
@@ -519,9 +519,9 @@ Some configuration errors are not simple field-format issues. Examples include:
 Numeric settings in the editor carry range hints, and the configuration loader independently validates those ranges at startup. If a saved value is outside the allowed range, the service may refuse to start, requiring recovery through either environment overrides or a corrected config file.
 
 **Section sources**
-- [config.rs:305-440](file://crates/fumox-core/src/config.rs#L305-L440)
-- [config_writer.rs:840-996](file://crates/fumox-core/src/config_writer.rs#L840-L996)
-- [settings_edit.html:140-174](file://crates/fumox-server/templates/settings_edit.html#L140-L174)
+- [config.rs:305-440](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L305-L440)
+- [config_writer.rs:840-996](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L840-L996)
+- [settings_edit.html:140-174](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html#L140-L174)
 
 ## Security Warnings for Secrets, Tokens, and Sensitive Values
 ### Secrets in Settings Files
@@ -556,10 +556,10 @@ The admin interface supports confirmation prompts for destructive forms and high
 - Restart affected services only after verifying the target deployment.
 
 **Section sources**
-- [config_writer.rs:600-760](file://crates/fumox-core/src/config_writer.rs#L600-L760)
-- [config_writer.rs:720-820](file://crates/fumox-core/src/config_writer.rs#L720-L820)
-- [import_export.rs:1-40](file://crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
-- [app.js:370-420](file://crates/fumox-server/static/app.js#L370-L420)
+- [config_writer.rs:600-760](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L600-L760)
+- [config_writer.rs:720-820](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L720-L820)
+- [import_export.rs:1-40](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L1-L40)
+- [app.js:370-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/static/app.js#L370-L420)
 
 ## Step-by-Step Administration Procedures
 
@@ -579,8 +579,8 @@ The admin interface supports confirmation prompts for destructive forms and high
 5. Review the newly created file before making further changes.
 
 **Section sources**
-- [settings.html:10-30](file://crates/fumox-server/templates/settings.html#L10-L30)
-- [settings.rs:1-24](file://crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
+- [settings.html:10-30](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings.html#L10-L30)
+- [settings.rs:1-24](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs#L1-L24)
 
 ### Procedure: Update Settings Through the Editor
 1. Navigate to **Settings** → **Edit settings**.
@@ -601,7 +601,7 @@ The admin interface supports confirmation prompts for destructive forms and high
 5. Review the included warnings if any appear.
 
 **Section sources**
-- [import_export.rs:340-420](file://crates/fumox-server/src/admin/handlers/import_export.rs#L340-L420)
+- [import_export.rs:340-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L340-L420)
 
 ### Procedure: Import a Previous Backup
 1. Prepare the JSON export from the previous deployment or backup.
@@ -632,8 +632,8 @@ Logs may warn about leftover temporary config files, especially because they hol
 - Follow explicit log instructions when directed to remove it by hand.
 
 **Section sources**
-- [config_writer.rs:600-720](file://crates/fumox-core/src/config_writer.rs#L600-L720)
-- [app.js:370-420](file://crates/fumox-server/static/app.js#L370-L420)
+- [config_writer.rs:600-720](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L600-L720)
+- [app.js:370-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/static/app.js#L370-L420)
 
 ## Troubleshooting
 ### Editor Shows “Config Not Writable”
@@ -690,9 +690,9 @@ Actions:
 - Correct the TOML and restart.
 
 **Section sources**
-- [config_writer.rs:260-420](file://crates/fumox-core/src/config_writer.rs#L260-L420)
-- [config.rs:305-440](file://crates/fumox-core/src/config.rs#L305-L440)
-- [import_export.rs:201-420](file://crates/fumox-server/src/admin/handlers/import_export.rs#L201-L420)
+- [config_writer.rs:260-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs#L260-L420)
+- [config.rs:305-440](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs#L305-L440)
+- [import_export.rs:201-420](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs#L201-L420)
 
 ## Conclusion
 Fumox’s settings editor and import/export tools provide controlled, human-friendly administration over configuration and deployment state. The settings editor preserves TOML formatting and comments, validates results, and uses conservative persistence strategies to avoid losing concurrent edits or secrets. The import process favors safety over automation: existing rows are not overwritten, conflicts become warnings, and transactional failure restores the database to its prior state.

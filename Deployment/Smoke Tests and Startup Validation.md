@@ -2,15 +2,15 @@
 
 <cite>
 **Referenced Files in This Document**
-- [smoke-up.sh](file://scripts/smoke-up.sh)
-- [smoke-down.sh](file://scripts/smoke-down.sh)
-- [container-smoke.sh](file://scripts/container-smoke.sh)
-- [nginx-smoke.sh](file://scripts/nginx-smoke.sh)
-- [meow-controller-smoke.sh](file://scripts/meow-controller-smoke.sh)
-- [kube-coldstart-smoke.sh](file://scripts/kube-coldstart-smoke.sh)
-- [docker-compose.yml](file://docker-compose.yml)
-- [docker-compose.build.yml](file://docker-compose.build.yml)
-- [README.md](file://README.md)
+- [smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
+- [smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
+- [container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
+- [nginx-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh)
+- [meow-controller-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh)
+- [kube-coldstart-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh)
+- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
+- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
+- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
 </cite>
 
 ## Table of Contents
@@ -27,7 +27,7 @@
 
 ## Introduction
 
-This document explains the operational smoke tests located under `scripts/`. These scripts are lightweight, end-to-end validations rather than unit tests. They run the actual images or local builds against a real container runtime, compose environment, Podman/Kubernetes layout, or reverse proxy — whichever surface needs to be validated for that particular change.
+This document explains the operational smoke tests located under `scripts/`. These scripts are lightweight, end-to-end validations rather than unit tests. They run the actual images or local builds against a real container runtime, compose environment, Podman/Kubernetes layout, or reverse proxy, whichever surface needs to be validated for that particular change.
 
 The five main smoke checks cover:
 
@@ -66,11 +66,11 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [smoke-up.sh:1-20](file://scripts/smoke-up.sh#L1-L20)
-- [container-smoke.sh:1-18](file://scripts/container-smoke.sh#L1-L18)
-- [nginx-smoke.sh:1-18](file://scripts/nginx-smoke.sh#L1-L18)
-- [meow-controller-smoke.sh:1-20](file://scripts/meow-controller-smoke.sh#L1-L20)
-- [kube-coldstart-smoke.sh:1-25](file://scripts/kube-coldstart-smoke.sh#L1-L25)
+- [smoke-up.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L20)
+- [container-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L18)
+- [nginx-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L1-L18)
+- [meow-controller-smoke.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L20)
+- [kube-coldstart-smoke.sh:1-25](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L25)
 
 The repository keeps smoke logic together with build helpers, while production manifests live under `docker/`. Scripts operate relative to their parent directory and navigate back into the repository root before reading config files or building images.
 
@@ -88,14 +88,14 @@ The repository keeps smoke logic together with build helpers, while production m
 The compose definition pins published images by digest, ensuring reproducible builds across runs. The local build overlay swaps those pinned images for `localhost/fumox:local` / `localhost/fumox-meow:local`, enabling review of unpushed changes.
 
 **Section sources**
-- [smoke-up.sh:24-79](file://scripts/smoke-up.sh#L24-L79)
-- [smoke-up.sh:81-156](file://scripts/smoke-up.sh#L81-L156)
-- [container-smoke.sh:12-36](file://scripts/container-smoke.sh#L12-L36)
-- [nginx-smoke.sh:12-34](file://scripts/nginx-smoke.sh#L12-L34)
-- [meow-controller-smoke.sh:12-30](file://scripts/meow-controller-smoke.sh#L12-L30)
-- [docker-compose.yml:1-82](file://docker-compose.yml#L1-L82)
-- [docker-compose.build.yml:1-39](file://docker-compose.build.yml#L1-L39)
-- [README.md:6-41](file://README.md#L6-L41)
+- [smoke-up.sh:24-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L24-L79)
+- [smoke-up.sh:81-156](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L81-L156)
+- [container-smoke.sh:12-36](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L12-L36)
+- [nginx-smoke.sh:12-34](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L12-L34)
+- [meow-controller-smoke.sh:12-30](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L12-L30)
+- [docker-compose.yml:1-82](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L82)
+- [docker-compose.build.yml:1-39](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml#L1-L39)
+- [README.md:6-41](https://github.com/viktor45/fumox/blob/main/README.md#L6-L41)
 
 ## Core Components
 
@@ -110,18 +110,18 @@ Each smoke script focuses on one validation boundary:
 | `kube-coldstart-smoke.sh` | Both pods start over Podman Kube, server answers `/healthz`, probe reaches running state, and neither container restarts during schema initialization. | Local loopback port `8080`; Podman volumes named with the process ID suffix. |
 
 **Section sources**
-- [smoke-up.sh:24-79](file://scripts/smoke-up.sh#L24-L79)
-- [smoke-up.sh:232-287](file://scripts/smoke-up.sh#L232-L287)
-- [container-smoke.sh:1-18](file://scripts/container-smoke.sh#L1-L18)
-- [container-smoke.sh:38-76](file://scripts/container-smoke.sh#L38-L76)
-- [container-smoke.sh:78-128](file://scripts/container-smoke.sh#L78-L128)
-- [nginx-smoke.sh:1-18](file://scripts/nginx-smoke.sh#L1-L18)
-- [nginx-smoke.sh:40-149](file://scripts/nginx-smoke.sh#L40-L149)
-- [meow-controller-smoke.sh:1-20](file://scripts/meow-controller-smoke.sh#L1-L20)
-- [meow-controller-smoke.sh:32-120](file://scripts/meow-controller-smoke.sh#L32-L120)
-- [kube-coldstart-smoke.sh:1-25](file://scripts/kube-coldstart-smoke.sh#L1-L25)
-- [kube-coldstart-smoke.sh:27-82](file://scripts/kube-coldstart-smoke.sh#L27-L82)
-- [kube-coldstart-smoke.sh:84-136](file://scripts/kube-coldstart-smoke.sh#L84-L136)
+- [smoke-up.sh:24-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L24-L79)
+- [smoke-up.sh:232-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L232-L287)
+- [container-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L18)
+- [container-smoke.sh:38-76](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L38-L76)
+- [container-smoke.sh:78-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L78-L128)
+- [nginx-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L1-L18)
+- [nginx-smoke.sh:40-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L40-L149)
+- [meow-controller-smoke.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L20)
+- [meow-controller-smoke.sh:32-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L32-L120)
+- [kube-coldstart-smoke.sh:1-25](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L25)
+- [kube-coldstart-smoke.sh:27-82](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L27-L82)
+- [kube-coldstart-smoke.sh:84-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L84-L136)
 
 ## Architecture Overview
 
@@ -178,9 +178,9 @@ The smoke stand is deliberately isolated:
 - Tear-down is automatic on failure, but volumes are preserved by default so repeated investigations can still inspect the database or exchanged configuration.
 
 **Diagram sources**
-- [smoke-up.sh:24-79](file://scripts/smoke-up.sh#L24-L79)
-- [docker-compose.yml:84-200](file://docker-compose.yml#L84-L200)
-- [docker-compose.yml:201-272](file://docker-compose.yml#L201-L272)
+- [smoke-up.sh:24-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L24-L79)
+- [docker-compose.yml:84-200](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L84-L200)
+- [docker-compose.yml:201-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L272)
 
 ## Detailed Component Analysis
 
@@ -232,12 +232,12 @@ Smoke stand is up:
 It also prints either a file path to each generated token or its value when `--show-token` is used.
 
 **Section sources**
-- [smoke-up.sh:1-19](file://scripts/smoke-up.sh#L1-L19)
-- [smoke-up.sh:24-79](file://scripts/smoke-up.sh#L24-L79)
-- [smoke-up.sh:81-156](file://scripts/smoke-up.sh#L81-L156)
-- [smoke-up.sh:158-200](file://scripts/smoke-up.sh#L158-L200)
-- [smoke-up.sh:201-287](file://scripts/smoke-up.sh#L201-L287)
-- [docker-compose.yml:84-200](file://docker-compose.yml#L84-L200)
+- [smoke-up.sh:1-19](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L1-L19)
+- [smoke-up.sh:24-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L24-L79)
+- [smoke-up.sh:81-156](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L81-L156)
+- [smoke-up.sh:158-200](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L158-L200)
+- [smoke-up.sh:201-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L201-L287)
+- [docker-compose.yml:84-200](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L84-L200)
 
 ### Container-Readiness Smoke Test
 
@@ -274,8 +274,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [container-smoke.sh:1-18](file://scripts/container-smoke.sh#L1-L18)
-- [container-smoke.sh:38-128](file://scripts/container-smoke.sh#L38-L128)
+- [container-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L18)
+- [container-smoke.sh:38-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L38-L128)
 
 #### Expected Response Codes and Artifacts
 
@@ -295,10 +295,10 @@ flowchart TD
 - Diagnostic output includes the failed container’s logs.
 
 **Section sources**
-- [container-smoke.sh:1-18](file://scripts/container-smoke.sh#L1-L18)
-- [container-smoke.sh:19-36](file://scripts/container-smoke.sh#L19-L36)
-- [container-smoke.sh:38-76](file://scripts/container-smoke.sh#L38-L76)
-- [container-smoke.sh:78-128](file://scripts/container-smoke.sh#L78-L128)
+- [container-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L1-L18)
+- [container-smoke.sh:19-36](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L19-L36)
+- [container-smoke.sh:38-76](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L38-L76)
+- [container-smoke.sh:78-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L78-L128)
 
 ### Nginx Reverse-Proxy Smoke Test
 
@@ -307,7 +307,7 @@ flowchart TD
 1. Configuration passes `nginx -t`.
 2. `.well-known/acme-challenge/` on port 80 serves a plain response rather than redirecting to HTTPS.
 3. All other HTTP paths, including `/sub?x=1`, return a 301 redirect to HTTPS.
-4. TLS handshake succeeds on port 443 even when the upstream is absent; the expected HTTP result from the upstream request is intentionally irrelevant — the TLS layer itself must pass.
+4. TLS handshake succeeds on port 443 even when the upstream is absent; the expected HTTP result from the upstream request is intentionally irrelevant, since the TLS layer itself must pass.
 5. Raw export tokens never appear in the nginx access log.
 6. Replacing the certificate and sending SIGHUP reloads the new certificate.
 
@@ -336,8 +336,8 @@ sequenceDiagram
 ```
 
 **Diagram sources**
-- [nginx-smoke.sh:1-18](file://scripts/nginx-smoke.sh#L1-L18)
-- [nginx-smoke.sh:40-149](file://scripts/nginx-smoke.sh#L40-L149)
+- [nginx-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L1-L18)
+- [nginx-smoke.sh:40-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L40-L149)
 
 #### Supported Behavior
 
@@ -359,9 +359,9 @@ Typically 15–45 seconds after the image exists, dominated by container startup
 - The refreshed certificate has the same SHA-256 fingerprint as the original, meaning the reload did not take effect.
 
 **Section sources**
-- [nginx-smoke.sh:1-18](file://scripts/nginx-smoke.sh#L1-L18)
-- [nginx-smoke.sh:36-47](file://scripts/nginx-smoke.sh#L36-L47)
-- [nginx-smoke.sh:49-149](file://scripts/nginx-smoke.sh#L49-L149)
+- [nginx-smoke.sh:1-18](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L1-L18)
+- [nginx-smoke.sh:36-47](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L36-L47)
+- [nginx-smoke.sh:49-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L49-L149)
 
 ### Meow Controller Smoke Test
 
@@ -399,8 +399,8 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [meow-controller-smoke.sh:1-20](file://scripts/meow-controller-smoke.sh#L1-L20)
-- [meow-controller-smoke.sh:32-120](file://scripts/meow-controller-smoke.sh#L32-L120)
+- [meow-controller-smoke.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L20)
+- [meow-controller-smoke.sh:32-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L32-L120)
 
 #### Typical Duration
 
@@ -411,9 +411,9 @@ The worst case is around 60 seconds because the controller comes up asynchronous
 If the unauthenticated case succeeds, the script immediately reports it as a security failure. On delay-related problems, the script inspects whether the container remained alive or died unexpectedly.
 
 **Section sources**
-- [meow-controller-smoke.sh:1-20](file://scripts/meow-controller-smoke.sh#L1-L20)
-- [meow-controller-smoke.sh:32-67](file://scripts/meow-controller-smoke.sh#L32-L67)
-- [meow-controller-smoke.sh:69-120](file://scripts/meow-controller-smoke.sh#L69-L120)
+- [meow-controller-smoke.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L20)
+- [meow-controller-smoke.sh:32-67](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L32-L67)
+- [meow-controller-smoke.sh:69-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L69-L120)
 
 ### Kubernetes Cold-Start Smoke Test
 
@@ -446,9 +446,9 @@ flowchart TD
 ```
 
 **Diagram sources**
-- [kube-coldstart-smoke.sh:1-25](file://scripts/kube-coldstart-smoke.sh#L1-L25)
-- [kube-coldstart-smoke.sh:27-82](file://scripts/kube-coldstart-smoke.sh#L27-L82)
-- [kube-coldstart-smoke.sh:84-136](file://scripts/kube-coldstart-smoke.sh#L84-L136)
+- [kube-coldstart-smoke.sh:1-25](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L25)
+- [kube-coldstart-smoke.sh:27-82](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L27-L82)
+- [kube-coldstart-smoke.sh:84-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L84-L136)
 
 #### Important Precondition
 
@@ -469,9 +469,9 @@ A failure prints:
 This makes startup failures easier to diagnose than a bare timeout.
 
 **Section sources**
-- [kube-coldstart-smoke.sh:1-25](file://scripts/kube-coldstart-smoke.sh#L1-L25)
-- [kube-coldstart-smoke.sh:27-82](file://scripts/kube-coldstart-smoke.sh#L27-L82)
-- [kube-coldstart-smoke.sh:84-136](file://scripts/kube-coldstart-smoke.sh#L84-L136)
+- [kube-coldstart-smoke.sh:1-25](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L1-L25)
+- [kube-coldstart-smoke.sh:27-82](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L27-L82)
+- [kube-coldstart-smoke.sh:84-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L84-L136)
 
 ## Dependency Analysis
 
@@ -498,11 +498,11 @@ graph LR
 ```
 
 **Diagram sources**
-- [smoke-up.sh:24-79](file://scripts/smoke-up.sh#L24-L79)
-- [container-smoke.sh:12-36](file://scripts/container-smoke.sh#L12-L36)
-- [nginx-smoke.sh:12-34](file://scripts/nginx-smoke.sh#L12-L34)
-- [meow-controller-smoke.sh:12-30](file://scripts/meow-controller-smoke.sh#L12-L30)
-- [kube-coldstart-smoke.sh:27-44](file://scripts/kube-coldstart-smoke.sh#L27-L44)
+- [smoke-up.sh:24-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L24-L79)
+- [container-smoke.sh:12-36](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L12-L36)
+- [nginx-smoke.sh:12-34](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L12-L34)
+- [meow-controller-smoke.sh:12-30](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L12-L30)
+- [kube-coldstart-smoke.sh:27-44](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L27-L44)
 
 ### Composed Stack Relationships
 
@@ -518,13 +518,13 @@ flowchart LR
 ```
 
 **Diagram sources**
-- [docker-compose.yml:84-272](file://docker-compose.yml#L84-L272)
+- [docker-compose.yml:84-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L84-L272)
 
 The key observation for smoke testing is that the controller is intentionally internal to the compose network and secured by a bearer token. The smoke test validates this contract by directly starting meow alone for its own security-focused check, while the full-stack smoke stands verify the broader service interactions indirectly through health, logs, and restart stability.
 
 **Section sources**
-- [docker-compose.yml:1-82](file://docker-compose.yml#L1-L82)
-- [docker-compose.yml:84-272](file://docker-compose.yml#L84-L272)
+- [docker-compose.yml:1-82](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L1-L82)
+- [docker-compose.yml:84-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L84-L272)
 
 ## Performance Considerations
 
@@ -540,9 +540,9 @@ The key observation for smoke testing is that the controller is intentionally in
 The compose healthcheck and smoke timeouts are intentionally generous to tolerate slow disks, virtualized filesystems, and cold caches. However, long-running hangs are still guarded by explicit deadlines and per-request curl connect/transfer timeouts.
 
 **Section sources**
-- [docker-compose.yml:128-168](file://docker-compose.yml#L128-L168)
-- [smoke-up.sh:201-287](file://scripts/smoke-up.sh#L201-L287)
-- [README.md:43-68](file://README.md#L43-L68)
+- [docker-compose.yml:128-168](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L128-L168)
+- [smoke-up.sh:201-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L201-L287)
+- [README.md:43-68](https://github.com/viktor45/fumox/blob/main/README.md#L43-L68)
 
 ## Troubleshooting Guide
 
@@ -576,9 +576,9 @@ The compose healthcheck and smoke timeouts are intentionally generous to tolerat
 - Set a custom `FUMOX_MEOW__TEST_URL` if the default GCP probe target is blocked locally or regionally.
 
 **Section sources**
-- [README.md:43-68](file://README.md#L43-L68)
-- [docker-compose.yml:201-272](file://docker-compose.yml#L201-L272)
-- [smoke-up.sh:267-287](file://scripts/smoke-up.sh#L267-L287)
+- [README.md:43-68](https://github.com/viktor45/fumox/blob/main/README.md#L43-L68)
+- [docker-compose.yml:201-272](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L272)
+- [smoke-up.sh:267-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L267-L287)
 
 ### False-Negative: Slow Upstreams During Health Checking
 
@@ -599,9 +599,9 @@ Health checks in `smoke-up.sh` use short connect and transfer timeouts, retry wi
 - For Kubernetes cold-start checks, adjust `FUMOX_TIMEOUT` only when you understand that a longer startup is expected on your platform.
 
 **Section sources**
-- [smoke-up.sh:232-287](file://scripts/smoke-up.sh#L232-L287)
-- [container-smoke.sh:54-76](file://scripts/container-smoke.sh#L54-L76)
-- [kube-coldstart-smoke.sh:96-120](file://scripts/kube-coldstart-smoke.sh#L96-L120)
+- [smoke-up.sh:232-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L232-L287)
+- [container-smoke.sh:54-76](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L54-L76)
+- [kube-coldstart-smoke.sh:96-120](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L96-L120)
 
 ### False-Negative: DNS Latency
 
@@ -618,9 +618,9 @@ Health checks in `smoke-up.sh` use short connect and transfer timeouts, retry wi
 - Confirm whether the delay happens before or after `up` completes.
 
 **Section sources**
-- [smoke-up.sh:69-79](file://scripts/smoke-up.sh#L69-L79)
-- [container-smoke.sh:43-76](file://scripts/container-smoke.sh#L43-L76)
-- [nginx-smoke.sh:75-98](file://scripts/nginx-smoke.sh#L75-L98)
+- [smoke-up.sh:69-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L69-L79)
+- [container-smoke.sh:43-76](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L43-L76)
+- [nginx-smoke.sh:75-98](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L75-L98)
 
 ### False-Negative: Port Conflicts
 
@@ -651,9 +651,9 @@ scripts/smoke-down.sh
 Use `SMOKE_PROJECT=fumox-smoke-run2` when isolating parallel runs. Volumes and projects are matched by name, so mistyped values are rejected for dangerous teardown operations.
 
 **Section sources**
-- [smoke-up.sh:47-79](file://scripts/smoke-up.sh#L47-L79)
-- [smoke-up.sh:117-156](file://scripts/smoke-up.sh#L117-L156)
-- [smoke-down.sh:15-47](file://scripts/smoke-down.sh#L15-L47)
+- [smoke-up.sh:47-79](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L47-L79)
+- [smoke-up.sh:117-156](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L117-L156)
+- [smoke-down.sh:15-47](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L15-L47)
 
 ### False-Negative: Temporary Network Errors During Health Checking
 
@@ -665,15 +665,15 @@ Use `SMOKE_PROJECT=fumox-smoke-run2` when isolating parallel runs. Volumes and p
 
 **Interpretation:**
 
-Empty output means no response was returned at all — possibly a missing tool, unreachable URL, or dead host. A numeric HTTP code means a response was received but not the expected status.
+Empty output means no response was returned at all, possibly a missing tool, unreachable URL, or dead host. A numeric HTTP code means a response was received but not the expected status.
 
 **Recommended Action:**
 
 Re-run after confirming network connectivity. For transient issues, retries are safer than permanently raising global timeouts.
 
 **Section sources**
-- [smoke-up.sh:232-287](file://scripts/smoke-up.sh#L232-L287)
-- [container-smoke.sh:54-76](file://scripts/container-smoke.sh#L54-L76)
+- [smoke-up.sh:232-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L232-L287)
+- [container-smoke.sh:54-76](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L54-L76)
 
 ### False-Negative: Flaky Probe Samples
 
@@ -694,9 +694,9 @@ The meow-rs backoff warning is intentionally soft. It does not fail the smoke te
 - Investigate compose networking or firewall policies if the probe cannot reach the controller internally.
 
 **Section sources**
-- [docker-compose.yml:228-247](file://docker-compose.yml#L228-L247)
-- [smoke-up.sh:267-287](file://scripts/smoke-up.sh#L267-L287)
-- [meow-controller-smoke.sh:1-20](file://scripts/meow-controller-smoke.sh#L1-L20)
+- [docker-compose.yml:228-247](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L228-L247)
+- [smoke-up.sh:267-287](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L267-L287)
+- [meow-controller-smoke.sh:1-20](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L1-L20)
 
 ## Extending Smoke Checks
 
@@ -722,7 +722,7 @@ When extending smoke checks to custom profiles, pipelines, or third-party proxy 
 
 ### Integrating With CI
 
-A robust pipeline should execute smoke checks in increasing scope:
+A pipeline should execute smoke checks in increasing scope:
 
 | Stage | Script | Reason |
 |---|---|---|
@@ -745,9 +745,9 @@ Do not treat inbound feeds as trusted:
 - Report feed retrieval failures distinctly from application startup failures.
 
 **Section sources**
-- [docker-compose.yml:128-168](file://docker-compose.yml#L128-L168)
-- [docker-compose.yml:201-247](file://docker-compose.yml#L201-L247)
-- [README.md:70-101](file://README.md#L70-L101)
+- [docker-compose.yml:128-168](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L128-L168)
+- [docker-compose.yml:201-247](https://github.com/viktor45/fumox/blob/main/docker-compose.yml#L201-L247)
+- [README.md:70-101](https://github.com/viktor45/fumox/blob/main/README.md#L70-L101)
 
 ## How to Run Locally
 
@@ -796,10 +796,10 @@ To also delete disposable volumes:
 ```
 
 **Section sources**
-- [smoke-up.sh:4-19](file://scripts/smoke-up.sh#L4-L19)
-- [smoke-up.sh:288-339](file://scripts/smoke-up.sh#L288-L339)
-- [smoke-down.sh:1-36](file://scripts/smoke-down.sh#L1-L36)
-- [smoke-down.sh:38-134](file://scripts/smoke-down.sh#L38-L134)
+- [smoke-up.sh:4-19](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L4-L19)
+- [smoke-up.sh:288-339](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L288-L339)
+- [smoke-down.sh:1-36](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L1-L36)
+- [smoke-down.sh:38-134](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh#L38-L134)
 
 ### Validate the Server Runtime Image
 
@@ -821,7 +821,7 @@ Or pass the image as a positional argument:
 ```
 
 **Section sources**
-- [container-smoke.sh:6-28](file://scripts/container-smoke.sh#L6-L28)
+- [container-smoke.sh:6-28](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L6-L28)
 
 ### Validate the Nginx TLS Front
 
@@ -837,7 +837,7 @@ FUMOX_NGINX_IMAGE=myregistry.example.local/fumox-nginx:local \
 ```
 
 **Section sources**
-- [nginx-smoke.sh:6-34](file://scripts/nginx-smoke.sh#L6-L34)
+- [nginx-smoke.sh:6-34](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L6-L34)
 
 ### Validate the Meow Controller Security Model
 
@@ -853,7 +853,7 @@ FUMOX_MEOW_IMAGE=myregistry.example.local/fumox-meow:local \
 ```
 
 **Section sources**
-- [meow-controller-smoke.sh:6-30](file://scripts/meow-controller-smoke.sh#L6-L30)
+- [meow-controller-smoke.sh:6-30](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L6-L30)
 
 ### Validate Podman-Kubernetes Cold Start
 
@@ -871,7 +871,7 @@ FUMOX_TIMEOUT=600 \
 ```
 
 **Section sources**
-- [kube-coldstart-smoke.sh:6-25](file://scripts/kube-coldstart-smoke.sh#L6-L25)
+- [kube-coldstart-smoke.sh:6-25](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L6-L25)
 
 ## Interpreting Output
 
@@ -911,11 +911,11 @@ When diagnosing, look for:
 - Whether a transient 502 or timeout was interpreted as a legitimate protocol failure.
 
 **Section sources**
-- [smoke-up.sh:288-339](file://scripts/smoke-up.sh#L288-L339)
-- [container-smoke.sh:78-128](file://scripts/container-smoke.sh#L78-L128)
-- [nginx-smoke.sh:49-149](file://scripts/nginx-smoke.sh#L49-L149)
-- [meow-controller-smoke.sh:32-120](file://scripts/meow-controller-smoke.sh#L32-L120)
-- [kube-coldstart-smoke.sh:84-136](file://scripts/kube-coldstart-smoke.sh#L84-L136)
+- [smoke-up.sh:288-339](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh#L288-L339)
+- [container-smoke.sh:78-128](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh#L78-L128)
+- [nginx-smoke.sh:49-149](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh#L49-L149)
+- [meow-controller-smoke.sh:32-120](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh#L32-L120)
+- [kube-coldstart-smoke.sh:84-136](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh#L84-L136)
 
 ## Conclusion
 
