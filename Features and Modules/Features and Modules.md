@@ -1,27 +1,5 @@
 # Features and Modules
 
-<cite>
-**Referenced Files in This Document**
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
-- [crates/fumox-core/src/parsers/ss.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs)
-- [crates/fumox-core/src/parsers/uri.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs)
-- [crates/fumox-core/src/parsers/vmess.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs)
-- [crates/fumox-core/src/formats/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/mod.rs)
-- [crates/fumox-core/src/geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
-- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [crates/fumox-server/src/fetcher.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/fetcher.rs)
-- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
-- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
-- [crates/fumox-server/src/admin/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
-- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
-- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

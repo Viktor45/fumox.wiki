@@ -1,17 +1,5 @@
 # API Reference
 
-<cite>
-**Referenced Files in This Document**
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
-- [alive_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs)
-- [admin/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
-- [admin/auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
-- [admin/handlers/probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/probe.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Listeners and Security Model](#listeners-and-security-model)

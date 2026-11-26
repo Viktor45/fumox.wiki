@@ -1,25 +1,5 @@
 # Database Schema Overview
 
-<cite>
-**Referenced Files in This Document**   
-- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
-- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [bootstrap.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/bootstrap.rs)
-- [sqlite_guard.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/sqlite_guard.rs)
-- [mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/mod.rs)
-- [sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
-- [profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/profiles.rs)
-- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-- [probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs)
-- [fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
-- [retention.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/retention.rs)
-- [0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
-- [0002_probe_requests.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0002_probe_requests.sql)
-- [0005_ladder.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0005_ladder.sql)
-- [0019_sources_access_token.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0019_sources_access_token.sql)
-- [0022_proxies_speed_trace.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0022_proxies_speed_trace.sql)
-</cite>
-
 ## Table of Contents
 1. Introduction
 2. Project Structure

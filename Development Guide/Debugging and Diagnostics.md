@@ -1,24 +1,5 @@
 # Debugging and Diagnostics
 
-<cite>
-**Referenced Files in This Document**
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/logging.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs)
-- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
-- [crates/fumox-core/src/repo/proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-- [crates/fumox-core/src/repo/sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
-- [crates/fumox-core/src/geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
-- [crates/fumox-server/src/scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
-- [crates/fumox-server/src/events.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/events.rs)
-- [crates/fumox-server/src/ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/ingest.rs)
-- [crates/fumox-server/src/serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
-- [crates/fumox-server/src/admin/handlers/logs.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs)
-- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture for Diagnostics](#system-architecture-for-diagnostics)

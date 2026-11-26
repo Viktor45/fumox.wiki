@@ -1,26 +1,5 @@
 # Release and Contribution Workflow
 
-<cite>
-**Referenced Files in This Document**
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
-- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
-- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
-- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
-- [.github/dependabot.yml](https://github.com/viktor45/fumox/blob/main/.github/dependabot.yml)
-- [.github/workflows/ci.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml)
-- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
-- [.github/pull_request_template.md](https://github.com/viktor45/fumox/blob/main/.github/pull_request_template.md)
-- [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
-- [crates/fumox-core/src/formats/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/clash.rs)
-- [crates/fumox-core/src/formats/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/formats/singbox.rs)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
-- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
-- [locales/en.toml](https://github.com/viktor45/fumox/blob/main/locales/en.toml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

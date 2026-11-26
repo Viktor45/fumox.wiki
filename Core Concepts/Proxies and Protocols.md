@@ -1,18 +1,5 @@
 # Proxies and Protocols
 
-<cite>
-**Referenced Files in This Document**
-- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
-- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [parsers/mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/mod.rs)
-- [parsers/uri.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/uri.rs)
-- [parsers/vmess.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/vmess.rs)
-- [parsers/ss.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/ss.rs)
-- [parsers/clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/clash.rs)
-- [parsers/singbox.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/parsers/singbox.rs)
-- [tls.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/tls.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

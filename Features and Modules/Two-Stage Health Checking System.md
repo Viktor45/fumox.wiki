@@ -1,24 +1,5 @@
 # Two-Stage Health Checking System
 
-<cite>
-**Referenced Files in This Document**
-- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
-- [meow.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/meow.rs)
-- [t1.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/t1.rs)
-- [clash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/clash.rs)
-- [speed.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/speed.rs)
-- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
-- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [probe.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/probe.rs)
-- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-- [app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [meow-controller-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh)
-- [probe handler](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/probe.rs)
-- [probe.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/probe.html)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Architecture](#system-architecture)

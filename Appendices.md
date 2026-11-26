@@ -1,31 +1,5 @@
 # Appendices
 
-<cite>
-**Referenced Files in This Document**   
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [cliff.toml](https://github.com/viktor45/fumox/blob/main/cliff.toml)
-- [.github/workflows/ci.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml)
-- [.github/workflows/docker.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker.yml)
-- [.github/workflows/cleanup-ghcr.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/cleanup-ghcr.yml)
-- [.github/workflows/docker-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/docker-meow.yml)
-- [.github/workflows/update-meow.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/update-meow.yml)
-- [scripts/image-release.sh](https://github.com/viktor45/fumox/blob/main/scripts/image-release.sh)
-- [scripts/release-tags.py](https://github.com/viktor45/fumox/blob/main/scripts/release-tags.py)
-- [scripts/make-changelog.py](https://github.com/viktor45/fumox/blob/main/scripts/make-changelog.py)
-- [scripts/cleanup-ghcr.sh](https://github.com/viktor45/fumox/blob/main/scripts/cleanup-ghcr.sh)
-- [scripts/tests/image-release.test.py](https://github.com/viktor45/fumox/blob/main/scripts/tests/image-release.test.py)
-- [scripts/tests/cleanup-ghcr.test.sh](https://github.com/viktor45/fumox/blob/main/scripts/tests/cleanup-ghcr.test.sh)
-- [crates/fumox-core/src/db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
-- [crates/fumox-core/examples/repair_migration_checksums.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/examples/repair_migration_checksums.rs)
-- [crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
-- [crates/fumox-core/migrations/0001_initial.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0001_initial.sql)
-- [docker/quadlet/fumox.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example)
-- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Version Migration Guide](#version-migration-guide)

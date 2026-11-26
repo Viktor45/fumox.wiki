@@ -1,17 +1,5 @@
 # Geo Enrichment and MaxMind Integration
 
-<cite>
-**Referenced Files in This Document**
-- [geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
-- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
-- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [proxy repo](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
-- [geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
-- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [scheduler.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/scheduler.rs)
-</cite>
-
 ## Table of Contents
 
 1. [Introduction](#introduction)

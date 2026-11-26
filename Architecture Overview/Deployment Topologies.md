@@ -1,20 +1,5 @@
 # Deployment Topologies
 
-<cite>
-**Referenced Files in This Document**
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
-- [docker/quadlet/fumox-worker.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod)
-- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
-- [docker/quadlet/fumox-meow.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume)
-- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
-- [docker/kube/fumox.kube](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube)
-- [docker/nginx/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile)
-- [docker/nginx/templates/default.conf.template](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template)
-- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
-</cite>
-
 ## Table of Contents
 1. Introduction
 2. Project Structure and Published Artifacts

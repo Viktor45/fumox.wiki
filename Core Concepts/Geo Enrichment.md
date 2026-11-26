@@ -1,21 +1,5 @@
 # Geo Enrichment
 
-<cite>
-**Referenced Files in This Document**   
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [repair-geo-stamps.sh](https://github.com/viktor45/fumox/blob/main/scripts/repair-geo-stamps.sh)
-- [lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
-- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
-- [db.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/db.rs)
-- [geo.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/geo.rs)
-- [0012_proxies_geo_attempts.sql](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/migrations/0012_proxies_geo_attempts.sql)
-- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
-- [geo_backfill.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_backfill.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

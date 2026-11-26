@@ -1,24 +1,5 @@
 # Testing Strategy
 
-<cite>
-**Referenced Files in This Document **
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
-- [crates/fumox-core/tests/migration_repair.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/migration_repair.rs)
-- [crates/fumox-core/tests/probe_write_guard.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/probe_write_guard.rs)
-- [crates/fumox-core/tests/fixtures/singbox-config.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json)
-- [crates/fumox-core/tests/fixtures/singbox-share.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json)
-- [crates/fumox-probe/src/main_tests.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main_tests.rs)
-- [crates/fumox-server/src/test_support.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/test_support.rs)
-- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
-- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
-- [scripts/smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

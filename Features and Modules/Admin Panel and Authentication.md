@@ -1,20 +1,5 @@
 # Admin Panel and Authentication
 
-<cite>
-**Referenced Files in This Document **
-- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
-- [mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
-- [auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
-- [security.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs)
-- [flash.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/flash.rs)
-- [i18n.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/i18n.rs)
-- [theme.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/theme.rs)
-- [presentation.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/presentation.rs)
-- [en.toml](https://github.com/viktor45/fumox/blob/main/locales/en.toml)
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

@@ -1,13 +1,5 @@
 # Public Export Endpoints
 
-<cite>
-**Referenced Files in This Document **
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
-- [alive_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/alive_export.rs)
-- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Endpoints at a Glance](#endpoints-at-a-glance)

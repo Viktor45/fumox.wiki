@@ -1,21 +1,5 @@
 # Docker Compose
 
-<cite>
-**Referenced Files in This Document **
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
-- [README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
-- [Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
-- [config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
-- [entrypoint.sh](https://github.com/viktor45/fumox/blob/main/docker/meow/entrypoint.sh)
-- [resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
-- [smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
-- [smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
-- [geo_download.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/geo_download.rs)
-- [app.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/reference/app.toml)
-- [serve.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/serve.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

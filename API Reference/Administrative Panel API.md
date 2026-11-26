@@ -1,20 +1,5 @@
 # Administrative Panel API
 
-<cite>
-**Referenced Files in This Document**
-- [main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [mod.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/mod.rs)
-- [auth.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/auth.rs)
-- [security.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/security.rs)
-- [sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/sources.rs)
-- [profiles.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/profiles.rs)
-- [settings.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs)
-- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs)
-- [logs.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/logs.rs)
-- [import_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs)
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

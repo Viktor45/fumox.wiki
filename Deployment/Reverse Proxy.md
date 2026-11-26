@@ -1,17 +1,5 @@
 # Reverse Proxy
 
-<cite>
-**Referenced Files in This Document **
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
-- [docker/nginx/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/nginx/Dockerfile)
-- [docker/nginx/nginx.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf)
-- [docker/nginx/templates/default.conf.template](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template)
-- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
-- [docker/nginx/resolver-podman.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

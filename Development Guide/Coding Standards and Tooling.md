@@ -1,23 +1,5 @@
 # Coding Standards and Tooling
 
-<cite>
-**Referenced Files in This Document**
-- [rustfmt.toml](https://github.com/viktor45/fumox/blob/main/rustfmt.toml)
-- [.cargo/audit.toml](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml)
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [.github/workflows/ci.yml](https://github.com/viktor45/fumox/blob/main/.github/workflows/ci.yml)
-- [crates/fumox-core/src/error.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/error.rs)
-- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
-- [crates/fumox-core/src/logging.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/logging.rs)
-- [crates/fumox-core/src/models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [crates/fumox-core/src/repo/proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-- [crates/fumox-core/src/repo/sources.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/sources.rs)
-- [crates/fumox-core/src/repo/fetch_log.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/fetch_log.rs)
-- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

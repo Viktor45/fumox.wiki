@@ -1,13 +1,5 @@
 # Kubernetes
 
-<cite>
-**Referenced Files in This Document**
-- [fumox.kube](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox.kube)
-- [fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [docker README](https://github.com/viktor45/fumox/blob/main/docker/README.md)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

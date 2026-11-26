@@ -1,17 +1,5 @@
 # Technology Stack and Design Decisions
 
-<cite>
-**Referenced Files in This Document **
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [audit.toml](https://github.com/viktor45/fumox/blob/main/.cargo/audit.toml)
-- [rustfmt.toml](https://github.com/viktor45/fumox/blob/main/rustfmt.toml)
-- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
-- [Crate: fumox-server Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
-- [Crate: fumox-core Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
-- [Crate: fumox-probe Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

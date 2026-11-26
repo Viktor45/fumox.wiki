@@ -1,21 +1,5 @@
 # Workspace Structure and Build Targets
 
-<cite>
-**Referenced Files in This Document**
-- [Cargo.toml](https://github.com/viktor45/fumox/blob/main/Cargo.toml)
-- [Cargo.lock](https://github.com/viktor45/fumox/blob/main/Cargo.lock)
-- [crates/fumox-core/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/Cargo.toml)
-- [crates/fumox-server/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/Cargo.toml)
-- [crates/fumox-probe/Cargo.toml](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/Cargo.toml)
-- [crates/fumox-core/src/lib.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/lib.rs)
-- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [crates/fumox-probe/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-probe/src/main.rs)
-- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
-- [scripts/tests/smoke-up.test.sh](https://github.com/viktor45/fumox/blob/main/scripts/tests/smoke-up.test.sh)
-- [crates/fumox-core/tests/fixtures/singbox-config.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-config.json)
-- [crates/fumox-core/tests/fixtures/singbox-share.json](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/tests/fixtures/singbox-share.json)
-</cite>
-
 ## Table of Contents
 1. Introduction
 2. Project Structure

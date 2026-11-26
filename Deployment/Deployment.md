@@ -1,37 +1,5 @@
 # Deployment
 
-<cite>
-**Referenced Files in This Document**
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [Dockerfile](https://github.com/viktor45/fumox/blob/main/Dockerfile)
-- [docker/README.md](https://github.com/viktor45/fumox/blob/main/docker/README.md)
-- [docker/nginx/nginx.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/nginx.conf)
-- [docker/nginx/templates/default.conf.template](https://github.com/viktor45/fumox/blob/main/docker/nginx/templates/default.conf.template)
-- [docker/nginx/resolver-compose.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-compose.conf)
-- [docker/nginx/resolver-podman.conf](https://github.com/viktor45/fumox/blob/main/docker/nginx/resolver-podman.conf)
-- [docker/meow/config.yaml.template](https://github.com/viktor45/fumox/blob/main/docker/meow/config.yaml.template)
-- [docker/meow/Dockerfile](https://github.com/viktor45/fumox/blob/main/docker/meow/Dockerfile)
-- [docker/quadlet/fumox.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.pod)
-- [docker/quadlet/fumox-worker.pod](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-worker.pod)
-- [docker/quadlet/fumox.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox.env.example)
-- [docker/quadlet/fumox-admin.env.example](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-admin.env.example)
-- [docker/quadlet/fumox-server.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-server.container)
-- [docker/quadlet/fumox-probe.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-probe.container)
-- [docker/quadlet/fumox-meow.container](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.container)
-- [docker/quadlet/fumox-data.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-data.volume)
-- [docker/quadlet/fumox-geo.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-geo.volume)
-- [docker/quadlet/fumox-meow.volume](https://github.com/viktor45/fumox/blob/main/docker/quadlet/fumox-meow.volume)
-- [docker/kube/fumox-pod.yaml](https://github.com/viktor45/fumox/blob/main/docker/kube/fumox-pod.yaml)
-- [crates/fumox-server/src/main.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/main.rs)
-- [scripts/smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
-- [scripts/container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
-- [scripts/nginx-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh)
-- [scripts/kube-coldstart-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh)
-- [scripts/meow-controller-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Deployment Environments](#deployment-environments)

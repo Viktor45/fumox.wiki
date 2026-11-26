@@ -1,12 +1,5 @@
 # Configuration Reference
 
-<cite>
-**Referenced Files in This Document **
-- [config/app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
-- [crates/fumox-core/src/config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
-- [crates/fumox-core/src/config_writer.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Configuration File and Resolution Order](#configuration-file-and-resolution-order)

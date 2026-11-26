@@ -1,13 +1,5 @@
 # Getting Started
 
-<cite>
-**Referenced Files in This Document**
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [config/app.toml](https://github.com/viktor45/fumox/blob/main/config/app.toml)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [What Fumox Does](#what-fumox-does)

@@ -1,18 +1,5 @@
 # Smoke Tests and Startup Validation
 
-<cite>
-**Referenced Files in This Document**
-- [smoke-up.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-up.sh)
-- [smoke-down.sh](https://github.com/viktor45/fumox/blob/main/scripts/smoke-down.sh)
-- [container-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/container-smoke.sh)
-- [nginx-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/nginx-smoke.sh)
-- [meow-controller-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/meow-controller-smoke.sh)
-- [kube-coldstart-smoke.sh](https://github.com/viktor45/fumox/blob/main/scripts/kube-coldstart-smoke.sh)
-- [docker-compose.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.yml)
-- [docker-compose.build.yml](https://github.com/viktor45/fumox/blob/main/docker-compose.build.yml)
-- [README.md](https://github.com/viktor45/fumox/blob/main/README.md)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

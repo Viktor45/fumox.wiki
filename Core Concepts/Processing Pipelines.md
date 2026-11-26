@@ -1,17 +1,5 @@
 # Processing Pipelines
 
-<cite>
-**Referenced Files in This Document**
-- [pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/pipeline.rs)
-- [pipeline_editor.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/pipeline_editor.rs)
-- [handlers/pipeline.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/pipeline.rs)
-- [_preview.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_preview.html)
-- [_widget.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/pipeline/_widget.html)
-- [ingest.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/ingest.rs)
-- [models.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/models.rs)
-- [proxies.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/repo/proxies.rs)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure](#project-structure)

@@ -1,17 +1,5 @@
 # Settings, Import, Export, and Bulk Operations
 
-<cite>
-**Referenced Files in This Document**
-- [config.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config.rs)
-- [config_writer.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-core/src/config_writer.rs)
-- [settings.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/settings.rs)
-- [settings.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings.html)
-- [settings_edit.html](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/templates/settings_edit.html)
-- [import_export.rs](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/src/admin/handlers/import_export.rs)
-- [app.js](https://github.com/viktor45/fumox/blob/main/crates/fumox-server/static/app.js)
-- [USERGUIDE.md](https://github.com/viktor45/fumox/blob/main/USERGUIDE.md)
-</cite>
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Project Structure Relevant to These Tools](#project-structure-relevant-to-these-tools)
