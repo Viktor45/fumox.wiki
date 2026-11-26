@@ -263,7 +263,7 @@ sequenceDiagram
     Unit->>Tokio: spawn test runtime
     Unit->>MockSvc: create loopback listener and route responses
     Unit->>Sut: trigger async handler or scheduler
-    Tokionoticeover MockSvc,Sut: No external network calls
+    Note over MockSvc,Sut: No external network calls
     MockSvc-->>Sut: deterministic response body
     Sut-->>Unit: observable result or assertion
 ```

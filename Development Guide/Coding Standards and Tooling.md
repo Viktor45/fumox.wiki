@@ -388,12 +388,12 @@ Apply these rules when writing new handlers and workers:
 flowchart TD
     Start(["Request or worker"]) --> HasTimeout{"Timeout or abort available?"}
     HasTimeout -->|"No"| AddTimeout["Add timeout/budget"]
-    HasTimeout -->|"Yes| AwaitAsync["Await async I/O"]
+    HasTimeout -->|"Yes"| AwaitAsync["Await async I/O"]
     AddTimeout --> AwaitAsync
     AwaitAsync --> Success{"Success?"}
     Success -->|"Yes"| MapResult["Map inner error to crate::Result"]
     Success -->|"No"| HandleError["Return or log Error"]
-    MapResult --> Finish(["Complete"))
+    MapResult --> Finish(["Complete"])
     HandleError --> Finish
 ```
 

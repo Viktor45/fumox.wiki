@@ -209,7 +209,7 @@ sequenceDiagram
                 Repo-->>Ingester: "ReconciliationStats"
                 Ingester->>Log: "ok=true, proxies_found, bytes, duration_ms"
                 Ingester->>Sources: "last_fetched_at"
-                log_outcome("downloaded")
+                Note over Ingester: "Outcome: downloaded"
             else network/http/server error
                 F-->>Parsers: "FetchFailure"
                 Parsers->>Log: "ok=false, error_class"

@@ -236,10 +236,11 @@ erDiagram
     PROXIES ||--o{ PROBE_RESULTS : "journal attempts"
     PROXIES ||--o{ SPEED_RESULTS : "measurement history"
     PROXIES ||--o{ PROBE_REQUESTS : "queue check request"
-    PROXIES ||--|| FETCH_LOG : null
-    META ["Service metadata"]
-    SOURCES ||--|| METa
-    PROFILES ||--|| META
+    SOURCES ||--o{ FETCH_LOG : "fetch attempts"
+    META {
+        text key PK
+        text value
+    }
 ```
 
 Notes about the diagram:

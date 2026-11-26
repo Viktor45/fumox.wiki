@@ -502,7 +502,7 @@ flowchart TD
     HighWriteRate["High proxy churn<br/>or many probes"] --> Concern["Long WAL transactions<br/>lock contention<br/>WAL growth"]
     HighWriteRate --> Mitigation["Batch upserts / batches<br/>bounded deletes"]
     Concern --> Mitigation
-    Mitigation --> Result["Shorter critical sections<br/>less WAL blast<br">healthier concurrent access"]
+    Mitigation --> Result["Shorter critical sections<br/>less WAL blast<br/>healthier concurrent access"]
 ```
 
 [No sources needed since this diagram shows conceptual workload behavior rather than specific code statements]

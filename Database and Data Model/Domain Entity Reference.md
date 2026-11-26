@@ -261,7 +261,7 @@ erDiagram
     }
 
     PROBE_REQUESTS {
-      integer proxy_id PK FK
+      integer proxy_id PK,FK
       integer requested_at
     }
 

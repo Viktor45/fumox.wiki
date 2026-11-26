@@ -38,7 +38,7 @@ At a high level:
 ```mermaid
 flowchart LR
     SRC["Subscription sources<br/>URLs returning proxy lists"] --> SRV["fumox-server<br/>fetch → parse → pipeline → encode"]
-    SRV <--> DB[("SQLite") ]
+    SRV <--> DB[("SQLite")]
     PROBE["fumox-probe<br/>health-check daemon"] --> DB
     PROBE --> MEOW["meow-rs<br/>proxy kernel for T2 checks"]
     CLIENT["Your proxy client"] --> SRV

@@ -135,9 +135,9 @@ graph TB
 
     Server <--> DB
     Probe <--> DB
-    Probe <---> ConfigVol
+    Probe <-.-> ConfigVol
     Probe -- REST API --> Loopback
-    Loopback -.-- Meow
+    Loopback -.-> Meow
 ```
 
 Important constraints:

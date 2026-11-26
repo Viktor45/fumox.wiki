@@ -487,7 +487,7 @@ sequenceDiagram
     Pool-->>Server: "Success"
     Server-->>Orchestrator: "200 ok"
 
-    Note over Orchestrator,Server: "Busy or unavailable → 503; saturated render pool does not affect health."
+    Note over Orchestrator,Server: Busy or unavailable returns 503 and saturated render pool does not affect health.
 ```
 
 **Diagram sources**
